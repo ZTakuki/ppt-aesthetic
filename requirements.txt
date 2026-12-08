@@ -1,0 +1,7 @@
+# Pinned: the audits depend on exact OOXML written by these versions.
+python-pptx==1.0.2
+Pillow==10.4.0
+jsonschema==4.26.0
+# audit_render.py compares rendered pages pixel-wise; Pillow alone is not enough.
+numpy>=1.26,<3.0
+scipy>=1.11,<2.0

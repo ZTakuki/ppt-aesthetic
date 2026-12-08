@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "title": "把复杂的事，讲清楚",
+    "subtitle": "一套可复用的演示设计系统",
+    "author": "PPT Aesthetic / 示例",
+    "company": "",
+    "date": "2026-12-03",
+    "language": "zh-CN",
+    "canvas": "16:9"
+  },
+  "theme": {
+    "palette": "palettes/editorial-ink.json",
+    "headingFont": "Noto Sans CJK SC",
+    "bodyFont": "Noto Sans CJK SC",
+    "monoFont": "JetBrains Mono"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "PPT AESTHETIC / V1.0",
+      "title": "把复杂的事，讲清楚",
+      "subtitle": "一套可复用的演示设计系统",
+      "note": "演示数据均为虚构，仅用于展示版式",
+      "notes": "开场只做一件事：告诉听众这场分享能帮他们解决什么问题。"
+    },
+    {
+      "type": "statement",
+      "kicker": "THE POINT",
+      "title": "问题不在模板，而在决策",
+      "body": "大多数 AI PPT 把 80% 的精力花在生成，只有 20% 花在判断。真正决定好不好看的，是判断。",
+      "notes": "这一页只讲一个判断：审美不是素材堆叠，而是一连串取舍。"
+    },
+    {
+      "type": "section",
+      "number": "01",
+      "title": "先决定讲什么",
+      "subtitle": "内容结构决定版式，而不是反过来",
+      "notes": "进入第一部分：叙事与结构。"
+    },
+    {
+      "type": "bullets",
+      "title": "三个结构性变化",
+      "bullets": [
+        {
+          "text": "信息从稀缺变成过载",
+          "detail": "每页塞进更多内容，反而让记忆率下降。"
+        },
+        {
+          "text": "注意力从阅读变成扫描",
+          "detail": "观众先看轮廓，再看标题，最后才读正文。"
+        },
+        {
+          "text": "审美从装饰变成信任",
+          "detail": "粗糙的版式会让人怀疑内容本身的可信度。"
+        }
+      ],
+      "notes": "三条变化对应三个设计动作：删减、层级、可信度。"
+    },
+    {
+      "type": "chart",
+      "title": "信息密度越高，记忆率越低",
+      "chart": {
+        "type": "bar",
+        "categories": [
+          "1–2 块",
+          "3–4 块",
+          "5–6 块",
+          "7–8 块",
+          "9 块以上"
+        ],
+        "series": [
+          {
+            "name": "记忆率（%）",
+            "values": [
+              78,
+              71,
+              58,
+              39,
+              27
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": "示例数据（虚构），仅用于版式演示"
+      },
+      "takeaway": "每页超过 6 个信息块，记忆率下降约 41%。",
+      "notes": "先指最右侧两根柱子，再讲“少即是多”的认知依据。数据为虚构示例。"
+    },
+    {
+      "type": "two-column",
+      "title": "模板思维 vs 设计系统",
+      "left": {
+        "heading": "模板思维",
+        "body": "先找一个好看的模板，再把内容塞进去。结果是内容迁就版式。",
+        "bullets": [
+          "换一个主题就失效",
+          "每页长得一样",
+          "修改成本高"
+        ]
+      },
+      "right": {
+        "heading": "设计系统",
+        "body": "先定主张、层级和节奏，再用 token 与版式规则组合页面。",
+        "bullets": [
+          "换主题仍然成立",
+          "版式随内容变化",
+          "改一处全局生效"
+        ]
+      },
+      "notes": "左右不是“好/坏”，而是两种工作顺序：内容服务版式，还是版式服务内容。"
+    },
+    {
+      "type": "metrics",
+      "title": "三个数字，三种约束",
+      "metrics": [
+        {
+          "value": "3 秒",
+          "label": "决定是否继续看",
+          "note": "标题必须在这个时间内被理解"
+        },
+        {
+          "value": "60%",
+          "label": "视觉重量给主导色",
+          "note": "剩下 30% 辅助、10% 强调"
+        },
+        {
+          "value": "1 个",
+          "label": "每页只讲一个观点",
+          "note": "第二个观点，下一页再说"
+        }
+      ],
+      "takeaway": "三个约束同时成立，才有稳定的视觉节奏。",
+      "notes": "三个数字分别对应标题、配色、结构。不要展开成三页。"
+    },
+    {
+      "type": "quote",
+      "quote": "设计不是装饰，是信息的顺序。",
+      "attribution": "PPT Aesthetic",
+      "role": "设计原则 01",
+      "notes": "读完停两秒。这句话是整场分享的题眼。"
+    },
+    {
+      "type": "closing",
+      "title": "下一步：用规则替代模板",
+      "body": "先定主张，再定版式；先渲染，再评价。把审美变成可检查的动作。",
+      "contact": "ppt-aesthetic / v1.0 / MIT + CC BY 4.0",
+      "notes": "结尾给行动项：下一次做 deck，先写 8 页大纲，再打开模板。"
+    }
+  ],
+  "direction": {
+    "concept": "把审美从感觉变成可检查的动作",
+    "material": "纸、墨、校对线、印刷网点",
+    "signature": "页码式章节编号 + 一条只在章节页出现的校对线",
+    "typeVoice": "无衬线标题 + 等宽数据；正文用中性黑体",
+    "paletteLogic": "暖纸 + 墨黑 + 砖红强调；砖红只标记判断/数字",
+    "rhythm": "深色封面 → 浅色内容 → 深色章节/引语/收尾",
+    "banned": [
+      "紫蓝渐变",
+      "三栏图标卡",
+      "每页小标签"
+    ]
+  }
+}

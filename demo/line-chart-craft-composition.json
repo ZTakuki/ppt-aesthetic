@@ -1,0 +1,197 @@
+{
+  "file": "demo/line-chart-craft.pptx",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 5,
+    "score": 100,
+    "average_slide_score": 100,
+    "warnings": 0,
+    "unique_fingerprints": 5,
+    "diversity": 1.0
+  },
+  "deck_warnings": [],
+  "slides": [
+    {
+      "index": 1,
+      "title": "先画一条 能走通的线。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        20.0,
+        88.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.0,
+      "max_size": 88.0,
+      "scale_ratio": 8.8,
+      "text_density": 0.218,
+      "coverage": 0.213,
+      "left_edges": [
+        0.7
+      ],
+      "focal_blocks": [
+        "先画一条 能走通的线。 (88 pt)"
+      ],
+      "balance": "CL",
+      "grid_cells": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "fingerprint": "CL:13579",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 2,
+      "title": "一条线，先让人看见路径。",
+      "unique_sizes": [
+        8.5,
+        9.0,
+        10.0,
+        12.0,
+        13.0,
+        18.0,
+        38.0
+      ],
+      "role_levels": 4,
+      "body_size": 12.0,
+      "max_size": 38.0,
+      "scale_ratio": 3.17,
+      "text_density": 0.085,
+      "coverage": 0.094,
+      "left_edges": [
+        0.7,
+        3.98,
+        8.36,
+        10.63
+      ],
+      "focal_blocks": [
+        "一条线，先让人看见路径。 (38 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "fingerprint": "CC:2345689",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 3,
+      "title": "预算不是平均分，是先保住结构。",
+      "unique_sizes": [
+        8.5,
+        9.0,
+        19.0,
+        32.0
+      ],
+      "role_levels": 3,
+      "body_size": 14.0,
+      "max_size": 32.0,
+      "scale_ratio": 2.29,
+      "text_density": 0.075,
+      "coverage": 0.412,
+      "left_edges": [
+        0.7,
+        2.9,
+        9.15
+      ],
+      "focal_blocks": [],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:246789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 4,
+      "title": "重开之后，停留不是冲高，是变长。",
+      "unique_sizes": [
+        8.5,
+        9.0,
+        12.0,
+        19.0,
+        32.0
+      ],
+      "role_levels": 4,
+      "body_size": 12.0,
+      "max_size": 32.0,
+      "scale_ratio": 2.67,
+      "text_density": 0.073,
+      "coverage": 0.441,
+      "left_edges": [
+        0.7,
+        6.44,
+        9.15
+      ],
+      "focal_blocks": [],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:2456789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 5,
+      "title": "两次开门之后，人才开始留下。",
+      "unique_sizes": [
+        8.5,
+        9.0,
+        12.0,
+        19.0,
+        32.0
+      ],
+      "role_levels": 4,
+      "body_size": 12.0,
+      "max_size": 32.0,
+      "scale_ratio": 2.67,
+      "text_density": 0.066,
+      "coverage": 0.436,
+      "left_edges": [
+        0.7,
+        6.8,
+        9.15
+      ],
+      "focal_blocks": [],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:256789",
+      "warnings": [],
+      "score": 100
+    }
+  ]
+}

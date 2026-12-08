@@ -1,0 +1,37 @@
+{
+  "file": "demo/chart-types-proof.pptx",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 2,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "score": 100
+  },
+  "deck_issues": [],
+  "slides": [
+    {
+      "index": 1,
+      "kind": "content",
+      "title": "预算里，最贵的是被忽略的那一块。",
+      "has_chart": true,
+      "has_table": false,
+      "has_source": true,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 2,
+      "kind": "content",
+      "title": "大多数人的停留，落在 30 到 45 分钟。",
+      "has_chart": true,
+      "has_table": false,
+      "has_source": true,
+      "has_notes": true,
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "title": "页面类型测试",
+    "subtitle": "table / image / bullets",
+    "author": "PPT Aesthetic",
+    "date": "2026-12-03",
+    "language": "zh-CN",
+    "canvas": "16:9"
+  },
+  "theme": {
+    "palette": "palettes/deep-teal.json",
+    "headingFont": "Noto Sans CJK SC",
+    "bodyFont": "Noto Sans CJK SC",
+    "monoFont": "JetBrains Mono"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "TEST",
+      "title": "页面类型测试",
+      "subtitle": "table / image / bullets"
+    },
+    {
+      "type": "table",
+      "title": "表格页：三套色板的实测对比度",
+      "headers": [
+        "色板",
+        "底色",
+        "正文墨色",
+        "对比度"
+      ],
+      "rows": [
+        [
+          "acid-lime",
+          "#C8F31D",
+          "#1A0533",
+          "14.6:1"
+        ],
+        [
+          "swiss-red",
+          "#F4F4F0",
+          "#111111",
+          "17.1:1"
+        ],
+        [
+          "midnight-amber",
+          "#1F130A",
+          "#FFE0CA",
+          "14.5:1"
+        ]
+      ],
+      "source": "本包 palettes/*.json 实测（WCAG 2.1 公式），2026-12-04"
+    },
+    {
+      "type": "image",
+      "title": "图片页：等比裁切",
+      "image": "assets/paper-tooth.jpg",
+      "caption": "程序生成纸纹，仅用于版式验证",
+      "credit": "本项目程序生成纹理（MIT）",
+      "imageBrief": {
+        "subject": "暖白纸纤维的近景纹理",
+        "purpose": "证明图片页会等比裁切，并测试纹理与文字的可读性",
+        "sourceType": "procedural",
+        "license": "本项目程序生成，MIT",
+        "credit": "本项目程序生成纹理（MIT）",
+        "alt": "暖白纸张表面的细密纤维与轻微颗粒"
+      }
+    },
+    {
+      "type": "bullets",
+      "title": "要点页",
+      "bullets": [
+        "第一条",
+        "第二条",
+        "第三条"
+      ]
+    },
+    {
+      "type": "closing",
+      "title": "测试结束",
+      "body": "所有页面类型渲染正常。",
+      "contact": "ppt-aesthetic"
+    }
+  ]
+}

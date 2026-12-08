@@ -1,0 +1,119 @@
+{
+  "deck": "demo/chart-types-proof.pptx",
+  "slide_count": 2,
+  "chart_count": 2,
+  "score": 100,
+  "verdict": "PASS",
+  "summary": {
+    "native_charts": 2,
+    "pie_doughnut_charts": 1,
+    "bar_column_charts": 1,
+    "line_charts": 0,
+    "charts_with_source": 2,
+    "charts_with_unit": 2,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "findings": [],
+  "slides": [
+    {
+      "slide": 1,
+      "has_source": true,
+      "has_unit": true,
+      "charts": [
+        {
+          "slide": 1,
+          "type": "PIE",
+          "hue_families": [],
+          "is_pie": true,
+          "is_bar": false,
+          "is_line": false,
+          "is_3d": false,
+          "series_count": 1,
+          "category_count": 4,
+          "categories": [
+            "结构加固",
+            "光环境",
+            "公共动线",
+            "家具设备"
+          ],
+          "series": [
+            {
+              "name": "预算占比",
+              "values": [
+                42.0,
+                27.0,
+                19.0,
+                12.0
+              ],
+              "count": 4
+            }
+          ],
+          "has_legend": true,
+          "value_axis_min": null,
+          "data_labels": {
+            "has": true,
+            "value": false,
+            "percent": true,
+            "category": true,
+            "series": false
+          },
+          "has_source": true,
+          "has_unit": true,
+          "area_sqin": 33.7
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "has_source": true,
+      "has_unit": true,
+      "charts": [
+        {
+          "slide": 2,
+          "type": "COLUMN_CLUSTERED",
+          "hue_families": [],
+          "is_pie": false,
+          "is_bar": true,
+          "is_line": false,
+          "is_3d": false,
+          "series_count": 1,
+          "category_count": 5,
+          "categories": [
+            "0–15",
+            "15–30",
+            "30–45",
+            "45–60",
+            "60+"
+          ],
+          "series": [
+            {
+              "name": "到访人数",
+              "values": [
+                6.0,
+                14.0,
+                22.0,
+                11.0,
+                4.0
+              ],
+              "count": 5
+            }
+          ],
+          "has_legend": false,
+          "value_axis_min": 0.0,
+          "data_labels": {
+            "has": true,
+            "value": true,
+            "percent": false,
+            "category": false,
+            "series": false
+          },
+          "has_source": true,
+          "has_unit": true,
+          "area_sqin": 36.6
+        }
+      ]
+    }
+  ]
+}

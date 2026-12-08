@@ -1,0 +1,51 @@
+{
+  "deck": "demo/chart-types-proof.pptx",
+  "preview": "demo/chart-types-proof-preview",
+  "slide_count": 2,
+  "text_shapes": 12,
+  "score": 100,
+  "verdict": "PASS",
+  "summary": {
+    "text_shapes": 12,
+    "overflow": 0,
+    "tight": 2,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "info": 2
+  },
+  "findings": [
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 1,
+      "message": "text ink touches the box edge: “01”"
+    },
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 2,
+      "message": "text ink touches the box edge: “02”"
+    }
+  ],
+  "slides": [
+    {
+      "slide": 1,
+      "shapes": 6,
+      "overflow": [],
+      "tight": [
+        "01"
+      ],
+      "near_edge": []
+    },
+    {
+      "slide": 2,
+      "shapes": 6,
+      "overflow": [],
+      "tight": [
+        "02"
+      ],
+      "near_edge": []
+    }
+  ]
+}

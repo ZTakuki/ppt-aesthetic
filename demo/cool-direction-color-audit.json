@@ -1,0 +1,152 @@
+{
+  "deck": "demo/cool-direction.pptx",
+  "slide_count": 4,
+  "score": 95,
+  "verdict": "PASS",
+  "summary": {
+    "avg_neutral_share": 98.7,
+    "avg_chromatic_share": 1.3,
+    "max_hue_families": 1,
+    "unique_chromatic_colours": 2,
+    "colour_field_pages": 0,
+    "data_layer_families": 1,
+    "native_chart_hue_families": 1,
+    "native_chart_pages": 1,
+    "data_layer_colours": 1
+  },
+  "findings": [
+    {
+      "severity": "low",
+      "code": "MONOCHROME",
+      "message": "average neutral share 98.7% > 88% and the data layer adds fewer than 2 hue families; the deck may read as one hue + grey"
+    }
+  ],
+  "slides": [
+    {
+      "slide": 1,
+      "ground": "#0E1216",
+      "neutral_share": 99.5,
+      "chromatic_share": 0.5,
+      "families": {},
+      "chromatic": [
+        {
+          "hex": "#0E1216",
+          "share": 85.3,
+          "family": "neutral"
+        },
+        {
+          "hex": "#EDF2F6",
+          "share": 14.3,
+          "family": "neutral"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": false,
+      "data_families": {},
+      "chart_families": {},
+      "data_colors": [],
+      "notes": []
+    },
+    {
+      "slide": 2,
+      "ground": "#F4F6F8",
+      "neutral_share": 97.7,
+      "chromatic_share": 2.3,
+      "families": {
+        "orange": 1.7
+      },
+      "chromatic": [
+        {
+          "hex": "#F4F6F8",
+          "share": 94.4,
+          "family": "neutral"
+        },
+        {
+          "hex": "#16202A",
+          "share": 3.3,
+          "family": "neutral"
+        },
+        {
+          "hex": "#9A6414",
+          "share": 1.7,
+          "family": "orange"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": false,
+      "data_families": {
+        "orange": 100.0
+      },
+      "chart_families": {
+        "orange": 100.0
+      },
+      "data_colors": [
+        {
+          "hex": "#9A6414",
+          "share": 100.0,
+          "family": "orange"
+        }
+      ],
+      "notes": [
+        "native chart/line colours reported as data layer, not painted area"
+      ]
+    },
+    {
+      "slide": 3,
+      "ground": "#F4F6F8",
+      "neutral_share": 99.6,
+      "chromatic_share": 0.4,
+      "families": {},
+      "chromatic": [
+        {
+          "hex": "#F4F6F8",
+          "share": 94.4,
+          "family": "neutral"
+        },
+        {
+          "hex": "#16202A",
+          "share": 5.2,
+          "family": "neutral"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": false,
+      "data_families": {},
+      "chart_families": {},
+      "data_colors": [],
+      "notes": []
+    },
+    {
+      "slide": 4,
+      "ground": "#0E1216",
+      "neutral_share": 98.1,
+      "chromatic_share": 1.9,
+      "families": {
+        "blue": 1.9
+      },
+      "chromatic": [
+        {
+          "hex": "#0E1216",
+          "share": 92.7,
+          "family": "neutral"
+        },
+        {
+          "hex": "#EDF2F6",
+          "share": 5.4,
+          "family": "neutral"
+        },
+        {
+          "hex": "#9BB0C0",
+          "share": 1.9,
+          "family": "blue"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": false,
+      "data_families": {},
+      "chart_families": {},
+      "data_colors": [],
+      "notes": []
+    }
+  ]
+}

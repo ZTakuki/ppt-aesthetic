@@ -1,0 +1,217 @@
+{
+  "deck": "demo/acid-editorial.pptx",
+  "slide_count": 6,
+  "score": 100,
+  "verdict": "PASS",
+  "summary": {
+    "title_zones": 6,
+    "margin_pages": [],
+    "equal_column_pages": [],
+    "small_image_pages": [],
+    "grid_loose_pages": []
+  },
+  "findings": [],
+  "slides": [
+    {
+      "slide": 1,
+      "title": {
+        "text": "NOISE",
+        "x": 0.62,
+        "y": 1.46,
+        "font": 130.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "IS A",
+          "x": 1.24,
+          "nearest_col": 1,
+          "off_in": 0.48
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    },
+    {
+      "slide": 2,
+      "title": {
+        "text": "QUIET",
+        "x": 0.7,
+        "y": 1.5,
+        "font": 132.0
+      },
+      "margin_violations": [],
+      "grid_off": [],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    },
+    {
+      "slide": 3,
+      "title": {
+        "text": "PRINT, NOT PIXELS.",
+        "x": 0.9,
+        "y": 0.5,
+        "font": 58.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "PRINT, NOT PIXELS.",
+          "x": 0.9,
+          "nearest_col": 0,
+          "off_in": 0.2
+        },
+        {
+          "text": "双色印把任意照片压成两个油墨；它不假装真实，所以不像",
+          "x": 0.9,
+          "nearest_col": 0,
+          "off_in": 0.2
+        }
+      ],
+      "image_ratio": 1.0,
+      "two_column_ratio": null,
+      "notes": [
+        "poster-scale text; column ratios are not meaningful"
+      ]
+    },
+    {
+      "slide": 4,
+      "title": {
+        "text": "酸性不是乱来： 三个可复用的结构。",
+        "x": 0.67,
+        "y": 1.02,
+        "font": 54.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "01",
+          "x": 7.42,
+          "nearest_col": 7,
+          "off_in": 0.42
+        },
+        {
+          "text": "一句话占一页",
+          "x": 8.55,
+          "nearest_col": 8,
+          "off_in": 0.31
+        },
+        {
+          "text": "标题即正文；解释全部进备注，页面上不出现第二段话。",
+          "x": 8.55,
+          "nearest_col": 8,
+          "off_in": 0.31
+        },
+        {
+          "text": "02",
+          "x": 7.42,
+          "nearest_col": 7,
+          "off_in": 0.42
+        },
+        {
+          "text": "一块色压住版面",
+          "x": 8.55,
+          "nearest_col": 8,
+          "off_in": 0.31
+        },
+        {
+          "text": "满高实色块占 18–22%，其余留白，让荧光有地方呼",
+          "x": 8.55,
+          "nearest_col": 8,
+          "off_in": 0.31
+        },
+        {
+          "text": "03",
+          "x": 7.42,
+          "nearest_col": 7,
+          "off_in": 0.42
+        },
+        {
+          "text": "图片必须被处理",
+          "x": 8.55,
+          "nearest_col": 8,
+          "off_in": 0.31
+        },
+        {
+          "text": "双色、半调或套印偏移；原图直出会立刻暴露素材库气质。",
+          "x": 8.55,
+          "nearest_col": 8,
+          "off_in": 0.31
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": [
+        "poster-scale text; column ratios are not meaningful"
+      ]
+    },
+    {
+      "slide": 5,
+      "title": {
+        "text": "同一套内容，换气候后记忆度翻了一倍。",
+        "x": 0.7,
+        "y": 0.55,
+        "font": 32.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "+25 pt",
+          "x": 5.64,
+          "nearest_col": 5,
+          "off_in": 0.15
+        },
+        {
+          "text": "酸性版 / 大字 + 双色图",
+          "x": 5.64,
+          "nearest_col": 5,
+          "off_in": 0.15
+        },
+        {
+          "text": "不是颜色让人记住，是颜色带来的字号与结构自由度。",
+          "x": 9.15,
+          "nearest_col": 8,
+          "off_in": 0.29
+        },
+        {
+          "text": "来源：内部盲测，n=64（虚构示例）",
+          "x": 9.15,
+          "nearest_col": 8,
+          "off_in": 0.29
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    },
+    {
+      "slide": 6,
+      "title": {
+        "text": "MAKE",
+        "x": 0.72,
+        "y": 1.35,
+        "font": 132.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "IT",
+          "x": 1.22,
+          "nearest_col": 1,
+          "off_in": 0.5
+        },
+        {
+          "text": "吵，是可以被设计的。前提是每一页都知道自己为什么吵。",
+          "x": 7.23,
+          "nearest_col": 6,
+          "off_in": 0.42
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    }
+  ]
+}

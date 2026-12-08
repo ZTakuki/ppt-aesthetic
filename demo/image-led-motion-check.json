@@ -1,0 +1,76 @@
+{
+  "out": "demo/image-led-motion.pptx",
+  "slides": 8,
+  "applied": [
+    [
+      2,
+      "fade",
+      500
+    ],
+    [
+      3,
+      "fade",
+      600
+    ],
+    [
+      4,
+      "fade",
+      600
+    ],
+    [
+      5,
+      "fade",
+      600
+    ],
+    [
+      6,
+      "fade",
+      600
+    ],
+    [
+      7,
+      "fade",
+      600
+    ],
+    [
+      8,
+      "fade",
+      600
+    ]
+  ],
+  "readback": [
+    [
+      1,
+      null
+    ],
+    [
+      2,
+      "fade"
+    ],
+    [
+      3,
+      "fade"
+    ],
+    [
+      4,
+      "fade"
+    ],
+    [
+      5,
+      "fade"
+    ],
+    [
+      6,
+      "fade"
+    ],
+    [
+      7,
+      "fade"
+    ],
+    [
+      8,
+      "fade"
+    ]
+  ],
+  "note": "Only native transitions were written. Entrance builds remain a storyboard, not embedded animation."
+}

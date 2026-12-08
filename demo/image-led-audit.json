@@ -1,0 +1,97 @@
+{
+  "file": "demo/image-led.pptx",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 8,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "score": 100
+  },
+  "deck_issues": [],
+  "slides": [
+    {
+      "index": 1,
+      "kind": "content",
+      "title": "把城市跑成\n一条线。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 2,
+      "kind": "content",
+      "title": "先看结论，\n再看路径。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 3,
+      "kind": "content",
+      "title": "夜跑不缺一双鞋，缺一个出门的理由。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 4,
+      "kind": "content",
+      "title": "夜里九点，街道才开始属于跑者。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 5,
+      "kind": "content",
+      "title": "今晚，\n跑亮一条街。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 6,
+      "kind": "content",
+      "title": "判断标准不是曝光，是出门率。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 7,
+      "kind": "content",
+      "title": "一双鞋，一条街，一次出门。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 8,
+      "kind": "content",
+      "title": "下一步：先跑一条线。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    }
+  ]
+}

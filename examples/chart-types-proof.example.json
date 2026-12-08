@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "原生图表类型验证",
+    "subtitle": "饼图 / 直方图 · 可编辑图表与来源标注",
+    "author": "Atelier North",
+    "date": "2026-12-04",
+    "language": "zh-CN",
+    "canvas": "16:9"
+  },
+  "theme": {
+    "palette": "palettes/archive-warm.json",
+    "headingFont": "Noto Serif CJK SC",
+    "bodyFont": "Noto Sans CJK SC",
+    "monoFont": "Noto Sans Mono CJK SC"
+  },
+  "direction": {
+    "concept": "用两张图证明：饼图与直方图可以是原生、可编辑、可审计的，而不是截图。",
+    "material": "暖纸、牛血、鼠尾草、旧金；像一本改造记录。",
+    "signature": "每张图只留一个直接标注和一个来源。",
+    "typeVoice": "标题用宋体，数据与注释用黑体；数字不喧哗。",
+    "paletteLogic": "暖纸 ground，牛血/鼠尾草/旧金作为数据层；不靠彩虹分类。",
+    "rhythm": "饼图（构成）→ 直方图（分布）。",
+    "banned": [
+      "3D 图表",
+      "彩虹分类",
+      "无来源",
+      "装饰性网格"
+    ]
+  },
+  "slides": [
+    {
+      "type": "chart",
+      "title": "预算里，最贵的是被忽略的那一块。",
+      "titleWidth": 10.4,
+      "chart": {
+        "type": "pie",
+        "categories": [
+          "结构加固",
+          "光环境",
+          "公共动线",
+          "家具设备"
+        ],
+        "series": [
+          {
+            "name": "预算占比",
+            "values": [
+              42,
+              27,
+              19,
+              12
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": "Atelier North 预算表，2026（虚构示例）",
+        "showLegend": true,
+        "legendPos": "b",
+        "showPercent": true,
+        "colors": [
+          "#7A2E2A",
+          "#4F6150",
+          "#7E5F33",
+          "#C4B39A"
+        ]
+      },
+      "takeaway": "结构拿走 42%，但它决定了其余 58% 能不能成立。",
+      "notes": "饼图只讲构成；四类已经足够，不要再切第五类。"
+    },
+    {
+      "type": "chart",
+      "title": "大多数人的停留，落在 30 到 45 分钟。",
+      "titleWidth": 10.9,
+      "chart": {
+        "type": "histogram",
+        "categories": [
+          "0–15",
+          "15–30",
+          "30–45",
+          "45–60",
+          "60+"
+        ],
+        "series": [
+          {
+            "name": "到访人数",
+            "values": [
+              6,
+              14,
+              22,
+              11,
+              4
+            ]
+          }
+        ],
+        "unit": "人",
+        "source": "Atelier North 访客记录，2026（虚构示例）",
+        "showLegend": false,
+        "showValue": true,
+        "dataLabelPosition": "outEnd",
+        "barGapWidthPct": 0,
+        "grid": "none"
+      },
+      "takeaway": "不是所有人都会久留；先把峰值区间做对，再谈延长。",
+      "notes": "直方图先讲箱宽与样本量；不要把柱间留白当成分类间隔。"
+    }
+  ]
+}

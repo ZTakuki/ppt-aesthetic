@@ -1,0 +1,202 @@
+{
+  "file": "demo/swiss-red.pptx",
+  "mode": "restrained",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 5,
+    "score": 100,
+    "average_slide_score": 100,
+    "warnings": 0,
+    "unique_fingerprints": 5,
+    "diversity": 1.0
+  },
+  "deck_warnings": [],
+  "slides": [
+    {
+      "index": 1,
+      "title": "FORM",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        12.0,
+        106.0,
+        112.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.0,
+      "max_size": 112.0,
+      "scale_ratio": 11.2,
+      "text_density": 0.288,
+      "coverage": 0.366,
+      "left_edges": [
+        0.72
+      ],
+      "focal_blocks": [
+        "FORM (112 pt)",
+        "FOLLOWS (112 pt)",
+        "FUNCTION. (106 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:1235789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 2,
+      "title": "网格不是限制， 是让例外变得可见。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        11.0,
+        14.0,
+        15.0,
+        39.0
+      ],
+      "role_levels": 3,
+      "body_size": 11.0,
+      "max_size": 39.0,
+      "scale_ratio": 3.55,
+      "text_density": 0.132,
+      "coverage": 0.116,
+      "left_edges": [
+        0.7,
+        8.4,
+        8.82
+      ],
+      "focal_blocks": [
+        "网格不是限制， 是让例外变得可见。 (39 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:13456789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 3,
+      "title": "四条能立刻用的规则。",
+      "unique_sizes": [
+        9.0,
+        13.0,
+        15.0,
+        24.0,
+        34.0
+      ],
+      "role_levels": 4,
+      "body_size": 14.0,
+      "max_size": 34.0,
+      "scale_ratio": 2.43,
+      "text_density": 0.13,
+      "coverage": 0.122,
+      "left_edges": [
+        0.7,
+        1.55,
+        6.15
+      ],
+      "focal_blocks": [],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:12346789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 4,
+      "title": "把变量减到一个，趋势才看得见。",
+      "unique_sizes": [
+        8.5,
+        9.0,
+        12.0,
+        19.0,
+        32.0
+      ],
+      "role_levels": 4,
+      "body_size": 12.0,
+      "max_size": 32.0,
+      "scale_ratio": 2.67,
+      "text_density": 0.073,
+      "coverage": 0.443,
+      "left_edges": [
+        0.7,
+        6.09,
+        9.15
+      ],
+      "focal_blocks": [],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:256789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 5,
+      "title": "少即是无聊， 除非结构足够强。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        15.0,
+        48.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.0,
+      "max_size": 48.0,
+      "scale_ratio": 4.8,
+      "text_density": 0.117,
+      "coverage": 0.113,
+      "left_edges": [
+        0.7,
+        8.55
+      ],
+      "focal_blocks": [
+        "少即是无聊， 除非结构足够强。 (48 pt)"
+      ],
+      "balance": "CL",
+      "grid_cells": [
+        1,
+        5,
+        6,
+        9
+      ],
+      "fingerprint": "CL:1569",
+      "warnings": [],
+      "score": 100
+    }
+  ]
+}

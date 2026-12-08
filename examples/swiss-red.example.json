@@ -1,0 +1,184 @@
+{
+  "meta": {
+    "title": "形式服从功能",
+    "subtitle": "SWISS INTERNATIONAL / 风格图谱 02",
+    "author": "ATELIER NORTH",
+    "date": "2026-12-04",
+    "language": "zh-CN",
+    "canvas": "16:9"
+  },
+  "theme": {
+    "palette": "palettes/swiss-red.json",
+    "monoFont": "Noto Sans Mono"
+  },
+  "style": {
+    "mode": "restrained",
+    "family": "swiss-international"
+  },
+  "direction": {
+    "concept": "纸白、近黑、一个瑞士红。所有层级由网格和字号决定，不由装饰决定。",
+    "material": "未涂布纸白、印刷黑、信号红；没有渐变、没有阴影、没有第二层质感。",
+    "signature": "12 栏网格，3·9 非对称切分；标题与注释的字号比 16:1；红线只出现一次。",
+    "typeVoice": "无衬线，左对齐，行距紧；标题不做字距装饰，靠字号与栏宽建立节奏。",
+    "paletteLogic": "纸白承担 80% 面积，黑承担阅读，红只做一次结构性提示；蓝仅用于数据注释。",
+    "rhythm": "大字封面 → 编辑页 → 规则列表 → 单一柱图 → 结论；全程不出现满版色块第二次。",
+    "banned": [
+      "圆角",
+      "投影",
+      "渐变",
+      "图标装饰",
+      "居中长文",
+      "三栏等宽卡片"
+    ]
+  },
+  "slides": [
+    {
+      "type": "display",
+      "tone": "light",
+      "kicker": "SWISS INTERNATIONAL / 01",
+      "lines": [
+        {
+          "text": "FORM"
+        },
+        {
+          "text": "FOLLOWS",
+          "dx": 0.0
+        },
+        {
+          "text": "FUNCTION.",
+          "color": "accent",
+          "dx": 0.0
+        }
+      ],
+      "size": 118,
+      "x": 0.72,
+      "y": 1.42,
+      "w": 8.86,
+      "lineHeight": 0.94,
+      "tracking": -2.4,
+      "blocks": [
+        {
+          "color": "block",
+          "x": 9.92,
+          "y": 0,
+          "w": 3.41,
+          "h": 2.32
+        }
+      ],
+      "rule": {
+        "x": 0.72,
+        "y": 6.06,
+        "w": 8.86,
+        "color": "text",
+        "width": 1.2
+      },
+      "caption": "12 栏 / 3·9 切分 / 标题与注释 16:1 / 红色只出现一次",
+      "captionPos": "bottom-left",
+      "captionW": 7.4,
+      "foot": "2026 / SWISS RED",
+      "notes": "开场只讲网格：三行字各自贴同一条左基线，红色块压住右上角。"
+    },
+    {
+      "type": "editorial",
+      "tone": "light",
+      "kicker": "02 / 网格",
+      "title": "网格不是限制，\n是让例外变得可见。",
+      "body": "瑞士国际主义的核心不是“性冷淡”，是把版面变成一套可解释的系统：栏宽决定行长，字号决定层级，颜色只承担功能。",
+      "points": [
+        {
+          "title": "3·9 非对称",
+          "detail": "主栏 9 个单位，副栏 3 个；不等宽才有主次。"
+        },
+        {
+          "title": "字号即层级",
+          "detail": "标题 54pt 对注释 10pt；中间不设过渡字号。"
+        },
+        {
+          "title": "一色一义",
+          "detail": "红＝结构性提示，蓝＝数据注释，不混用。"
+        }
+      ],
+      "note": "所有数值都写在 spec 里，可被 audit_composition 复核。",
+      "notes": "这一页讲系统，不讲风格史。"
+    },
+    {
+      "type": "bullets",
+      "title": "四条能立刻用的规则。",
+      "bullets": [
+        {
+          "text": "先定栏，再放字",
+          "detail": "任何元素都对齐到 12 栏中的一条线；不对齐就必须有理由。"
+        },
+        {
+          "text": "字号拉开 4 倍",
+          "detail": "内容页标题至少是正文的 3 倍；封面拉到 8–12 倍。"
+        },
+        {
+          "text": "红线只出现一次",
+          "detail": "红色是结构信号；第二根红线会让它变成装饰。"
+        },
+        {
+          "text": "图注必须带来源",
+          "detail": "图片、数据、引语都要有出处；没有出处就不要放。"
+        }
+      ],
+      "takeaway": "规则听得懂，才可能被复用；风格只是规则的结果。",
+      "notes": "逐条讲，每条不超过一句话。"
+    },
+    {
+      "type": "chart",
+      "title": "把变量减到一个，趋势才看得见。",
+      "titleWidth": 10.4,
+      "chart": {
+        "type": "line",
+        "categories": [
+          "2005",
+          "2010",
+          "2015",
+          "2020",
+          "2023"
+        ],
+        "series": [
+          {
+            "name": "全球使用互联网的人口占比",
+            "values": [
+              15.6,
+              28.4,
+              39.9,
+              60.1,
+              69.2
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": "World Bank / ITU，IT.NET.USER.ZS（CC BY 4.0）",
+        "sourceUrl": "https://api.worldbank.org/v2/country/WLD/indicator/IT.NET.USER.ZS",
+        "retrieved": "2026-12-04",
+        "sourceType": "open-data",
+        "license": "CC BY 4.0；署名 World Bank / ITU",
+        "showLegend": false,
+        "showValue": false,
+        "grid": "none",
+        "lineSize": 2.6,
+        "annotations": [
+          {
+            "index": 4,
+            "text": "69.2%",
+            "note": "2023 / 全球在用网人口占比",
+            "side": "above"
+          }
+        ]
+      },
+      "takeaway": "十九年，一条线只做一件事：上升。删掉无关变量，趋势自己会说话。",
+      "notes": "数据取 2005、2010、2015、2020、2023 五个年份；只讲一条线，不解释原因。"
+    },
+    {
+      "type": "statement",
+      "variant": "plain",
+      "tone": "light",
+      "title": "少即是无聊，\n除非结构足够强。",
+      "body": "纸白不是留白，是一块被计算过的空。红色不是强调，是一次结构提示。\n当每个元素都能说出理由，克制才有分量。",
+      "notes": "收尾：把“克制”从审美判断改写成结构判断。"
+    }
+  ]
+}

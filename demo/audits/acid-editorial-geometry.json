@@ -1,0 +1,77 @@
+{
+  "file": "demo/acid-editorial.pptx",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 6,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "score": 100
+  },
+  "deck_issues": [],
+  "slides": [
+    {
+      "index": 1,
+      "kind": "content",
+      "title": "NOISE",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 2,
+      "kind": "content",
+      "title": "QUIET",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 3,
+      "kind": "cover/section",
+      "title": "PRINT, NOT PIXELS.",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 4,
+      "kind": "content",
+      "title": "酸性不是乱来：\n三个可复用的结构。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 5,
+      "kind": "content",
+      "title": "同一套内容，换气候后记忆度翻了一倍。",
+      "has_chart": true,
+      "has_table": false,
+      "has_source": true,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 6,
+      "kind": "content",
+      "title": "MAKE",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    }
+  ]
+}

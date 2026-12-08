@@ -1,0 +1,1892 @@
+{
+  "version": "2.5.0",
+  "name": "全行业广告审美图谱 / Cross-industry Advertising Aesthetic Atlas",
+  "date": "2026-12-04",
+  "status": "research-backed design direction layer; not a new renderer",
+  "how_to_use": "Resolve an industry + medium + tone to a valid existing style.family, palette, layout and line system. Then write the deck spec. The atlas does not override content evidence, brand assets or accessibility.",
+  "design_principle": "Aesthetic is a set of constraints that make a claim legible and memorable; style is the visible residue of those constraints.",
+  "counts": {
+    "styles": 20,
+    "industries": 24,
+    "layouts": 14,
+    "line_systems": 12,
+    "media": 7,
+    "palette_recipes": 12,
+    "sources": 83
+  },
+  "styles": [
+    {
+      "id": "swiss-rational",
+      "name_zh": "瑞士理性",
+      "name_en": "Swiss Rational",
+      "family": "swiss-international",
+      "climate": "trust-cool",
+      "palette": "swiss-red",
+      "palette_alt": [
+        "editorial-ink",
+        "signal-cobalt"
+      ],
+      "layouts": [
+        "swiss-grid",
+        "poster-claim"
+      ],
+      "line_system": "structural",
+      "type_voice": "单一无衬线；标题与正文 3–8 倍跳跃；左对齐；行距 1.0–1.15；数字用等宽或表格数字。",
+      "image_policy": "黑白、双色或低饱和纪实；禁止圆角、投影、玻璃拟态；图注与来源必须可追溯。",
+      "use_for": "年报、白皮书、建筑/制造/金融、公共信息、单 claim 海报。",
+      "avoid": "三栏等宽卡片；把红色用在第二件事；居中长文；用细线装饰每个标题。",
+      "evidence": [
+        "S20",
+        "S27",
+        "S14"
+      ]
+    },
+    {
+      "id": "editorial-modern",
+      "name_zh": "现代编辑",
+      "name_en": "Editorial Modern",
+      "family": "editorial-mono",
+      "climate": "editorial-paper",
+      "palette": "editorial-ink",
+      "palette_alt": [
+        "signal-cobalt",
+        "archive-warm"
+      ],
+      "layouts": [
+        "editorial-spread",
+        "memo-column"
+      ],
+      "line_system": "column-rule",
+      "type_voice": "标题衬线、正文无衬线，或一套高反差衬线；栏宽 45–75 字符；标题可跨栏，正文不跨栏。",
+      "image_policy": "编辑摄影、档案图、图表并置；图片说明独立于正文；允许纸色与油墨感。",
+      "use_for": "媒体、文化、研究、品牌特稿、投资/政策备忘录、需要“读”的 deck。",
+      "avoid": "每页一张大图+一句空话；用衬线假装高级；正文行宽超过 90 字符。",
+      "evidence": [
+        "S21",
+        "S22",
+        "S43"
+      ]
+    },
+    {
+      "id": "quiet-material",
+      "name_zh": "静奢材料",
+      "name_en": "Quiet Material",
+      "family": "quiet-luxe",
+      "climate": "quiet-luxe",
+      "palette": "quiet-luxe",
+      "palette_alt": [
+        "midnight-amber",
+        "atelier-rose"
+      ],
+      "layouts": [
+        "object-stage",
+        "centered-classical"
+      ],
+      "line_system": "hairline",
+      "type_voice": "高反差衬线或克制无衬线；字距略开；标题不 shouting；小标签必须回退到 ≥4.5:1 的墨色。",
+      "image_policy": "材料特写、侧光、真实纹理；一页一个对象；不要把“静奢”做成米色+陶土+衬线的默认拼盘。",
+      "use_for": "美妆、珠宝、酒店、地产、汽车、精品咨询；需要触感和克制的品牌。",
+      "avoid": "黑金渐变；无意义的 0.75pt 金线；低对比灰字；把留白当空白。",
+      "evidence": [
+        "S35",
+        "S29",
+        "S07"
+      ]
+    },
+    {
+      "id": "signal-pop",
+      "name_zh": "信号波普",
+      "name_en": "Signal Pop",
+      "family": "electric-brights",
+      "climate": "signal-bright",
+      "palette": "market-pop",
+      "palette_alt": [
+        "electric-brights",
+        "hyper-collage"
+      ],
+      "layouts": [
+        "poster-claim",
+        "split-field"
+      ],
+      "line_system": "accent-underline",
+      "type_voice": "粗几何无衬线；标题 72–160pt；一行一个意思；允许一处斜切或错位，但不做无理由旋转。",
+      "image_policy": "产品 hero、硬光、饱和色块；食物必须保色；人物要有动作而非摆拍。",
+      "use_for": "零售、快消、食品、体育、消费电子、社交campaign、需要 3 秒识别的海报。",
+      "avoid": "彩虹色平均分配；每个元素都高饱和；用荧光色做小字；三张等宽商品卡。",
+      "evidence": [
+        "S01",
+        "S36",
+        "S37"
+      ]
+    },
+    {
+      "id": "night-stage",
+      "name_zh": "夜间舞台",
+      "name_en": "Night Stage",
+      "family": "ultraviolet-nocturne",
+      "climate": "night-stage",
+      "palette": "night-pace",
+      "palette_alt": [
+        "ultraviolet-ember",
+        "y2k-chrome"
+      ],
+      "layouts": [
+        "full-bleed",
+        "centered-classical"
+      ],
+      "line_system": "edge-light",
+      "type_voice": "高反差无衬线或电影感衬线；标题可超大；正文控制在 2–3 行；字幕/标注用暖白而非纯白。",
+      "image_policy": "低调摄影、侧光、单一光源、材质高光；黑位要有层次，不压成死黑。",
+      "use_for": "娱乐、游戏、酒类、夜间餐饮、发布会、音乐/电影、需要沉浸的封面或转折页。",
+      "avoid": "紫蓝渐变当“科技感”；全页霓虹；低对比灰字；每页都黑。",
+      "evidence": [
+        "S04",
+        "S09",
+        "S34"
+      ]
+    },
+    {
+      "id": "industrial-utility",
+      "name_zh": "工业实用",
+      "name_en": "Industrial Utility",
+      "family": "swiss-international",
+      "climate": "industrial-utility",
+      "palette": "steel-amber",
+      "palette_alt": [
+        "signal-cobalt",
+        "swiss-red"
+      ],
+      "layouts": [
+        "data-dashboard",
+        "split-field"
+      ],
+      "line_system": "axis-grid",
+      "type_voice": "窄体/工程无衬线；单位、编号、版本号可见；标题短；表格数字右对齐。",
+      "image_policy": "设备、工艺、现场、剖面；图片要能说明流程；不要用 stock “握手+齿轮”。",
+      "use_for": "制造、能源、物流、基础设施、B2B 技术、工业设计评审。",
+      "avoid": "蓝色科技渐变；无单位的仪表盘；装饰性网格；把安全色当主题色。",
+      "evidence": [
+        "S14",
+        "S19",
+        "S24"
+      ]
+    },
+    {
+      "id": "organic-sensory",
+      "name_zh": "有机感官",
+      "name_en": "Organic Sensory",
+      "family": "archive-warm",
+      "climate": "sensory-warm",
+      "palette": "forest-sand",
+      "palette_alt": [
+        "archive-warm",
+        "atelier-rose"
+      ],
+      "layouts": [
+        "split-field",
+        "full-bleed"
+      ],
+      "line_system": "hairline",
+      "type_voice": "人文衬线或温和无衬线；字距正常；标题可以有手写/刻印细节，但正文保持现代。",
+      "image_policy": "自然光、材料、土地、手、生产过程；保留真实颜色；不要用“大地色滤镜”统一一切。",
+      "use_for": "食品、农业、酒店、香氛、手工艺、可持续品牌、地方文化。",
+      "avoid": "米色底+陶土+枯枝三件套；把“自然”做成低对比；用假手作纹理。",
+      "evidence": [
+        "S33",
+        "S42",
+        "S13"
+      ]
+    },
+    {
+      "id": "bauhaus-geometric",
+      "name_zh": "包豪斯几何",
+      "name_en": "Bauhaus Geometric",
+      "family": "swiss-international",
+      "climate": "signal-bright",
+      "palette": "market-pop",
+      "palette_alt": [
+        "swiss-red",
+        "electric-brights"
+      ],
+      "layouts": [
+        "modular-matrix",
+        "poster-claim"
+      ],
+      "line_system": "structural",
+      "type_voice": "几何无衬线；圆形/矩形/三角形作为结构；标题与图像可以互相嵌入；字重对比强。",
+      "image_policy": "几何裁切、实物与平面构成；允许红/蓝/黄三色，但必须有主次；不要做复古滤镜。",
+      "use_for": "设计/建筑、展览、教育、工业品牌、需要“现代主义”但不冰冷的提案。",
+      "avoid": "直接复制包豪斯海报；红黄蓝平均；装饰性圆点无结构作用。",
+      "evidence": [
+        "S26",
+        "S27"
+      ]
+    },
+    {
+      "id": "art-deco-heritage",
+      "name_zh": "装饰艺术",
+      "name_en": "Art Deco Heritage",
+      "family": "quiet-luxe",
+      "climate": "quiet-luxe",
+      "palette": "quiet-luxe",
+      "palette_alt": [
+        "midnight-amber"
+      ],
+      "layouts": [
+        "centered-classical",
+        "full-bleed"
+      ],
+      "line_system": "frame",
+      "type_voice": "高反差衬线/装饰字体只用于标题；正文用克制的无衬线；对称构图；字距可略开。",
+      "image_policy": "建筑、金属、漆面、珠宝、舞台；几何纹样作为边框/结构，不做满版壁纸。",
+      "use_for": "酒店、珠宝、香水、酒类、剧院、城市更新、 Limited edition。",
+      "avoid": "黑金+大理石+羽毛的影楼风；金色小字；无意义的装饰角花。",
+      "evidence": [
+        "S29",
+        "S07"
+      ]
+    },
+    {
+      "id": "memphis-play",
+      "name_zh": "孟菲斯游戏",
+      "name_en": "Memphis Play",
+      "family": "hyper-collage",
+      "climate": "signal-bright",
+      "palette": "hyper-collage",
+      "palette_alt": [
+        "electric-brights",
+        "market-pop"
+      ],
+      "layouts": [
+        "broken-grid",
+        "modular-matrix"
+      ],
+      "line_system": "bracket",
+      "type_voice": "粗体无衬线+几何形状；允许一件元素故意“不守规矩”；字号可以跳跃，但层级必须仍可读。",
+      "image_policy": "图形、产品、人物可以拼贴；形状与颜色要有节奏；不要把所有元素都倾斜。",
+      "use_for": "潮玩、社交、青年文化、音乐节、儿童/教育（克制使用）、零售活动。",
+      "avoid": "把孟菲斯做成随机彩色碎片；每页都在跳；用图案遮住信息。",
+      "evidence": [
+        "S28",
+        "S31"
+      ]
+    },
+    {
+      "id": "brutalist-raw",
+      "name_zh": "粗野原生",
+      "name_en": "Brutalist Raw",
+      "family": "swiss-international",
+      "climate": "industrial-utility",
+      "palette": "swiss-red",
+      "palette_alt": [
+        "editorial-ink",
+        "steel-amber"
+      ],
+      "layouts": [
+        "broken-grid",
+        "poster-claim"
+      ],
+      "line_system": "structural",
+      "type_voice": "系统字体/等宽/超粗无衬线；字号极端；允许裸露的表格线、编号、错误提示；不做圆角。",
+      "image_policy": "低加工、闪光灯、扫描、截图、原始材料；图片可以是证据，不是装饰。",
+      "use_for": "文化机构、独立品牌、音乐/艺术、技术工具、反精致 campaign。",
+      "avoid": "把“粗野”做成脏乱；无层级的大字；用系统字体却不做字距/行距。",
+      "evidence": [
+        "S08",
+        "S27"
+      ]
+    },
+    {
+      "id": "y2k-chrome",
+      "name_zh": "Y2K 铬感",
+      "name_en": "Y2K Chrome",
+      "family": "y2k-chrome",
+      "climate": "night-stage",
+      "palette": "y2k-chrome",
+      "palette_alt": [
+        "ultraviolet-ember",
+        "electric-brights"
+      ],
+      "layouts": [
+        "full-bleed",
+        "centered-classical"
+      ],
+      "line_system": "edge-light",
+      "type_voice": "扩张/压缩无衬线、金属感标题、像素/界面字体做小标签；字距可极端；正文必须回到可读字体。",
+      "image_policy": "铬金属、液态高光、低分辨率界面、闪光灯；一件金属元素即可，不要全页镀铬。",
+      "use_for": "游戏、音乐、潮牌、美妆限定、社交 campaign、青年文化。",
+      "avoid": "紫蓝渐变+玻璃拟态；全页 chrome；用 Y2K 掩盖内容空洞。",
+      "evidence": [
+        "S31",
+        "S11"
+      ]
+    },
+    {
+      "id": "riso-zine",
+      "name_zh": "Riso 独立志",
+      "name_en": "Riso Zine",
+      "family": "riso-zine",
+      "climate": "editorial-paper",
+      "palette": "riso-pink-blue",
+      "palette_alt": [
+        "hyper-collage",
+        "archive-warm"
+      ],
+      "layouts": [
+        "zine-overlay",
+        "editorial-spread"
+      ],
+      "line_system": "misregistration",
+      "type_voice": "两套字重即可；标题可手写/复印感；正文保持清晰；允许套印错位 1–2mm，但不影响阅读。",
+      "image_policy": "双色/三色印刷、颗粒、纸张、复印；图片要有油墨感；不要用数字滤镜假装印刷。",
+      "use_for": "独立出版、音乐、艺术展、咖啡/小品牌、文化节、限定包装。",
+      "avoid": "四色照片直接套双色；脏到不可读；把“印刷感”做成免费纹理。",
+      "evidence": [
+        "S30",
+        "S13"
+      ]
+    },
+    {
+      "id": "maximal-collage",
+      "name_zh": "极繁拼贴",
+      "name_en": "Maximal Collage",
+      "family": "hyper-collage",
+      "climate": "signal-bright",
+      "palette": "hyper-collage",
+      "palette_alt": [
+        "electric-brights",
+        "market-pop"
+      ],
+      "layouts": [
+        "broken-grid",
+        "zine-overlay"
+      ],
+      "line_system": "misregistration",
+      "type_voice": "2–3 套字体，角色分明：标题、引语、数据；允许叠字/裁切，但阅读路径只有一条。",
+      "image_policy": "拼贴、档案、产品、手绘混合；每块素材有边界/阴影/裁切逻辑；不要随机堆图。",
+      "use_for": "潮流、音乐、艺术节、社交 campaign、限量包装、需要“信息密度”的封面。",
+      "avoid": "没有主次的满版；五种以上字体；把所有图都加描边；用极繁掩盖无观点。",
+      "evidence": [
+        "S07",
+        "S31"
+      ]
+    },
+    {
+      "id": "kinetic-type",
+      "name_zh": "动态字体",
+      "name_en": "Kinetic Type",
+      "family": "electric-brights",
+      "climate": "signal-bright",
+      "palette": "acid-lime",
+      "palette_alt": [
+        "electric-brights",
+        "y2k-chrome"
+      ],
+      "layouts": [
+        "poster-claim",
+        "full-bleed"
+      ],
+      "line_system": "motion-vector",
+      "type_voice": "一套可变/粗体字；字号、字重、宽度是节奏；一行字可以占满画面；静态稿要能看出运动方向。",
+      "image_policy": "字体即图像；可配一件产品/人物；运动模糊/残影只在有方向时使用。",
+      "use_for": "社交短视频、发布会、音乐、体育、游戏、数字 OOH、动态海报。",
+      "avoid": "每页都在动；无节制的旋转；文字动到不可读；用动效掩盖静态构图问题。",
+      "evidence": [
+        "S11",
+        "S02",
+        "S31"
+      ]
+    },
+    {
+      "id": "new-chinese",
+      "name_zh": "新中式",
+      "name_en": "New Chinese",
+      "family": "archive-warm",
+      "climate": "quiet-luxe",
+      "palette": "archive-warm",
+      "palette_alt": [
+        "quiet-luxe",
+        "forest-sand"
+      ],
+      "layouts": [
+        "centered-classical",
+        "object-stage"
+      ],
+      "line_system": "frame",
+      "type_voice": "宋体/楷体做标题，黑体做正文；竖排只用于短句；字距舒展；不要用书法字体写长段。",
+      "image_policy": "宣纸、木、石、茶、香、窗格；留白是结构；颜色来自材料，不用红金渐变。",
+      "use_for": "茶、香、美妆、酒店、文化、地产、地方品牌、节庆（克制）。",
+      "avoid": "红金+龙纹+书法三件套；把“东方”做成符号拼贴；满页云纹。",
+      "evidence": [
+        "S49",
+        "S50",
+        "S48"
+      ]
+    },
+    {
+      "id": "data-editorial",
+      "name_zh": "数据编辑",
+      "name_en": "Data Editorial",
+      "family": "editorial-mono",
+      "climate": "trust-cool",
+      "palette": "signal-cobalt",
+      "palette_alt": [
+        "editorial-ink",
+        "steel-amber"
+      ],
+      "layouts": [
+        "data-dashboard",
+        "comparison-table"
+      ],
+      "line_system": "axis-grid",
+      "type_voice": "表格数字/等宽；标题是结论；单位和来源与图同层；注释大于图例。",
+      "image_policy": "图表为主，图片为辅；每图只回答一个问题；允许小多图；不要 3D/阴影/渐变。",
+      "use_for": "金融、咨询、研究、政策、B2B、年报、数据新闻。",
+      "avoid": "无来源的百分比；截断轴；每页四个仪表盘；把图表当装饰。",
+      "evidence": [
+        "S24",
+        "S25",
+        "S45"
+      ]
+    },
+    {
+      "id": "civic-modern",
+      "name_zh": "公共现代",
+      "name_en": "Civic Modern",
+      "family": "swiss-international",
+      "climate": "trust-cool",
+      "palette": "signal-cobalt",
+      "palette_alt": [
+        "campus-ink",
+        "steel-amber"
+      ],
+      "layouts": [
+        "memo-column",
+        "data-dashboard"
+      ],
+      "line_system": "structural",
+      "type_voice": "高可读无衬线；字号不低于 16pt（投影）；标题陈述行动；避免缩写和术语。",
+      "image_policy": "真实场景、服务对象、流程图；人物有尊严，不做苦难奇观；图标只辅助，不替代文字。",
+      "use_for": "政府、公共服务、医疗、教育、基金会、ESG/政策简报。",
+      "avoid": "口号大字+剪影；蓝色渐变；无障碍对比不足；把复杂问题简化成一句 slogan。",
+      "evidence": [
+        "S17",
+        "S19",
+        "S47"
+      ]
+    },
+    {
+      "id": "archive-heritage",
+      "name_zh": "档案传承",
+      "name_en": "Archive Heritage",
+      "family": "archive-warm",
+      "climate": "editorial-paper",
+      "palette": "archive-warm",
+      "palette_alt": [
+        "campus-ink",
+        "quiet-luxe"
+      ],
+      "layouts": [
+        "editorial-spread",
+        "object-stage"
+      ],
+      "line_system": "hairline",
+      "type_voice": "档案衬线/老式无衬线；标题可带编号、年份、地点；正文现代；不要伪造做旧。",
+      "image_policy": "真实档案、产品原型、手稿、工厂/店铺照片；标明日期与出处；不做 sepia 滤镜。",
+      "use_for": "品牌周年、文化机构、家族企业、产地故事、工艺、博物馆。",
+      "avoid": "假档案、假报纸、假手写；把历史做成怀旧滤镜；无出处的老照片。",
+      "evidence": [
+        "S05",
+        "S43",
+        "S13"
+      ]
+    },
+    {
+      "id": "beauty-atelier",
+      "name_zh": "美妆工坊",
+      "name_en": "Beauty Atelier",
+      "family": "quiet-luxe",
+      "climate": "quiet-luxe",
+      "palette": "atelier-rose",
+      "palette_alt": [
+        "quiet-luxe",
+        "archive-warm"
+      ],
+      "layouts": [
+        "object-stage",
+        "editorial-spread"
+      ],
+      "line_system": "hairline",
+      "type_voice": "现代衬线+干净无衬线；标题字距略开；产品名/色号用小型大写或等宽；不要把正文做成粉色。",
+      "image_policy": "产品微距、质地、手部、真实肤色；肤色不统一漂白；色号要有真实色块。",
+      "use_for": "护肤、彩妆、香氛、个护、美容科技、成分品牌。",
+      "avoid": "千禧粉+玫瑰金；过度磨皮；把成分做成无证据的科技感；低对比裸色文字。",
+      "evidence": [
+        "S35",
+        "S06",
+        "S50"
+      ]
+    }
+  ],
+  "industries": [
+    {
+      "id": "food-beverage",
+      "name_zh": "食品与饮料",
+      "default_climate": "sensory-warm",
+      "climates": [
+        "sensory-warm",
+        "signal-bright",
+        "night-stage"
+      ],
+      "styles": [
+        "organic-sensory",
+        "signal-pop",
+        "maximal-collage"
+      ],
+      "palettes": [
+        "market-pop",
+        "archive-warm"
+      ],
+      "layouts": [
+        "split-field",
+        "poster-claim"
+      ],
+      "lines": [
+        "hairline",
+        "accent-underline"
+      ],
+      "avoid": [
+        "暖米色+陶土+衬线的默认食品风",
+        "把食物去色成双色",
+        "三个等宽产品卡"
+      ],
+      "evidence": [
+        "S33",
+        "S34",
+        "S01",
+        "S12"
+      ]
+    },
+    {
+      "id": "alcohol",
+      "name_zh": "酒类与烈酒",
+      "default_climate": "night-stage",
+      "climates": [
+        "night-stage",
+        "quiet-luxe",
+        "signal-bright"
+      ],
+      "styles": [
+        "night-stage",
+        "art-deco-heritage",
+        "brutalist-raw"
+      ],
+      "palettes": [
+        "night-pace",
+        "quiet-luxe"
+      ],
+      "layouts": [
+        "full-bleed",
+        "centered-classical"
+      ],
+      "lines": [
+        "edge-light",
+        "frame"
+      ],
+      "avoid": [
+        "黑金+大理石+羽毛",
+        "只靠酒瓶剪影",
+        "低对比金色小字"
+      ],
+      "evidence": [
+        "S01",
+        "S02",
+        "S34"
+      ]
+    },
+    {
+      "id": "beauty-personal-care",
+      "name_zh": "美妆与个护",
+      "default_climate": "quiet-luxe",
+      "climates": [
+        "quiet-luxe",
+        "editorial-paper",
+        "signal-bright"
+      ],
+      "styles": [
+        "beauty-atelier",
+        "editorial-modern",
+        "quiet-material"
+      ],
+      "palettes": [
+        "atelier-rose",
+        "quiet-luxe"
+      ],
+      "layouts": [
+        "object-stage",
+        "editorial-spread"
+      ],
+      "lines": [
+        "hairline",
+        "frame"
+      ],
+      "avoid": [
+        "千禧粉+玫瑰金",
+        "过度磨皮",
+        "裸色低对比文字"
+      ],
+      "evidence": [
+        "S35",
+        "S06",
+        "S50",
+        "S31"
+      ]
+    },
+    {
+      "id": "fashion-luxury",
+      "name_zh": "时装与奢侈品",
+      "default_climate": "quiet-luxe",
+      "climates": [
+        "quiet-luxe",
+        "night-stage",
+        "editorial-paper"
+      ],
+      "styles": [
+        "quiet-material",
+        "art-deco-heritage",
+        "brutalist-raw"
+      ],
+      "palettes": [
+        "quiet-luxe",
+        "midnight-amber"
+      ],
+      "layouts": [
+        "full-bleed",
+        "centered-classical"
+      ],
+      "lines": [
+        "edge-light",
+        "frame"
+      ],
+      "avoid": [
+        "黑金万能公式",
+        "无意义的极简",
+        "把模特裁成无头身体"
+      ],
+      "evidence": [
+        "S07",
+        "S29",
+        "S31"
+      ]
+    },
+    {
+      "id": "technology-saas",
+      "name_zh": "科技与 SaaS",
+      "default_climate": "trust-cool",
+      "climates": [
+        "trust-cool",
+        "night-stage",
+        "editorial-paper"
+      ],
+      "styles": [
+        "data-editorial",
+        "swiss-rational",
+        "night-stage"
+      ],
+      "palettes": [
+        "signal-cobalt",
+        "deep-teal"
+      ],
+      "layouts": [
+        "data-dashboard",
+        "swiss-grid"
+      ],
+      "lines": [
+        "axis-grid",
+        "column-rule"
+      ],
+      "avoid": [
+        "紫蓝渐变",
+        "玻璃拟态",
+        "抽象 3D 球体"
+      ],
+      "evidence": [
+        "S14",
+        "S45",
+        "S38"
+      ]
+    },
+    {
+      "id": "consumer-electronics",
+      "name_zh": "消费电子",
+      "default_climate": "signal-bright",
+      "climates": [
+        "signal-bright",
+        "quiet-luxe",
+        "night-stage"
+      ],
+      "styles": [
+        "signal-pop",
+        "quiet-material",
+        "kinetic-type"
+      ],
+      "palettes": [
+        "market-pop",
+        "y2k-chrome"
+      ],
+      "layouts": [
+        "object-stage",
+        "poster-claim"
+      ],
+      "lines": [
+        "hairline",
+        "edge-light"
+      ],
+      "avoid": [
+        "参数卡片墙",
+        "深色+蓝光假装科技",
+        "产品图无比例"
+      ],
+      "evidence": [
+        "S38",
+        "S31",
+        "S15"
+      ]
+    },
+    {
+      "id": "gaming-esports",
+      "name_zh": "游戏与电竞",
+      "default_climate": "night-stage",
+      "climates": [
+        "night-stage",
+        "signal-bright",
+        "industrial-utility"
+      ],
+      "styles": [
+        "night-stage",
+        "kinetic-type",
+        "y2k-chrome"
+      ],
+      "palettes": [
+        "night-pace",
+        "y2k-chrome"
+      ],
+      "layouts": [
+        "full-bleed",
+        "broken-grid"
+      ],
+      "lines": [
+        "edge-light",
+        "connector"
+      ],
+      "avoid": [
+        "紫蓝霓虹全包",
+        "无意义的 HUD",
+        "角色立绘堆满"
+      ],
+      "evidence": [
+        "S07",
+        "S08",
+        "S31"
+      ]
+    },
+    {
+      "id": "media-entertainment",
+      "name_zh": "媒体与娱乐",
+      "default_climate": "night-stage",
+      "climates": [
+        "night-stage",
+        "editorial-paper",
+        "signal-bright"
+      ],
+      "styles": [
+        "night-stage",
+        "editorial-modern",
+        "kinetic-type"
+      ],
+      "palettes": [
+        "night-pace",
+        "editorial-ink"
+      ],
+      "layouts": [
+        "full-bleed",
+        "poster-claim"
+      ],
+      "lines": [
+        "edge-light",
+        "structural"
+      ],
+      "avoid": [
+        "海报拼贴无主图",
+        "每页不同字体",
+        "剧情简介当文案"
+      ],
+      "evidence": [
+        "S09",
+        "S04",
+        "S11"
+      ]
+    },
+    {
+      "id": "sports-outdoor",
+      "name_zh": "体育与户外",
+      "default_climate": "signal-bright",
+      "climates": [
+        "signal-bright",
+        "night-stage",
+        "sensory-warm"
+      ],
+      "styles": [
+        "signal-pop",
+        "brutalist-raw",
+        "kinetic-type"
+      ],
+      "palettes": [
+        "market-pop",
+        "swiss-red"
+      ],
+      "layouts": [
+        "poster-claim",
+        "split-field"
+      ],
+      "lines": [
+        "accent-underline",
+        "structural"
+      ],
+      "avoid": [
+        "黑色+红色+火焰",
+        "假汗水",
+        "把运动员做成剪影"
+      ],
+      "evidence": [
+        "S01",
+        "S03",
+        "S37"
+      ]
+    },
+    {
+      "id": "automotive-mobility",
+      "name_zh": "汽车与出行",
+      "default_climate": "quiet-luxe",
+      "climates": [
+        "quiet-luxe",
+        "industrial-utility",
+        "night-stage"
+      ],
+      "styles": [
+        "quiet-material",
+        "industrial-utility",
+        "night-stage"
+      ],
+      "palettes": [
+        "quiet-luxe",
+        "night-pace"
+      ],
+      "layouts": [
+        "full-bleed",
+        "object-stage"
+      ],
+      "lines": [
+        "edge-light",
+        "hairline"
+      ],
+      "avoid": [
+        "车在弯道+蓝光",
+        "参数表当封面",
+        "黑红速度线"
+      ],
+      "evidence": [
+        "S41",
+        "S31",
+        "S08"
+      ]
+    },
+    {
+      "id": "finance-insurance",
+      "name_zh": "金融与保险",
+      "default_climate": "trust-cool",
+      "climates": [
+        "trust-cool",
+        "editorial-paper",
+        "quiet-luxe"
+      ],
+      "styles": [
+        "data-editorial",
+        "swiss-rational",
+        "civic-modern"
+      ],
+      "palettes": [
+        "signal-cobalt",
+        "editorial-ink"
+      ],
+      "layouts": [
+        "data-dashboard",
+        "memo-column"
+      ],
+      "lines": [
+        "axis-grid",
+        "hairline"
+      ],
+      "avoid": [
+        "深蓝+金币+上升箭头",
+        "无来源收益图",
+        "把风险写成小字"
+      ],
+      "evidence": [
+        "S45",
+        "S46",
+        "S06",
+        "S10"
+      ]
+    },
+    {
+      "id": "healthcare-pharma",
+      "name_zh": "医疗与医药",
+      "default_climate": "trust-cool",
+      "climates": [
+        "trust-cool",
+        "editorial-paper",
+        "sensory-warm"
+      ],
+      "styles": [
+        "civic-modern",
+        "data-editorial",
+        "organic-sensory"
+      ],
+      "palettes": [
+        "clinic-mint",
+        "deep-teal"
+      ],
+      "layouts": [
+        "memo-column",
+        "route-timeline"
+      ],
+      "lines": [
+        "hairline",
+        "connector"
+      ],
+      "avoid": [
+        "糖果蓝+药片",
+        "患者苦难奇观",
+        "无出处的疗效数字"
+      ],
+      "evidence": [
+        "S47",
+        "S10",
+        "S17"
+      ]
+    },
+    {
+      "id": "education-research",
+      "name_zh": "教育与研究",
+      "default_climate": "editorial-paper",
+      "climates": [
+        "editorial-paper",
+        "trust-cool",
+        "signal-bright"
+      ],
+      "styles": [
+        "editorial-modern",
+        "data-editorial",
+        "archive-heritage"
+      ],
+      "palettes": [
+        "campus-ink",
+        "editorial-ink"
+      ],
+      "layouts": [
+        "editorial-spread",
+        "modular-matrix"
+      ],
+      "lines": [
+        "column-rule",
+        "hairline"
+      ],
+      "avoid": [
+        "小学彩虹",
+        "卡通图标墙",
+        "把论文摘要直接投屏"
+      ],
+      "evidence": [
+        "S40",
+        "S44",
+        "S20"
+      ]
+    },
+    {
+      "id": "government-public",
+      "name_zh": "政府与公共部门",
+      "default_climate": "trust-cool",
+      "climates": [
+        "trust-cool",
+        "editorial-paper",
+        "civic-modern"
+      ],
+      "styles": [
+        "civic-modern",
+        "swiss-rational",
+        "data-editorial"
+      ],
+      "palettes": [
+        "signal-cobalt",
+        "campus-ink"
+      ],
+      "layouts": [
+        "memo-column",
+        "data-dashboard"
+      ],
+      "lines": [
+        "structural",
+        "hairline"
+      ],
+      "avoid": [
+        "口号大字+剪影",
+        "蓝色渐变",
+        "低对比无障碍"
+      ],
+      "evidence": [
+        "S17",
+        "S19",
+        "S18"
+      ]
+    },
+    {
+      "id": "real-estate-architecture",
+      "name_zh": "地产与建筑",
+      "default_climate": "quiet-luxe",
+      "climates": [
+        "quiet-luxe",
+        "industrial-utility",
+        "editorial-paper"
+      ],
+      "styles": [
+        "quiet-material",
+        "industrial-utility",
+        "art-deco-heritage"
+      ],
+      "palettes": [
+        "quiet-luxe",
+        "steel-amber"
+      ],
+      "layouts": [
+        "full-bleed",
+        "centered-classical"
+      ],
+      "lines": [
+        "hairline",
+        "frame"
+      ],
+      "avoid": [
+        "效果图+金色衬线",
+        "无比例平面图",
+        "把空置写成生活方式"
+      ],
+      "evidence": [
+        "S49",
+        "S41",
+        "S07"
+      ]
+    },
+    {
+      "id": "travel-hospitality",
+      "name_zh": "旅游与酒店",
+      "default_climate": "sensory-warm",
+      "climates": [
+        "sensory-warm",
+        "quiet-luxe",
+        "editorial-paper"
+      ],
+      "styles": [
+        "organic-sensory",
+        "quiet-material",
+        "editorial-modern"
+      ],
+      "palettes": [
+        "archive-warm",
+        "quiet-luxe"
+      ],
+      "layouts": [
+        "full-bleed",
+        "split-field"
+      ],
+      "lines": [
+        "hairline",
+        "edge-light"
+      ],
+      "avoid": [
+        "天空蓝渐变",
+        "无目的地信息的风景",
+        "把当地人当背景"
+      ],
+      "evidence": [
+        "S39",
+        "S31",
+        "S42"
+      ]
+    },
+    {
+      "id": "retail-ecommerce",
+      "name_zh": "零售与电商",
+      "default_climate": "signal-bright",
+      "climates": [
+        "signal-bright",
+        "editorial-paper",
+        "sensory-warm"
+      ],
+      "styles": [
+        "signal-pop",
+        "maximal-collage",
+        "editorial-modern"
+      ],
+      "palettes": [
+        "market-pop",
+        "hyper-collage"
+      ],
+      "layouts": [
+        "modular-matrix",
+        "poster-claim"
+      ],
+      "lines": [
+        "structural",
+        "accent-underline"
+      ],
+      "avoid": [
+        "商品卡墙",
+        "红黄促销爆炸",
+        "价格比商品更抢眼"
+      ],
+      "evidence": [
+        "S36",
+        "S51",
+        "S33"
+      ]
+    },
+    {
+      "id": "manufacturing-industrial",
+      "name_zh": "制造与工业",
+      "default_climate": "industrial-utility",
+      "climates": [
+        "industrial-utility",
+        "trust-cool",
+        "editorial-paper"
+      ],
+      "styles": [
+        "industrial-utility",
+        "swiss-rational",
+        "data-editorial"
+      ],
+      "palettes": [
+        "steel-amber",
+        "swiss-red"
+      ],
+      "layouts": [
+        "data-dashboard",
+        "split-field"
+      ],
+      "lines": [
+        "axis-grid",
+        "structural"
+      ],
+      "avoid": [
+        "蓝色科技渐变",
+        "齿轮+握手 stock",
+        "无单位参数"
+      ],
+      "evidence": [
+        "S14",
+        "S19",
+        "S24"
+      ]
+    },
+    {
+      "id": "energy-utilities",
+      "name_zh": "能源与公用事业",
+      "default_climate": "industrial-utility",
+      "climates": [
+        "industrial-utility",
+        "trust-cool",
+        "sensory-warm"
+      ],
+      "styles": [
+        "industrial-utility",
+        "civic-modern",
+        "data-editorial"
+      ],
+      "palettes": [
+        "steel-amber",
+        "deep-teal"
+      ],
+      "layouts": [
+        "data-dashboard",
+        "route-timeline"
+      ],
+      "lines": [
+        "axis-grid",
+        "connector"
+      ],
+      "avoid": [
+        "绿色叶子+蓝色地球",
+        "无来源减排图",
+        "把基础设施拍成科幻"
+      ],
+      "evidence": [
+        "S14",
+        "S19",
+        "S25"
+      ]
+    },
+    {
+      "id": "telecom",
+      "name_zh": "电信与运营商",
+      "default_climate": "trust-cool",
+      "climates": [
+        "trust-cool",
+        "signal-bright",
+        "night-stage"
+      ],
+      "styles": [
+        "data-editorial",
+        "signal-pop",
+        "civic-modern"
+      ],
+      "palettes": [
+        "signal-cobalt",
+        "market-pop"
+      ],
+      "layouts": [
+        "data-dashboard",
+        "poster-claim"
+      ],
+      "lines": [
+        "axis-grid",
+        "connector"
+      ],
+      "avoid": [
+        "信号格+地球",
+        "紫蓝渐变",
+        "套餐数字堆叠"
+      ],
+      "evidence": [
+        "S15",
+        "S16",
+        "S22"
+      ]
+    },
+    {
+      "id": "nonprofit-charity",
+      "name_zh": "公益与非营利",
+      "default_climate": "editorial-paper",
+      "climates": [
+        "editorial-paper",
+        "trust-cool",
+        "sensory-warm"
+      ],
+      "styles": [
+        "editorial-modern",
+        "civic-modern",
+        "organic-sensory"
+      ],
+      "palettes": [
+        "archive-warm",
+        "signal-cobalt"
+      ],
+      "layouts": [
+        "split-field",
+        "memo-column"
+      ],
+      "lines": [
+        "hairline",
+        "accent-underline"
+      ],
+      "avoid": [
+        "苦难奇观",
+        "悲情滤镜",
+        "无行动信息的捐款页"
+      ],
+      "evidence": [
+        "S42",
+        "S10",
+        "S05"
+      ]
+    },
+    {
+      "id": "culture-museums",
+      "name_zh": "文化与博物馆",
+      "default_climate": "editorial-paper",
+      "climates": [
+        "editorial-paper",
+        "quiet-luxe",
+        "night-stage"
+      ],
+      "styles": [
+        "archive-heritage",
+        "editorial-modern",
+        "quiet-material"
+      ],
+      "palettes": [
+        "archive-warm",
+        "quiet-luxe"
+      ],
+      "layouts": [
+        "object-stage",
+        "editorial-spread"
+      ],
+      "lines": [
+        "frame",
+        "hairline"
+      ],
+      "avoid": [
+        "黑底白字+细金线",
+        "把展品裁成装饰",
+        "无日期/出处的档案"
+      ],
+      "evidence": [
+        "S43",
+        "S27",
+        "S29"
+      ]
+    },
+    {
+      "id": "professional-services-b2b",
+      "name_zh": "专业服务与 B2B",
+      "default_climate": "editorial-paper",
+      "climates": [
+        "editorial-paper",
+        "trust-cool",
+        "industrial-utility"
+      ],
+      "styles": [
+        "swiss-rational",
+        "data-editorial",
+        "editorial-modern"
+      ],
+      "palettes": [
+        "signal-cobalt",
+        "editorial-ink"
+      ],
+      "layouts": [
+        "memo-column",
+        "comparison-table"
+      ],
+      "lines": [
+        "column-rule",
+        "axis-grid"
+      ],
+      "avoid": [
+        "抽象几何+空话",
+        "每页三列图标",
+        "无案例的“全球领先”"
+      ],
+      "evidence": [
+        "S14",
+        "S20",
+        "S22"
+      ]
+    },
+    {
+      "id": "agriculture-food-production",
+      "name_zh": "农业与食品生产",
+      "default_climate": "sensory-warm",
+      "climates": [
+        "sensory-warm",
+        "editorial-paper",
+        "industrial-utility"
+      ],
+      "styles": [
+        "organic-sensory",
+        "editorial-modern",
+        "data-editorial"
+      ],
+      "palettes": [
+        "forest-sand",
+        "archive-warm"
+      ],
+      "layouts": [
+        "split-field",
+        "route-timeline"
+      ],
+      "lines": [
+        "hairline",
+        "connector"
+      ],
+      "avoid": [
+        "田园插画+绿色渐变",
+        "无产地/季节",
+        "把农民当背景"
+      ],
+      "evidence": [
+        "S13",
+        "S42",
+        "S49"
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "id": "swiss-grid",
+      "name_zh": "瑞士非对称网格",
+      "grid": "12 栏；3/9、4/8 或 5/7 分割；页边距 0.6–1.0in；栏间距 0.18–0.25in。",
+      "use_for": "信息密度高但需要清晰层级的封面、目录、数据页、政策/研究页。",
+      "avoid": "把所有内容都塞进 12 栏；没有主图/主结论；每页同一比例。",
+      "builder_pages": [
+        "memo",
+        "table",
+        "ledger"
+      ],
+      "execution": "approximate",
+      "execution_note": "严格边距与栏线存在，但没有显式 12 栏对象；用 memo/table/ledger 的边距与分隔线近似。"
+    },
+    {
+      "id": "editorial-spread",
+      "name_zh": "编辑跨页",
+      "grid": "2–4 栏；标题跨栏；正文单栏 45–75 字符；图注独立栏；可有一条细栏线。",
+      "use_for": "特稿、案例、研究、文化、品牌故事、需要阅读节奏的 deck。",
+      "avoid": "正文跨三栏；标题与正文同字号；图片说明混进正文。",
+      "builder_pages": [
+        "editorial"
+      ],
+      "execution": "direct",
+      "execution_note": "三栏标题+右轨证据，builder 的 editorial 直接执行。"
+    },
+    {
+      "id": "poster-claim",
+      "name_zh": "海报单 claim",
+      "grid": "一个视觉中心；标题 72–160pt；3–8 个词；留白 ≥40%；一个行动/品牌落款。",
+      "use_for": "封面、转折页、社交 OOH、发布会、单一主张。",
+      "avoid": "两个以上 claim；超过 20 个词；把海报当信息页。",
+      "builder_pages": [
+        "poster"
+      ],
+      "execution": "direct",
+      "execution_note": "88pt 主张 + 一个动作，poster 直接执行。"
+    },
+    {
+      "id": "split-field",
+      "name_zh": "分场",
+      "grid": "50/50、60/40 或 40/60；一侧图/一侧文；分隔线可选；文字区不超过 45 字符/行。",
+      "use_for": "产品、人物、地点、前后对比、图文互证。",
+      "avoid": "两边都放正文；分割线+色块+阴影三重分隔；图片与文字无关系。",
+      "builder_pages": [
+        "two-column",
+        "panel"
+      ],
+      "execution": "direct",
+      "execution_note": "two-column 做对称对照；panel 做单侧满高边场，标题进入边场。"
+    },
+    {
+      "id": "full-bleed",
+      "name_zh": "全出血",
+      "grid": "图片/色场满版；安全区 ≥0.5in；文字压在低细节区；字幕/来源在边缘。",
+      "use_for": "封面、章节、情绪转折、夜间/娱乐/旅行/汽车。",
+      "avoid": "文字压在高细节脸部；每页全出血；无安全区。",
+      "builder_pages": [
+        "image"
+      ],
+      "execution": "conditional",
+      "execution_note": "需要授权图片；无图时只能用 poster accent 色场代替，但那不是全幅图像。"
+    },
+    {
+      "id": "memo-column",
+      "name_zh": "备忘录单栏",
+      "grid": "标签列 20–25%，正文 75–80%；行距松；一条结构横规；无表格线。",
+      "use_for": "投资/政策/临床/咨询备忘录、决策页、风险页。",
+      "avoid": "标签与正文同权；超过 5 行；把段落写成 bullet 碎片。",
+      "builder_pages": [
+        "memo"
+      ],
+      "execution": "direct",
+      "execution_note": "标签列 + 结论列 + 一条 takeaway，memo 直接执行。"
+    },
+    {
+      "id": "data-dashboard",
+      "name_zh": "数据仪表盘",
+      "grid": "1 个主结论 + 3–5 个 KPI/图；12 栏；主图占 60–70%；单位/来源同层。",
+      "use_for": "年报、运营、金融、能源、B2B、政策数据。",
+      "avoid": "6 个以上同权图表；3D/环图装饰；无单位。",
+      "builder_pages": [
+        "chart",
+        "metrics"
+      ],
+      "execution": "conditional",
+      "execution_note": "需要真实数据；没有真实数据时 table 只能做代理，不应伪装成仪表盘。"
+    },
+    {
+      "id": "comparison-table",
+      "name_zh": "比较表",
+      "grid": "4–6 列；左对齐文本、右对齐数字；表头深/浅反转；行高按来源/注释反算。",
+      "use_for": "方案比较、竞品、财务、规格、政策选项。",
+      "avoid": "斑马纹+边框+底色三重；单元格塞段落；列宽平均。",
+      "builder_pages": [
+        "table"
+      ],
+      "execution": "direct",
+      "execution_note": "3–5 列、动态行高、source + takeaway，table 直接执行。"
+    },
+    {
+      "id": "route-timeline",
+      "name_zh": "路径/时间轴",
+      "grid": "一条主轴；节点 3–6 个；时间等距仅用于等间隔时间；否则用路径长度编码。",
+      "use_for": "流程、病史、项目里程碑、旅程、供应链。",
+      "avoid": "把无序列表画成时间轴；节点过多；箭头方向混乱。",
+      "builder_pages": [
+        "timeline"
+      ],
+      "execution": "direct",
+      "execution_note": "2–5 节点单轴，timeline 直接执行。"
+    },
+    {
+      "id": "modular-matrix",
+      "name_zh": "模块矩阵",
+      "grid": "2×2、3×2 或 4×2；每格一个论点；共用一条基线；不要每格都做卡片。",
+      "use_for": "多案例、多方案、多市场、多SKU、教学模块。",
+      "avoid": "等宽卡片墙；每格图标+标题+两行；没有比较轴。",
+      "builder_pages": [
+        "matrix"
+      ],
+      "execution": "direct",
+      "execution_note": "matrix 直接执行：两条命名轴 + 四象限 + 一个高亮格；轴必须有标签，否则退化为卡片墙。"
+    },
+    {
+      "id": "centered-classical",
+      "name_zh": "居中古典",
+      "grid": "中轴对称；标题/对象居中；左右留白相等；一条细框或双线；正文仍左对齐。",
+      "use_for": "奢侈品、珠宝、酒店、文化、纪念、封面。",
+      "avoid": "居中长文；每页对称；用金线代替结构。",
+      "builder_pages": [
+        "statement",
+        "quote"
+      ],
+      "execution": "approximate",
+      "execution_note": "statement/quote 可做居中文本，但没有真正的古典中轴与对称留白系统。"
+    },
+    {
+      "id": "broken-grid",
+      "name_zh": "破格",
+      "grid": "底层仍是 12 栏；只允许 1–2 个元素越界/旋转/叠压；其他元素严格对齐。",
+      "use_for": "潮流、音乐、艺术、青年、限量、社交 campaign。",
+      "avoid": "全页无序；每个元素都旋转；破格遮住信息。",
+      "builder_pages": [
+        "display",
+        "zine",
+        "matrix"
+      ],
+      "execution": "approximate",
+      "execution_note": "display 的逐行偏移 + zine 的错位层 + matrix 的偏心格可做轻破格；仍不是结构性的断栏网格。"
+    },
+    {
+      "id": "zine-overlay",
+      "name_zh": "独立志叠印",
+      "grid": "2–3 个图层；允许 1–3° 旋转；套印错位 1–2mm；保留一个安静区。",
+      "use_for": "独立出版、艺术、音乐、咖啡、文化节、限定包装。",
+      "avoid": "四层以上；每层都脏；没有阅读路径。",
+      "builder_pages": [
+        "zine"
+      ],
+      "execution": "direct",
+      "execution_note": "zine 直接执行：三层错位色块 + ±2° 旋转 + 旁注；不依赖扫描质感，因此不伪造手工素材。"
+    },
+    {
+      "id": "object-stage",
+      "name_zh": "对象舞台",
+      "grid": "一个对象占 30–55%；留白 ≥40%；侧光/投影/一条基线；标题不抢对象。",
+      "use_for": "产品、珠宝、美妆、汽车、器物、博物馆展品。",
+      "avoid": "对象太小；背景比对象复杂；多个对象同权。",
+      "builder_pages": [
+        "stage"
+      ],
+      "execution": "direct",
+      "execution_note": "stage 直接执行：一个字/数字放大到 220–320pt 作为物件，边缘只放读法；无需去背图。"
+    }
+  ],
+  "line_systems": [
+    {
+      "id": "hairline",
+      "name_zh": "发丝线",
+      "weight": "0.5–0.75pt",
+      "function": "分隔信息组、图注、页脚；不承担结构。",
+      "limit": "每页 ≤3 条；不要给每个标题都加；不要用 0.25pt（投影会消失）。"
+    },
+    {
+      "id": "structural",
+      "name_zh": "结构横规",
+      "weight": "1.5–2.0pt",
+      "function": "标记章节/内容区起点；一条就够。",
+      "limit": "每页 ≤2 条；宽度 ≥82% 版心才成立；不要与标题下划线混用。"
+    },
+    {
+      "id": "column-rule",
+      "name_zh": "栏线",
+      "weight": "0.5pt",
+      "function": "多栏文本的视觉分隔；不用于单栏。",
+      "limit": "栏间距 ≥0.25in；不要同时加底色和边框。"
+    },
+    {
+      "id": "frame",
+      "name_zh": "框线",
+      "weight": "0.75–1.0pt",
+      "function": "包围证据/展品/卡片；建立“窗口”。",
+      "limit": "只框需要被看作一个整体的内容；不要每张卡都框；圆角≤0（默认直角）。"
+    },
+    {
+      "id": "bracket",
+      "name_zh": "括号/分组线",
+      "weight": "0.75pt",
+      "function": "把多个对象编成一组；开放端指向组。",
+      "limit": "每页 ≤2 组；不要用括号包整页。"
+    },
+    {
+      "id": "connector",
+      "name_zh": "连接线",
+      "weight": "1.0–1.5pt",
+      "function": "表达因果/流程/路径；箭头方向单一。",
+      "limit": "每页 ≤3 条；不要弯曲+阴影+渐变；箭头大小 2–3× 线宽。"
+    },
+    {
+      "id": "leader",
+      "name_zh": "引线/点线",
+      "weight": "0.5pt 点线",
+      "function": "把标签/注释连到对象；目录价格/页码。",
+      "limit": "每页 ≤4 条；标签右对齐；不要穿过文字。"
+    },
+    {
+      "id": "axis-grid",
+      "name_zh": "坐标轴/网格",
+      "weight": "0.5pt，20–30% 墨色",
+      "function": "帮助读值；零基线；单位/刻度。",
+      "limit": "网格线不要多于刻度；柱图从 0；折线图不要截断轴；每图一个单位。"
+    },
+    {
+      "id": "accent-underline",
+      "name_zh": "强调下划线",
+      "weight": "2.0–3.0pt",
+      "function": "只标一个关键词/一句结论；替代荧光笔。",
+      "limit": "每页 ≤1 处；长度 ≤文字宽度；不要给每个标题加。"
+    },
+    {
+      "id": "edge-light",
+      "name_zh": "边缘光",
+      "weight": "不画线；用明度/材质边界",
+      "function": "在深色页分隔图像与文字；形成电影感。",
+      "limit": "需要有真实光源/材质；不要用发光描边假装。"
+    },
+    {
+      "id": "misregistration",
+      "name_zh": "套印错位",
+      "weight": "1–2mm 偏移",
+      "function": "Riso/独立志的印刷语言；让两色交叠产生第三色。",
+      "limit": "只用于标题/图形；正文不偏移；不要全页脏。"
+    },
+    {
+      "id": "motion-vector",
+      "name_zh": "运动矢量",
+      "weight": "方向/速度/残影",
+      "function": "静态稿预示运动方向；动态稿用同一方向。",
+      "limit": "一个主方向；不要每行不同方向；静态稿仍要可读。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ooh",
+      "name_zh": "户外/海报",
+      "reading": "3–5 秒；10–50 m；一眼一个意思。",
+      "rules": [
+        "一个 claim；3–8 个词；无 logo 也能认出品牌更好。",
+        "高对比；大字号；避免小字和二维码。",
+        "把环境/媒介变成创意的一部分。"
+      ],
+      "avoid": [
+        "超过 20 个词",
+        "低对比",
+        "把海报当信息页"
+      ]
+    },
+    {
+      "id": "print",
+      "name_zh": "平面/印刷",
+      "reading": "30 秒–3 分钟；可细读；纸/工艺是内容。",
+      "rules": [
+        "减法：一个形状、一个证据、一句标题。",
+        "网格与栏宽承担层级；图注独立。",
+        "纸张、油墨、装订可以选择，但不要伪造。"
+      ],
+      "avoid": [
+        "四色照片套双色",
+        "无出处档案",
+        "装饰性套印"
+      ]
+    },
+    {
+      "id": "film",
+      "name_zh": "影片/视频",
+      "reading": "前 2 秒抓注意力；15/30/60 秒一个情绪转折。",
+      "rules": [
+        "一个转折；品牌在结尾落位；声音关闭也能懂。",
+        "色彩分级服务叙事；不要全片一个滤镜。",
+        "字幕/端卡是设计的一部分。"
+      ],
+      "avoid": [
+        "前 5 秒 logo",
+        "无字幕",
+        "每个镜头都换风格"
+      ]
+    },
+    {
+      "id": "social",
+      "name_zh": "社交/短视频",
+      "reading": "0.5–2 秒决定是否停下；9:16/4:5 原生。",
+      "rules": [
+        "第一帧就是海报；字幕在安全区；一个动作/一个反应。",
+        "纵向构图；人脸/产品占 40–60%；不要电视广告裁切。",
+        "原生字体/贴纸可以用，但要统一。"
+      ],
+      "avoid": [
+        "横屏裁竖屏",
+        "文字贴边",
+        "模板化口播"
+      ]
+    },
+    {
+      "id": "packaging",
+      "name_zh": "包装/零售",
+      "reading": "3 m 识品类；1 m 识品牌；0.3 m 读信息。",
+      "rules": [
+        "一个货架识别资产；一个品类信号；一个利益点。",
+        "正面 hierarchy 不超过 4 层；背面再讲故事。",
+        "材料/工艺是品牌语言；不要只做平面贴图。"
+      ],
+      "avoid": [
+        "货架上一片同色",
+        "正面超过 7 个信息块",
+        "假材质"
+      ]
+    },
+    {
+      "id": "identity",
+      "name_zh": "品牌识别",
+      "reading": "跨触点重复；0.5 秒识别；可延展。",
+      "rules": [
+        "一个 distinctive asset（形/字/色/角色）反复出现。",
+        "色彩是角色系统，不是一套固定 hex。",
+        "识别系统要能黑白、单色、动态、极小尺寸。"
+      ],
+      "avoid": [
+        "只换 logo",
+        "趋势拼盘",
+        "没有黑白/单色测试"
+      ]
+    },
+    {
+      "id": "deck",
+      "name_zh": "提案/演示",
+      "reading": "投影 3–10 秒/页；文档 30 秒–3 分钟/页；两种都要成立。",
+      "rules": [
+        "一页一个结论；标题是句子；证据在下一层。",
+        "16:9；最小正文 14–16pt；图表单位/来源同层。",
+        "用 page type 变化制造节奏，不是每页同一骨架。"
+      ],
+      "avoid": [
+        "把报告段落直接投屏",
+        "每页三栏卡片",
+        "无来源数字"
+      ]
+    }
+  ],
+  "palette_recipes": [
+    {
+      "id": "paper-ink-accent",
+      "name_zh": "纸+墨+一个信号",
+      "palette": "swiss-red",
+      "role_budget": "ground 60–70% / ink 20–30% / accent 5–10% / support 0–5%",
+      "use_for": "瑞士、公共、研究、建筑、单 claim 海报",
+      "guardrail": "accent 只做一件事；小字用 text/textMuted，不用 accent。"
+    },
+    {
+      "id": "cool-trust",
+      "name_zh": "冷灰+钴蓝+琥珀信号",
+      "palette": "signal-cobalt",
+      "role_budget": "ground 55–65% / surface 15–20% / ink 15–20% / accent 5–8% / support 5–10%",
+      "use_for": "金融、科技、B2B、政务、医疗",
+      "guardrail": "钴蓝做 support/结构，琥珀做信号；不要全页蓝。"
+    },
+    {
+      "id": "clinical-calm",
+      "name_zh": "临床冷白+深青",
+      "palette": "clinic-mint",
+      "role_budget": "ground 60–70% / ink 15–20% / accent 8–12% / support 5–10%",
+      "use_for": "医疗、健康、研究、公共服务",
+      "guardrail": "语义色只给状态；不要用糖果色做疾病/风险。"
+    },
+    {
+      "id": "editorial-paper",
+      "name_zh": "纸色+墨+编辑红",
+      "palette": "editorial-ink",
+      "role_budget": "ground 60–70% / ink 20–25% / accent 5–10%",
+      "use_for": "媒体、文化、研究、特稿、备忘录",
+      "guardrail": "纸色不是米色滤镜；图片保留真实色。"
+    },
+    {
+      "id": "material-warm",
+      "name_zh": "材料暖纸+牛血+鼠尾草",
+      "palette": "archive-warm",
+      "role_budget": "ground 55–65% / ink 20% / accent 10–15% / support 5–10%",
+      "use_for": "文化、地产、茶/香、农业、酒店",
+      "guardrail": "暖纸不能变成唯一风格；每 3–4 页要有 value break。"
+    },
+    {
+      "id": "quiet-stone",
+      "name_zh": "云舞白+羊绒灰+烟褐",
+      "palette": "quiet-luxe",
+      "role_budget": "ground 65–75% / ink 15–20% / accent 5–10% / support 0–5%",
+      "use_for": "美妆、珠宝、酒店、汽车、精品咨询",
+      "guardrail": "accent 对纸底 3.34:1，不能做 9.5pt 标签；回退到 #7B6145。"
+    },
+    {
+      "id": "signal-retail",
+      "name_zh": "白+海军蓝+琥珀+红",
+      "palette": "market-pop",
+      "role_budget": "ground 55–65% / ink 20% / accent 10–15% / signal 5–8%",
+      "use_for": "零售、食品、体育、消费电子、促销",
+      "guardrail": "琥珀对纸底 3.05:1，小字用 textMuted；红色只做信号。"
+    },
+    {
+      "id": "night-cinema",
+      "name_zh": "近黑+暖白+一个暖信号",
+      "palette": "night-pace",
+      "role_budget": "ground 70–80% / ink 10–15% / accent 5–10%",
+      "use_for": "娱乐、游戏、酒、夜间餐饮、发布会",
+      "guardrail": "黑位保留层次；正文用暖白；不要全页霓虹。"
+    },
+    {
+      "id": "industrial-safety",
+      "name_zh": "钢纸+安全橙+蓝图蓝",
+      "palette": "steel-amber",
+      "role_budget": "ground 60–70% / ink 15–20% / accent 8–12% / support 5–10%",
+      "use_for": "制造、能源、物流、基础设施、B2B",
+      "guardrail": "安全橙只做状态/重点；蓝图蓝做结构。"
+    },
+    {
+      "id": "collage-newsprint",
+      "name_zh": "新闻纸+多色块",
+      "palette": "hyper-collage",
+      "role_budget": "ground 45–55% / ink 15% / 3–5 色块 30–40%（必须有主次）",
+      "use_for": "潮流、音乐、艺术、社交、限量包装",
+      "guardrail": "最多 5 色；每块有边界/裁切逻辑；保留一个安静区。"
+    },
+    {
+      "id": "riso-two-ink",
+      "name_zh": "纸+两色套印",
+      "palette": "riso-pink-blue",
+      "role_budget": "paper 55–65% / ink 15% / spot A 15% / spot B 15% / overprint 0–10%",
+      "use_for": "独立出版、艺术、咖啡、文化节",
+      "guardrail": "正文不套印；两色交叠最多一个第三色。"
+    },
+    {
+      "id": "y2k-void",
+      "name_zh": "虚空黑+电蓝+霓虹粉+铬",
+      "palette": "y2k-chrome",
+      "role_budget": "ground 65–75% / ink 10–15% / accent 8–12% / signal 5–8%",
+      "use_for": "游戏、音乐、潮牌、限定美妆",
+      "guardrail": "铬只做一件元素；正文回到可读字体；不要玻璃拟态。"
+    }
+  ]
+}

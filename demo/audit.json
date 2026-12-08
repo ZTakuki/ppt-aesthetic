@@ -1,0 +1,107 @@
+{
+  "file": "demo/ppt-aesthetic-demo.pptx",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 9,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "score": 100
+  },
+  "deck_issues": [],
+  "slides": [
+    {
+      "index": 1,
+      "kind": "content",
+      "title": "PPT AESTHETIC / V1.0",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 2,
+      "kind": "content",
+      "title": "问题不在模板，而在决策",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 3,
+      "kind": "content",
+      "title": "先决定讲什么",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 4,
+      "kind": "content",
+      "title": "三个结构性变化",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 5,
+      "kind": "content",
+      "title": "信息密度越高，记忆率越低",
+      "has_chart": true,
+      "has_table": false,
+      "has_source": true,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 6,
+      "kind": "content",
+      "title": "模板思维 vs 设计系统",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 7,
+      "kind": "content",
+      "title": "三个数字，三种约束",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 8,
+      "kind": "content",
+      "title": "设计不是装饰，是信息的顺序。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 9,
+      "kind": "content",
+      "title": "下一步：用规则替代模板",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,992 @@
+{
+  "version": "1.0.0",
+  "accessed": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "scope": "2025–2026 advertising, branding, design-system, typography and editorial-grid evidence used by references/advertising-aesthetics.md and references/aesthetic-atlas.json；2026-12 增补 PPT 排版、字体替换、三线表与图表标签的可执行规范（S58–S83）",
+  "evidence_tiers": {
+    "A": "Primary or official: award organiser, design-system documentation, standard, museum collection, printer/manual, brand-owned guidance. Measurable or directly inspectable.",
+    "B": "Credible secondary: design media, juried case page, brand case study, museum article, trend report with named methodology. Visual evidence visible but not a full token specification.",
+    "C": "Single observation, practitioner essay, or SEO trend page. Used only for triangulation; never as a default rule."
+  },
+  "limits": [
+    "This is a curated, purposive sample, not a random sample of all advertising.",
+    "Awards over-represent craft, novelty and English-language/European/North American work.",
+    "Brand cases are not universal laws; they are existence proofs of a visual strategy.",
+    "Trend reports describe patterns in submitted work, not causal effects on sales.",
+    "No third-party image is redistributed with this corpus; URLs are citations, not assets."
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "tier": "A",
+      "publisher": "Cannes Lions",
+      "title": "First winners announced at the 72nd Cannes Lions International Festival of Creativity",
+      "date": "2025-06-16",
+      "url": "https://www.canneslions.com/news/first-winners-announced-at-the-72nd-cannes-lions-international-festival",
+      "supports": [
+        "Outdoor can work without words or logos when one crafted image carries the idea.",
+        "Print & Publishing Grand Prix used packaging/price as the visual idea."
+      ]
+    },
+    {
+      "id": "S02",
+      "tier": "A",
+      "publisher": "Cannes Lions",
+      "title": "Cannes Lions announces winners across the Entertainment and Craft Tracks",
+      "date": "2025-06-17",
+      "url": "https://www.canneslions.com/news/cannes-lions-announces-2025-winners-across-entertainment-and-craft-tracks",
+      "supports": [
+        "Design Grand Prix treated captions as a responsive system of animation, typography and colour.",
+        "Craft categories reward material and production specificity, not template polish."
+      ]
+    },
+    {
+      "id": "S03",
+      "tier": "A",
+      "publisher": "Cannes Lions",
+      "title": "73rd Cannes Lions International Festival of Creativity announces first winners",
+      "date": "2026-06-22",
+      "url": "https://www.canneslions.com/news/73rd-cannes-lions-international-festival-of-creativity-announces-first-winners",
+      "supports": [
+        "Outdoor Grand Prix turned a stadium pitch into a 104-metre barcode; the medium itself became the idea.",
+        "Print Grand Prix 'Look Familiar?' built recognition from one repeated physical shape and very little copy."
+      ]
+    },
+    {
+      "id": "S04",
+      "tier": "A",
+      "publisher": "Cannes Lions",
+      "title": "Cannes Lions announces winners across the Entertainment and Craft Track Lions",
+      "date": "2026-06-23",
+      "url": "https://www.canneslions.com/news/cannes-lions-international-festival-of-creativity-announces-winners-across-the-entertainment-and-craft-track-lions",
+      "supports": [
+        "Apple TV Rebrand won Design Grand Prix for cinematic craft, light, sound and a human-made brand transformation.",
+        "Entertainment and craft juries reward cultural specificity and fandom over generic reach."
+      ]
+    },
+    {
+      "id": "S05",
+      "tier": "A",
+      "publisher": "D&AD / The Thought Partnership",
+      "title": "D&AD Trend Report 2025 — Beyond Aesthetics",
+      "date": "2025-09-29",
+      "url": "https://media.dandad.org/documents/d-ad-2025-trend-report-250929.pdf",
+      "supports": [
+        "Six 2025 themes: Sea Change Design, Unmistakably Human, The Emotive Screen, Brand DNA, Full Service Creator, Radical Candour.",
+        "Juries rewarded imperfect, hand-made and anti-design work as a counterpoint to automated polish.",
+        "Brand DNA work connects heritage and modernity instead of applying a trend."
+      ]
+    },
+    {
+      "id": "S06",
+      "tier": "A",
+      "publisher": "D&AD",
+      "title": "Breaking category codes: why brands are ditching the rules of their sector",
+      "date": "2026-11-11",
+      "url": "https://www.dandad.org/insights/awards/breaking-category-codes-why-brands-are-ditching-the-rules-of-their-sector",
+      "supports": [
+        "Category conventions are useful as a launchpad, not a uniform.",
+        "Coinbase used early-2000s game language to reject the visual status quo of finance.",
+        "The Ordinary used a deliberately un-beautiful beauty film to attack category myths."
+      ]
+    },
+    {
+      "id": "S07",
+      "tier": "A",
+      "publisher": "D&AD",
+      "title": "Maximalism is back in design, and it’s needed more than ever",
+      "date": "2026-09-30",
+      "url": "https://www.dandad.org/work/annual-2026/trends-from-the-jury-rooms/maximalism-is-back-in-design-and-its-needed-more-than-ever",
+      "supports": [
+        "2026 New Brand Identity entries included loud, expressive, maximalist systems.",
+        "Maximalism is a counterpoint to conformity, not a free pass for clutter."
+      ]
+    },
+    {
+      "id": "S08",
+      "tier": "A",
+      "publisher": "D&AD",
+      "title": "D&AD Annual 2026 — Trend Report and jury-room themes",
+      "date": "2026-09-30",
+      "url": "https://www.dandad.org/work/annual-2026",
+      "supports": [
+        "2026 trends include constraint-led ideas, institutional courage, cultural listening, new attention grabbers, category defiance and brand-hack subversion.",
+        "The Annual names maximalism, expressive typography, luxury change and analogue craft as live jury-room questions."
+      ]
+    },
+    {
+      "id": "S09",
+      "tier": "B",
+      "publisher": "Media Update",
+      "title": "The One Show announces 2025 special awards winners",
+      "date": "2025-05-21",
+      "url": "https://ww.mediaupdate.co.za/marketing/159104/the-one-show-announces-2025-special-awards-winners",
+      "supports": [
+        "Spotify Spreadbeats won Best of Show by turning a media plan spreadsheet into a four-minute music video.",
+        "Cross-media craft can make a functional format the campaign surface."
+      ]
+    },
+    {
+      "id": "S10",
+      "tier": "B",
+      "publisher": "Ads of Brands",
+      "title": "Publicis Conseil 'Three Words' for AXA wins Best of Show at 2026 One Show",
+      "date": "2026-05-16",
+      "url": "https://www.adsofbrands.net/en/news/publicis-conseil-three-words-for-axa-wins-best-of-show-at-2026-one-show/10048",
+      "supports": [
+        "The 2026 Best of Show was a contract clause change, not a poster: design moved into institutional operations.",
+        "Health, creator content and cultural categories reward systemic impact."
+      ]
+    },
+    {
+      "id": "S11",
+      "tier": "A",
+      "publisher": "Type Directors Club",
+      "title": "Prestigious TDC71 Winners Announced",
+      "date": "2025-04-24",
+      "url": "https://tdc.org/news/prestigious-tdc71-winners-announced/",
+      "supports": [
+        "170 winners across communication design, type design and lettering; NYT Magazine and Pentagram led communication-design wins.",
+        "Motion/animated posters and brand identity systems are judged as typographic craft, not decoration."
+      ]
+    },
+    {
+      "id": "S12",
+      "tier": "A",
+      "publisher": "D&AD",
+      "title": "Tameko — DutchScot — D&AD Awards 2025 Pencil Winner",
+      "date": "2025-05-01",
+      "url": "https://www.dandad.org/awards/professional/2025/239261/tameko/",
+      "supports": [
+        "A typographic identity can behave like fabric: type wraps, folds and tumbles across packaging.",
+        "Minimal does not mean empty; one material idea can carry an entire system."
+      ]
+    },
+    {
+      "id": "S13",
+      "tier": "A",
+      "publisher": "D&AD",
+      "title": "Vigne Olive Oil — MADE YOU LOOK — D&AD Awards 2025 Pencil Winner",
+      "date": "2025-05-01",
+      "url": "https://www.dandad.org/awards/professional/2025/239758/vigne-olive-oil/",
+      "supports": [
+        "Small-batch packaging can use illustration, hand-lettering and a specific producer story instead of generic luxury cues.",
+        "The product's people and place are the visual system."
+      ]
+    },
+    {
+      "id": "S14",
+      "tier": "A",
+      "publisher": "IBM",
+      "title": "Carbon Design System — Color overview",
+      "url": "https://carbondesignsystem.com/elements/color/overview/",
+      "supports": [
+        "Colour is specified as roles and tokens, not a mood board.",
+        "Neutral layers carry most surfaces; accent and support colours are reserved for interaction and state."
+      ]
+    },
+    {
+      "id": "S15",
+      "tier": "A",
+      "publisher": "Google Material Design",
+      "title": "Material Design 3 — Color roles",
+      "url": "https://m3.material.io/styles/color/roles",
+      "supports": [
+        "Primary, secondary, tertiary, surface and error are distinct roles with light/dark mappings.",
+        "A palette is a role system; the same hue can behave differently as surface, container or on-colour."
+      ]
+    },
+    {
+      "id": "S16",
+      "tier": "A",
+      "publisher": "Apple",
+      "title": "Human Interface Guidelines — Layout",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/layout",
+      "supports": [
+        "Layout is organised by safe areas, readable width and hierarchy rather than decoration.",
+        "Controls and content need predictable placement across sizes."
+      ]
+    },
+    {
+      "id": "S17",
+      "tier": "A",
+      "publisher": "GOV.UK Design System",
+      "title": "Colour",
+      "url": "https://design-system.service.gov.uk/styles/colour/",
+      "supports": [
+        "Black/white carry most text; blue is reserved for links; red is reserved for errors.",
+        "Colour is semantic and accessibility-tested, not atmospheric."
+      ]
+    },
+    {
+      "id": "S18",
+      "tier": "A",
+      "publisher": "W3C WAI",
+      "title": "Understanding Success Criterion 1.4.3: Contrast (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "supports": [
+        "Normal text needs 4.5:1; large text needs 3:1 against its background.",
+        "Contrast is a floor for legibility, not a complete aesthetic judgement."
+      ]
+    },
+    {
+      "id": "S19",
+      "tier": "A",
+      "publisher": "U.S. Web Design System",
+      "title": "Color tokens — Overview",
+      "url": "https://designsystem.digital.gov/design-tokens/color/overview/",
+      "supports": [
+        "A graded token family lets teams choose accessible values without inventing a new colour per component.",
+        "Semantic grades beat one-off hex choices."
+      ]
+    },
+    {
+      "id": "S20",
+      "tier": "A",
+      "publisher": "RIT Vignelli Center",
+      "title": "The Vignelli Center for Design Studies",
+      "url": "https://www.rit.edu/vignellicenter/",
+      "supports": [
+        "Vignelli's practice treats grid, typography and semantic structure as a coherent system across media.",
+        "A grid is a discipline for content, not a decorative overlay."
+      ]
+    },
+    {
+      "id": "S21",
+      "tier": "A",
+      "publisher": "Matthew Butterick",
+      "title": "Practical Typography — Line length",
+      "url": "https://practicaltypography.com/line-length.html",
+      "supports": [
+        "Body line length should be controlled for reading comfort; long measures need larger type/leading.",
+        "Typographic rules are context-dependent, not fixed millimetres."
+      ]
+    },
+    {
+      "id": "S22",
+      "tier": "A",
+      "publisher": "Nielsen Norman Group",
+      "title": "Visual Hierarchy: Prioritizing the Elements of Design",
+      "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+      "supports": [
+        "Hierarchy is the deliberate ordering of elements by size, colour, contrast, spacing and position.",
+        "If everything is emphasised, nothing is."
+      ]
+    },
+    {
+      "id": "S23",
+      "tier": "B",
+      "publisher": "Interaction Design Foundation",
+      "title": "Gestalt Principles",
+      "url": "https://www.interaction-design.org/literature/topics/gestalt-principles",
+      "supports": [
+        "Proximity, similarity, continuity, closure and common region explain why grouping works before decoration.",
+        "Whitespace and alignment are structural, not empty space."
+      ]
+    },
+    {
+      "id": "S24",
+      "tier": "A",
+      "publisher": "Edward Tufte",
+      "title": "The Visual Display of Quantitative Information",
+      "url": "https://www.edwardtufte.com/tufte/books_vdqi",
+      "supports": [
+        "Data ink should carry data; chartjunk and redundant decoration reduce clarity.",
+        "Graphical integrity includes honest scales and proportional encoding."
+      ]
+    },
+    {
+      "id": "S25",
+      "tier": "A",
+      "publisher": "Financial Times Chart Doctor",
+      "title": "Visual Vocabulary",
+      "url": "https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary",
+      "supports": [
+        "Chart type should follow the analytical question (comparison, change, distribution, relationship, composition).",
+        "Annotation and source are part of the chart, not an afterthought."
+      ]
+    },
+    {
+      "id": "S26",
+      "tier": "A",
+      "publisher": "Bauhaus-Archiv / Museum für Gestaltung",
+      "title": "Bauhaus.Typography",
+      "url": "https://www.bauhaus.de/en/research/publications/bauhaus-typography/",
+      "supports": [
+        "Bauhaus typography used clear text blocks, concise signs, standardised formats, strong colour/size/position contrast and image-type integration.",
+        "The style is a system of contrasts, not a retro filter."
+      ]
+    },
+    {
+      "id": "S27",
+      "tier": "A",
+      "publisher": "The Museum of Modern Art",
+      "title": "The Modern Poster",
+      "url": "https://www.moma.org/documents/moma_press-release_327503.pdf",
+      "supports": [
+        "The poster has historically been a hybrid of fine art, commerce, photography and typography.",
+        "Poster language changes with printing technology and social context; it is not one historical look."
+      ]
+    },
+    {
+      "id": "S28",
+      "tier": "A",
+      "publisher": "The Design Museum",
+      "title": "Memphis",
+      "url": "https://designmuseum.org/memphis",
+      "supports": [
+        "Memphis (1981) broke modernist rules with bright colour, geometric shapes, bold patterns and haphazard arrangements.",
+        "The movement was deliberately plural: no single formula."
+      ]
+    },
+    {
+      "id": "S29",
+      "tier": "A",
+      "publisher": "The Metropolitan Museum of Art",
+      "title": "Exploring Art Deco Textile and Fashion Designs",
+      "url": "https://www.metmuseum.org/perspectives/art-deco-textile-and-fashion-design",
+      "supports": [
+        "Art Deco combines geometric form, stylised nature, exotic references, machine-age metallics and clean lines.",
+        "Heritage style is a negotiation with technology and craft, not simply gold ornament."
+      ]
+    },
+    {
+      "id": "S30",
+      "tier": "A",
+      "publisher": "RISO",
+      "title": "Tips for Better Dual Color Printing",
+      "url": "https://us.riso.com/wp-content/uploads/assets/manuals/a0LA0000001gAtvMAE.PDF",
+      "supports": [
+        "Risograph is a spot-colour process; overprinting transparent inks creates new colours.",
+        "Limited inks and deliberate registration are production constraints that become visual language."
+      ]
+    },
+    {
+      "id": "S31",
+      "tier": "B",
+      "publisher": "Adobe Express",
+      "title": "Top 10 graphic design trends for 2026",
+      "date": "2025-12-12",
+      "url": "https://www.adobe.com/express/learn/blog/design-trends-2026",
+      "supports": [
+        "2026 trends include sensory/tactile design, exaggerated type, high-energy colour, surreal imagery, organic imperfection, freeform editorial layouts, collage and maximalism.",
+        "The direction is plural: expressive and restrained coexist."
+      ]
+    },
+    {
+      "id": "S32",
+      "tier": "B",
+      "publisher": "D&AD / The Thought Partnership",
+      "title": "D&AD Trend Report 2026 — six themes",
+      "date": "2026-09-30",
+      "url": "https://www.dandad.org/work/annual-2026",
+      "supports": [
+        "Constraint-led creativity, institutional courage and cultural listening are 2026 jury themes.",
+        "Design is judged by what it changes in products, policies and behaviour, not only how it looks."
+      ]
+    },
+    {
+      "id": "S33",
+      "tier": "B",
+      "publisher": "Oatly",
+      "title": "Oatly — brand and packaging",
+      "url": "https://www.oatly.com/",
+      "supports": [
+        "Oatly uses an off-white ground, black type and a deliberately awkward, hand-made voice instead of category food cues.",
+        "A food brand can reject appetite red/yellow and still be recognisable."
+      ]
+    },
+    {
+      "id": "S34",
+      "tier": "B",
+      "publisher": "Liquid Death",
+      "title": "Liquid Death — brand",
+      "url": "https://liquiddeath.com/",
+      "supports": [
+        "Liquid Death uses black/white, heavy-metal typography and a stark can system to make water feel like entertainment.",
+        "Category disruption can be a tone shift, not a new product."
+      ]
+    },
+    {
+      "id": "S35",
+      "tier": "B",
+      "publisher": "Aesop",
+      "title": "Aesop — brand",
+      "url": "https://www.aesop.com/",
+      "supports": [
+        "Aesop's amber glass, paper labels, restrained type and material-led stores make the package and the room the palette.",
+        "Beauty can be quiet and tactile without pink or black-gold."
+      ]
+    },
+    {
+      "id": "S36",
+      "tier": "B",
+      "publisher": "IKEA",
+      "title": "The IKEA logo history and design",
+      "url": "https://www.ikea.com/my/en/this-is-ikea/about-us/the-ikea-logo-history-and-design-pub55d85f50/",
+      "supports": [
+        "IKEA's blue/yellow identity and catalogue grid make product, price and room set legible at shelf scale.",
+        "Retail colour is a recognition system, not a decorative theme."
+      ]
+    },
+    {
+      "id": "S37",
+      "tier": "B",
+      "publisher": "Nike",
+      "title": "Nike — brand",
+      "url": "https://www.nike.com/",
+      "supports": [
+        "Nike's black/white base and single campaign energy colour let action photography and one line carry the page.",
+        "Sports identity can be minimal and still high-energy."
+      ]
+    },
+    {
+      "id": "S38",
+      "tier": "B",
+      "publisher": "Apple",
+      "title": "Apple — product pages",
+      "url": "https://www.apple.com/",
+      "supports": [
+        "Apple uses large product heroes, generous negative space and a narrow type palette.",
+        "Product superiority is shown by isolation and scale, not feature-card density."
+      ]
+    },
+    {
+      "id": "S39",
+      "tier": "B",
+      "publisher": "Airbnb",
+      "title": "Airbnb Newsroom — brand",
+      "url": "https://news.airbnb.com/",
+      "supports": [
+        "Airbnb combines a coral recognition colour, rounded sans and user-generated photography to make travel feel personal.",
+        "A travel brand can be warm and human without sky-blue gradients."
+      ]
+    },
+    {
+      "id": "S40",
+      "tier": "B",
+      "publisher": "Duolingo",
+      "title": "Duolingo Design",
+      "url": "https://design.duolingo.com/",
+      "supports": [
+        "Duolingo uses a mascot-led green system, simple shapes and playful type to make learning approachable.",
+        "Education can be playful without becoming a rainbow."
+      ]
+    },
+    {
+      "id": "S41",
+      "tier": "B",
+      "publisher": "Polestar",
+      "title": "Polestar — journal",
+      "url": "https://www.polestar.com/uk/news/journal-1",
+      "supports": [
+        "Polestar uses monochrome, material detail and restrained typography to signal performance and sustainability.",
+        "Automotive can avoid black/red speed clichés."
+      ]
+    },
+    {
+      "id": "S42",
+      "tier": "B",
+      "publisher": "Patagonia",
+      "title": "Patagonia — brand",
+      "url": "https://www.patagonia.com/",
+      "supports": [
+        "Patagonia uses documentary photography, earth tones and product-in-landscape rather than studio gloss.",
+        "Outdoor brands can make evidence and repair the visual system."
+      ]
+    },
+    {
+      "id": "S43",
+      "tier": "B",
+      "publisher": "Whitney Museum of American Art",
+      "title": "Whitney — brand",
+      "url": "https://whitney.org/",
+      "supports": [
+        "The Whitney's responsive W identity and black/white editorial system let exhibitions supply the colour.",
+        "Cultural identity can be a flexible typographic frame, not a fixed badge."
+      ]
+    },
+    {
+      "id": "S44",
+      "tier": "B",
+      "publisher": "MIT Media Lab",
+      "title": "MIT Media Lab brand portal",
+      "url": "http://www.media.mit.edu/posts/MLBrandPortal/",
+      "supports": [
+        "MIT Media Lab uses black/white, a grid and one secondary colour at a time.",
+        "Research branding can be rigorous without corporate blue."
+      ]
+    },
+    {
+      "id": "S45",
+      "tier": "A",
+      "publisher": "Stripe",
+      "title": "Stripe brand assets",
+      "url": "https://stripe.com/newsroom/brand-assets",
+      "supports": [
+        "Stripe's slate/white ground and blurple brand colour work as a role system across light and dark surfaces.",
+        "Fintech can be distinctive without trite coin or chart imagery."
+      ]
+    },
+    {
+      "id": "S46",
+      "tier": "B",
+      "publisher": "Monzo",
+      "title": "We've had a little makeover",
+      "url": "https://monzo.com/blog/weve-had-a-little-makeover",
+      "supports": [
+        "Monzo uses coral as an object colour (card, button, highlight) against a dark navy/white base.",
+        "A challenger bank can use warmth without turning the whole interface coral."
+      ]
+    },
+    {
+      "id": "S47",
+      "tier": "A",
+      "publisher": "NHS England",
+      "title": "NHS identity — colours",
+      "url": "https://www.england.nhs.uk/nhsidentity/identity-guidelines/colours/",
+      "supports": [
+        "NHS blue is a high-recognition institutional colour; supporting colours are graded by function.",
+        "Healthcare colour is a trust and wayfinding system, not a decoration."
+      ]
+    },
+    {
+      "id": "S48",
+      "tier": "B",
+      "publisher": "Curio / HEYTEA",
+      "title": "HEYTEA — one black line on white paper",
+      "url": "https://designbycurio.com/heytea-line-drawing-tea-2012",
+      "supports": [
+        "HEYTEA uses no chromatic brand colour: one black line, white paper, a neutral grey ramp, Chinese-first type and menu rows.",
+        "A single-line mark can be more distinctive than a colour system."
+      ]
+    },
+    {
+      "id": "S49",
+      "tier": "B",
+      "publisher": "观夏 To Summer",
+      "title": "关于品牌 About Brand",
+      "url": "https://tosummer.cn/cn/about-brand",
+      "supports": [
+        "To Summer builds an Eastern modern identity through restored architecture, Song-style type, octagonal window geometry and material restraint.",
+        "New Chinese is a material and spatial system, not a red-gold pattern."
+      ]
+    },
+    {
+      "id": "S50",
+      "tier": "B",
+      "publisher": "Florasis",
+      "title": "About Florasis",
+      "url": "https://florasis.com/pages/about-us",
+      "supports": [
+        "Florasis uses the xiaoxuanchuang window as a brand mark, Dai-blue/rose/gold as cosmetic material colours, and craft techniques as product narrative.",
+        "Guochao can be specific to craft and place rather than a generic Hanfu filter."
+      ]
+    },
+    {
+      "id": "S51",
+      "tier": "B",
+      "publisher": "36Kr",
+      "title": "luckin coffee 杨飞：一切产品皆可裂变，一切创意皆可分享",
+      "date": "2018-09-03",
+      "url": "https://www.36kr.com/p/1722799751169",
+      "supports": [
+        "Luckin chose a saturated blue cup and deer mark to create a visual hammer against Starbucks green.",
+        "A single object colour repeated across cups and delivery bags can build recognition without advertising."
+      ]
+    },
+    {
+      "id": "S52",
+      "tier": "A",
+      "publisher": "Karl Gerstner / City Tech OpenLab (PDF)",
+      "title": "Designing Programmes",
+      "date": "1964",
+      "url": "https://openlab.citytech.cuny.edu/lange-comd3504-ol02-fa2021/files/2018/10/Gerstner_DesigningProgrammes-1.pdf",
+      "supports": [
+        "The grid is a proportional regulator, not a template: 'the maximum of conformity to a rule with the maximum of freedom'.",
+        "Gerstner's 'mobile grid' for Capital divides one page into 1/2/3/4/5/6 columns, so a single system generates many page types."
+      ]
+    },
+    {
+      "id": "S53",
+      "tier": "A",
+      "publisher": "Josef Müller-Brockmann / City Tech OER",
+      "title": "Grid and Design Philosophy (in Graphic Design Theory)",
+      "date": "1981",
+      "url": "https://openlab.citytech.cuny.edu/comdtheoryoer/topics/international-style-evolution/",
+      "supports": [
+        "The grid is 'a will to systematize, to clarify', not a decorative frame.",
+        "Swiss-style rigour is a method for decisions; the visible skeleton still has to change with the problem."
+      ]
+    },
+    {
+      "id": "S54",
+      "tier": "B",
+      "publisher": "Smashing Magazine",
+      "title": "Inspired Design Decisions: Pressing Matters",
+      "date": "2019-07-11",
+      "url": "https://smashing-media.com/2019/07/inspired-design-decisions-pressing-matters/",
+      "supports": [
+        "Compound grids (2+3, 3+4, 4+6 columns) produce pacing: small modules speed reading up, large ones slow it down.",
+        "A magazine can vary layout style page to page and stay consistent if the grid family and type system are shared."
+      ]
+    },
+    {
+      "id": "S55",
+      "tier": "B",
+      "publisher": "Imprint",
+      "title": "Column Grid vs Modular Grid for Editorial Design",
+      "date": "2026-10-29",
+      "url": "https://imprintmagazine.org/column-grid-vs-modular-grid-editorial-design/",
+      "supports": [
+        "Each grid has a failure mode: column grids drift into 'monotonous columns', modular grids into 'a boxed-in page with too many equal units'.",
+        "The reader's task should choose the grid: sustained reading favours columns, repeated comparison favours modules."
+      ]
+    },
+    {
+      "id": "S56",
+      "tier": "C",
+      "publisher": "Laurent Baumann",
+      "title": "Practical Design Tips — Rhythm",
+      "date": "2023-05-22",
+      "url": "https://lobau.io/design-tips/",
+      "supports": [
+        "A slide deck where every slide uses the same layout is the canonical example of poor rhythm.",
+        "Variety should be constrained by a small set of rules (alternating text/image, thirds), not added at random."
+      ]
+    },
+    {
+      "id": "S57",
+      "tier": "C",
+      "publisher": "DeVry / CDIAT (PDF)",
+      "title": "Building Blocks of Functional Design",
+      "date": "unknown",
+      "url": "https://lms.devry.edu/lms/CourseExport/files/eefbb653-2d19-4c83-9376-b50b031b683b/documents--white-building-blocks-of-functional-design.pdf",
+      "supports": [
+        "'Break out of the two-column or three-column prison': column count should follow what the page is saying.",
+        "Sizing every picture to 1/2/3 columns removes contrast; scale should reflect informational value."
+      ]
+    },
+    {
+      "id": "S58",
+      "tier": "B",
+      "publisher": "J-A-B Graphics",
+      "title": "How to Design a Google Slides or PowerPoint Presentation That Looks Professional: Layout, Fonts, and Color Rules",
+      "date": "2026-09-23",
+      "url": "https://www.j-a-b.net/how-to-design-a-google-slides-or-powerpoint-presentation-that-looks-professional-layout-fonts-and-color-rules/",
+      "supports": [
+        "16:9 is 13.33×7.5in; the outer margin is 5% of slide width (0.67in) on all four sides.",
+        "A 12-column grid with 0.94in columns gives every element a column edge to sit on.",
+        "Spacing steps taken from an 8pt scale keep vertical rhythm consistent."
+      ]
+    },
+    {
+      "id": "S59",
+      "tier": "B",
+      "publisher": "Noxi",
+      "title": "How to Make a Presentation Look Professional: 15 Design Rules (2026)",
+      "date": "2026-09-23",
+      "url": "https://noxi.ai/blog/professional-presentation-design",
+      "supports": [
+        "Use a 12-column grid with margins of roughly 5–7% of the slide width.",
+        "The grid supports 6+6, 4+4+4 and 8+4 splits without inventing a new layout each page.",
+        "Same margins, headline position and footer baseline on every slide is the consistency rule."
+      ]
+    },
+    {
+      "id": "S60",
+      "tier": "B",
+      "publisher": "Preso",
+      "title": "Grids and Alignment: The Invisible Rule Behind Clean Slides",
+      "date": "2026-07-08",
+      "url": "https://www.trypreso.com/blog/grids-alignment-clean-slides",
+      "supports": [
+        "Subtract 40–60px side margins, divide the rest into 12 columns, place guides at each column edge.",
+        "Every text block, image and shape should align to a column boundary.",
+        "A 10in slide with 40px margins gives usable columns of about 73px."
+      ]
+    },
+    {
+      "id": "S61",
+      "tier": "A",
+      "publisher": "Microsoft Support",
+      "title": "Split body text between two slides",
+      "date": "n.d.",
+      "url": "https://support.microsoft.com/en-US/PowerPoint/split-body-text-between-two-slides",
+      "supports": [
+        "AutoFit options appear only on placeholder boxes, not on text boxes.",
+        "The default for placeholders is Shrink text on overflow; turning it off makes overflow visible instead of silently shrinking.",
+        "Overflow is a content problem to fix by splitting or trimming, not a rendering setting."
+      ]
+    },
+    {
+      "id": "S62",
+      "tier": "A",
+      "publisher": "Microsoft Learn Q&A",
+      "title": "Powerpoint - Autofit text not working on Master Slide",
+      "date": "2022-09-23",
+      "url": "https://learn.microsoft.com/en-us/answers/questions/5156918/powerpoint-autofit-text-not-working-on-master-slid?page=3",
+      "supports": [
+        "Title placeholders cap automatic shrink at about 4pt; beyond that the text overflows.",
+        "A drawn text box never inherits placeholder AutoFit behaviour."
+      ]
+    },
+    {
+      "id": "S63",
+      "tier": "B",
+      "publisher": "SlidesMate",
+      "title": "Presentation Fonts: Pairings, Sizes and Export Tips",
+      "date": "2026-01-13",
+      "url": "https://slidesmate.com/blog/presentation-fonts-and-typography",
+      "supports": [
+        "A .pptx that uses a font the recipient lacks gets a substitute face, which can change line breaks and spacing.",
+        "Export does not guarantee the reader sees the same wrapping as the author."
+      ]
+    },
+    {
+      "id": "S64",
+      "tier": "B",
+      "publisher": "WPS Office",
+      "title": "How to Fix PowerPoint Text Moving to New Lines After an Update",
+      "date": "2026-10-13",
+      "url": "https://www.wps.com/office-quick-solution/office-app-problems/how-to-fix-powerpoint-text-moving-to-new-lines-after-an-update/",
+      "supports": [
+        "Missing or substituted fonts are the most common cause of unexpected line breaks between machines.",
+        "Character widths differ enough between faces to push a paragraph onto an extra line."
+      ]
+    },
+    {
+      "id": "S65",
+      "tier": "A",
+      "publisher": "WPS",
+      "title": "ppt表格怎么做才好看：插入、简化、对齐的三步法",
+      "date": "2026-11-12",
+      "url": "https://www.wps.cn/article/ban-gong-ji-qiao-yan-shi-wen-gao-2026-MMuzEiHH.html",
+      "supports": [
+        "Table header 20pt or larger, body 16pt or larger in a projected deck.",
+        "Remove vertical rules; keep only the rule under the header and the bottom rule.",
+        "Rather than shrink type, cut rows so the back row can still read."
+      ]
+    },
+    {
+      "id": "S66",
+      "tier": "A",
+      "publisher": "WPS",
+      "title": "ppt表格怎么做?插入、美化与替代方案",
+      "date": "2026-11-06",
+      "url": "https://www.wps.cn/article/ban-gong-ji-qiao-pai-ban-ji-qiao-2026-dkG5Hwvg.html",
+      "supports": [
+        "More than six rows should be split or summarised; one row per point, not per raw record.",
+        "Remove all vertical lines and the outer frame; keep the header rule and row hairlines.",
+        "Numbers right-aligned, text left-aligned, at most three colours on a page."
+      ]
+    },
+    {
+      "id": "S67",
+      "tier": "A",
+      "publisher": "国家新闻出版署",
+      "title": "学术出版规范 表格 CY/T 170—2019",
+      "date": "2019-05-29",
+      "url": "https://www.nppa.gov.cn/xxgk/fdzdgknr/hybz/202210/P020221004608857498025.pdf",
+      "supports": [
+        "A three-line table keeps only the top rule, the header rule and the bottom rule.",
+        "Header cells are centred; numeric columns align so digits can be compared down the column."
+      ]
+    },
+    {
+      "id": "S68",
+      "tier": "A",
+      "publisher": "华南师范大学学报（自然科学版）",
+      "title": "自然科学学报中图表的规范化",
+      "date": "n.d.",
+      "url": "https://journal-n.scnu.edu.cn/cn/article/pdf/preview/hnsfdxxbzrkxb-1587.pdf",
+      "supports": [
+        "三线表 uses three horizontal rules: top and bottom thick, header rule thin.",
+        "Vertical rules are omitted; the table body carries no horizontal rules."
+      ]
+    },
+    {
+      "id": "S69",
+      "tier": "B",
+      "publisher": "Max Masnick",
+      "title": "Lines in Tables",
+      "date": "n.d.",
+      "url": "https://masnick.org/projects/datatips/guidelines/lines-in-tables/",
+      "supports": [
+        "Use light grey horizontal rules, or none at all; avoid vertical lines.",
+        "Dark or numerous rules add non-data ink and make the numbers harder to scan.",
+        "Tufte's data-ink ratio is the rationale."
+      ]
+    },
+    {
+      "id": "S70",
+      "tier": "A",
+      "publisher": "Edward Tufte / Carnegie Mellon",
+      "title": "The Visual Display of Quantitative Information (chs. 5 and 9)",
+      "date": "2001-01-01",
+      "url": "https://www.stat.cmu.edu/~brian/rm/764-2016/week04/graphs%20and%20tables/Tufte_Visual-Display-of-Quantitative-Information%20-%20Chs%205%20and%209%20.pdf",
+      "supports": [
+        "Grids should be muted or suppressed so they do not compete with the data.",
+        "Dark grid lines are chartjunk; a grey grid is acceptable when a lookup table needs it."
+      ]
+    },
+    {
+      "id": "S71",
+      "tier": "A",
+      "publisher": "Presentation Guild",
+      "title": "How big is big enough? The 8H Rule reveals all",
+      "date": "2022-12-14",
+      "url": "https://presentationguild.org/how-big-big-enough-the-8h-rule-reveals-all/",
+      "supports": [
+        "Keep the last row within 8 screen heights; smallest text at least 1/50 of screen height.",
+        "On a 7.5in tall slide that is about 11pt as an absolute floor, before any comfort margin."
+      ]
+    },
+    {
+      "id": "S72",
+      "tier": "A",
+      "publisher": "Microsoft Support",
+      "title": "Make your PowerPoint presentations accessible to people with disabilities",
+      "date": "n.d.",
+      "url": "https://support.microsoft.com/en-GB/accessibility/powerpoint/make-your-powerpoint-presentations-accessible-to-people-with-disabilities",
+      "supports": [
+        "Use 18pt or larger, sans-serif faces, and sufficient white space.",
+        "Crowded slides make text appear to swim together for readers with dyslexia."
+      ]
+    },
+    {
+      "id": "S73",
+      "tier": "A",
+      "publisher": "W3C",
+      "title": "Requirements for Chinese Text Layout 中文排版需求",
+      "date": "2022-08-01",
+      "url": "https://www.w3.org/TR/2022/DNOTE-clreq-20220801/",
+      "supports": [
+        "Line height = character size + line gap; line gap should stay consistent across a text block.",
+        "A line gap larger than the character size does not improve the reading experience."
+      ]
+    },
+    {
+      "id": "S74",
+      "tier": "A",
+      "publisher": "W3C",
+      "title": "网页内容无障碍指南（WCAG）2.0 中文版",
+      "date": "2014-04-01",
+      "url": "https://www.w3.org/2014/04/WCAG_ZH",
+      "supports": [
+        "Text blocks should support line spacing of at least 1.5× the font size.",
+        "Lines should not exceed about 40 CJK characters when the layout is meant for comfortable reading."
+      ]
+    },
+    {
+      "id": "S75",
+      "tier": "B",
+      "publisher": "IO Tools",
+      "title": "Modular Type Scale — The Math Behind Every Design System's Font Sizes",
+      "date": "2026-06-04",
+      "url": "https://iotools.cloud/zh/journal/modular-type-scale-typography-css/",
+      "supports": [
+        "A type scale is base × ratio^n; 1.125 is subtle, 1.25 is the common default, 1.333 gives headings authority.",
+        "Sizes on one ratio feel related even when the steps are far apart."
+      ]
+    },
+    {
+      "id": "S76",
+      "tier": "B",
+      "publisher": "FontFYI",
+      "title": "为设计系统构建字号体系",
+      "date": "2026-08-20",
+      "url": "https://fontfyi.com/zh-hans/blog/building-type-scale-design-system/",
+      "supports": [
+        "1.200, 1.250 and 1.333 are the practical ratios for a small hierarchy.",
+        "The ratio should be chosen once per system, not per page."
+      ]
+    },
+    {
+      "id": "S77",
+      "tier": "A",
+      "publisher": "清华大学出版社",
+      "title": "版式设计（教材节选）",
+      "date": "2025-10-01",
+      "url": "https://www.tup.tsinghua.edu.cn/upload/books/yz/110750-01.pdf",
+      "supports": [
+        "版面率 is the share of the page covered by text and image.",
+        "High 版面率 feels dense and informative; low 版面率 feels quiet, premium and spacious."
+      ]
+    },
+    {
+      "id": "S78",
+      "tier": "B",
+      "publisher": "优设网",
+      "title": "18000字干货!写给设计师的版式设计基础知识",
+      "date": "2024-04-23",
+      "url": "https://www.uisdc.com/layout-design-23",
+      "supports": [
+        "A smaller 版面率 (more white space) reads as premium; a larger one reads as informational.",
+        "White space is a designed element, not leftover space."
+      ]
+    },
+    {
+      "id": "S79",
+      "tier": "C",
+      "publisher": "豆瓣 / 数艺君",
+      "title": "版式设计中的万能公式!“三率一例”到底是什么?",
+      "date": "2021-09-23",
+      "url": "https://m.douban.com/note/813220660/",
+      "supports": [
+        "The three rates are 版面率, 图版率 and 跳跃率; 跳跃率 is the size contrast between elements.",
+        "High 跳跃率 produces a dramatic page; low 跳跃率 produces a calm one."
+      ]
+    },
+    {
+      "id": "S80",
+      "tier": "A",
+      "publisher": "Morningstar Design",
+      "title": "Data visualization guidelines — responsive axes",
+      "date": "n.d.",
+      "url": "https://design.morningstar.com/systems/data-visualization/guidelines/responsive-design?tab=Elements",
+      "supports": [
+        "Axis ticks and labels must never overlap; aim for five to seven major ticks.",
+        "When space is tight, reduce to two to four ticks before shrinking type.",
+        "Shorten or rename labels before changing the chart's scale."
+      ]
+    },
+    {
+      "id": "S81",
+      "tier": "B",
+      "publisher": "SkillVeris",
+      "title": "Fixing Overlapping Labels and Cramped Tick Marks",
+      "date": "2022-02-14",
+      "url": "https://www.skillveris.com/blog/fix-overlapping-labels-tick-marks",
+      "supports": [
+        "Three to five ticks are usually enough to orient a reader.",
+        "Setting a maximum tick count fixes most crowding in one line of code.",
+        "Shrinking the type is not the fix because it breaks the legibility floor."
+      ]
+    },
+    {
+      "id": "S82",
+      "tier": "A",
+      "publisher": "data.europa.eu",
+      "title": "Data visualisation guide — axes, grids and legends",
+      "date": "n.d.",
+      "url": "https://data.europa.eu/apps/data-visualisation-guide/axes-grids-and-legends",
+      "supports": [
+        "Numeric and date axes should carry at least two and at most eight labels.",
+        "More than eight labels creates a busy axis; fewer labels are required when the chart is small or the labels are long."
+      ]
+    },
+    {
+      "id": "S83",
+      "tier": "B",
+      "publisher": "Syncfusion",
+      "title": "12 Chart Design Tips Every Developer Needs To Know",
+      "date": "2025-11-24",
+      "url": "https://www.syncfusion.com/blogs/post/chart-design-tips-for-every-developer",
+      "supports": [
+        "Keep axis label format and units consistent across the chart.",
+        "Choose explicit tick intervals instead of letting the library guess."
+      ]
+    }
+  ]
+}

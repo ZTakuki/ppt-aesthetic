@@ -1,0 +1,2192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ppt-aesthetic/deck-spec.schema.json",
+  "title": "ppt-aesthetic deck spec",
+  "description": "Deck specification for scripts/build_deck.js. Page types and their constraints.",
+  "type": "object",
+  "required": [
+    "meta",
+    "theme",
+    "slides"
+  ],
+  "properties": {
+    "specVersion": {
+      "type": "string",
+      "description": "Schema version this spec was written for, e.g. 1.6"
+    },
+    "meta": {
+      "type": "object",
+      "required": [
+        "title"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "author": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "language": {
+          "type": "string"
+        },
+        "canvas": {
+          "enum": [
+            "16:9"
+          ],
+          "description": "Only 16:9 is implemented. 4:3 layouts are not supported by the renderers; the build fails early rather than silently letterboxing."
+        },
+        "density": {
+          "enum": [
+            "live",
+            "dual",
+            "document"
+          ],
+          "description": "Delivery mode. live = spoken to a room (body 20pt+, ≤30 words/page); dual = shown and re-read (16pt+); document = read at arm's length (12pt+). Defaults to dual."
+        },
+        "subject": {
+          "enum": [
+            "food",
+            "beverage",
+            "agriculture",
+            "hospitality",
+            "travel",
+            "culture",
+            "retail",
+            "fashion",
+            "beauty",
+            "sports",
+            "gaming",
+            "automotive",
+            "technology",
+            "finance",
+            "healthcare",
+            "education",
+            "government",
+            "manufacturing",
+            "energy",
+            "transport",
+            "real-estate",
+            "nonprofit",
+            "media",
+            "consulting",
+            "personal"
+          ],
+          "description": "Optional subject route used by the colour audit. Unknown values are rejected; omit the field instead of inventing a new subject."
+        },
+        "colorPolicy": {
+          "enum": [
+            "carry",
+            "balanced",
+            "neutral"
+          ],
+          "description": "carry = colour is subject evidence; balanced = colour is seasoning; neutral = colour is hierarchy. Omit to infer from subject."
+        },
+        "framework": {
+          "enum": [
+            "consulting-issue",
+            "investment-memo",
+            "clinical-pathway",
+            "academic-poster",
+            "agency-case",
+            "editorial-feature",
+            "photo-essay",
+            "product-launch",
+            "data-story",
+            "policy-brief",
+            "architecture-review",
+            "workshop"
+          ],
+          "description": "The native document this deck imitates. Declare it for 3+ page decks so portfolio review can compare page sequences."
+        },
+        "arc": {
+          "enum": [
+            "problem-solution",
+            "chronicle",
+            "thesis-evidence",
+            "contrast",
+            "zoom-in",
+            "catalogue"
+          ],
+          "description": "Narrative arc used by plan_sequence.py to place the turn page, the value break and the section dividers. Omit it and the planner falls back to the framework default."
+        },
+        "variation": {
+          "description": "Variation layer control. A string is used as the seed; an object may set deck-level defaults (seed, numbering, ornament, ground, ratio, align, titleZone, gutter, anchor); false or \"off\" freezes the pre-2.6 geometry.",
+          "oneOf": [
+            { "type": "string" },
+            { "type": "boolean" },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "seed": { "type": "string" },
+                "ratio": { "enum": ["5:7", "4:8", "3:7", "5:9", "1:1", "2:3", "3:2", "6:5", "5:6", "7:5", "8:4", "9:5", "7:3"] },
+                "align": { "enum": ["left", "right"] },
+                "titleZone": { "enum": ["top", "upper"] },
+                "gutter": { "enum": [0.34, 0.48, 0.66] },
+                "anchor": { "enum": ["left", "right", "center"] },
+                "numbering": { "enum": ["num", "dash", "dot", "none", "roman"] },
+                "divider": { "enum": ["rule", "gap", "tint", "none"] },
+                "ornament": { "enum": ["none", "corner-tick", "edge-bar", "grid-dots"] },
+                "ground": { "enum": ["plain", "tint-band", "field-left", "field-right", "split-band", "dot-field"] }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "theme": {
+      "type": "object",
+      "required": [
+        "palette"
+      ],
+      "properties": {
+        "palette": {
+          "type": "string",
+          "minLength": 1
+        },
+        "voice": {
+          "enum": [
+            "studio",
+            "grocery",
+            "atelier",
+            "ledger",
+            "terminal",
+            "museum",
+            "workshop",
+            "poster"
+          ],
+          "description": "Typographic voice: margin, heading family, kicker, folio position, footer construction, display/body ratio and leading. One voice per deck; a series must use distinct voices."
+        },
+        "headingFont": {
+          "type": "string"
+        },
+        "bodyFont": {
+          "type": "string"
+        },
+        "monoFont": {
+          "type": "string"
+        },
+        "headingCjk": {
+          "type": "string",
+          "description": "CJK face used when a heading contains CJK characters."
+        },
+        "bodyCjk": {
+          "type": "string",
+          "description": "CJK face for body text containing CJK characters."
+        }
+      }
+    },
+    "direction": {
+      "type": "object",
+      "required": [
+        "concept",
+        "material",
+        "signature",
+        "typeVoice",
+        "paletteLogic",
+        "rhythm",
+        "banned"
+      ],
+      "properties": {
+        "concept": {
+          "type": "string",
+          "minLength": 8
+        },
+        "material": {
+          "type": "string",
+          "minLength": 8
+        },
+        "signature": {
+          "type": "string",
+          "minLength": 8
+        },
+        "typeVoice": {
+          "type": "string",
+          "minLength": 8
+        },
+        "paletteLogic": {
+          "type": "string",
+          "minLength": 8
+        },
+        "rhythm": {
+          "type": "string",
+          "minLength": 8
+        },
+        "banned": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "slides": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "type"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "cover",
+              "cover-type",
+              "statement",
+              "section",
+              "memo",
+              "bullets",
+              "two-column",
+              "metrics",
+              "quote",
+              "table",
+              "chart",
+              "image",
+              "closing",
+              "poster",
+              "editorial",
+              "timeline",
+              "contents",
+              "linework",
+              "display",
+              "matrix",
+              "ledger",
+              "stage",
+              "panel",
+              "zine"
+            ]
+          },
+          "panel": {
+            "enum": [
+              "paper",
+              "dark"
+            ],
+            "description": "Cover split only. 'paper' uses the light paper tone for the text panel; default 'dark'."
+          },
+          "surface": {
+            "enum": [
+              "paper",
+              "dark"
+            ],
+            "description": "Quote/closing only. 'paper' renders on the light paper tone; default 'dark'."
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kicker": {
+            "type": "string"
+          },
+          "takeaway": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "titleWidth": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 13
+          },
+          "highlight": {
+            "type": "object",
+            "required": [
+              "text"
+            ],
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "color": {
+                "type": "string"
+              },
+              "bold": {
+                "type": "boolean"
+              }
+            }
+          },
+          "chart": {
+            "$ref": "#/$defs/chart"
+          },
+          "linework": {
+            "$ref": "#/$defs/linework"
+          },
+          "image": {
+            "type": [
+              "object",
+              "string"
+            ]
+          },
+          "table": {
+            "type": "object"
+          },
+          "metrics": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 4,
+            "items": {
+              "$ref": "#/$defs/metric"
+            }
+          },
+          "bullets": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 5,
+            "items": {
+              "$ref": "#/$defs/bullet"
+            }
+          },
+          "rows": {
+            "oneOf": [
+              {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 6,
+                "items": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 5,
+                  "items": {
+                    "type": [
+                      "string",
+                      "number"
+                    ]
+                  }
+                },
+                "description": "Table rows (array of cell arrays)."
+              },
+              {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 5,
+                "items": {
+                  "$ref": "#/$defs/memoRow"
+                },
+                "description": "Memo rows (label + sentence)."
+              }
+            ]
+          },
+          "treatment": {
+            "type": "object",
+            "description": "Two-ink image treatment applied before embedding (duotone.py).",
+            "required": [
+              "type"
+            ],
+            "properties": {
+              "type": {
+                "enum": [
+                  "duotone",
+                  "riso",
+                  "none"
+                ]
+              },
+              "shadows": {
+                "type": "string",
+                "pattern": "^#?[0-9A-Fa-f]{3,6}$"
+              },
+              "highlights": {
+                "type": "string",
+                "pattern": "^#?[0-9A-Fa-f]{3,6}$"
+              },
+              "halftone": {
+                "type": "integer",
+                "minimum": 2,
+                "maximum": 24
+              },
+              "posterize": {
+                "type": "integer",
+                "minimum": 2,
+                "maximum": 8
+              },
+              "grain": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 0.3
+              },
+              "contrast": {
+                "type": "number",
+                "minimum": 0.5,
+                "maximum": 2
+              },
+              "gamma": {
+                "type": "number",
+                "minimum": 0.5,
+                "maximum": 2.5
+              },
+              "paper": {
+                "type": "string",
+                "pattern": "^#?[0-9A-Fa-f]{3,6}$"
+              },
+              "ink": {
+                "type": "number",
+                "minimum": 0.2,
+                "maximum": 1
+              },
+              "offset": {
+                "type": "string",
+                "pattern": "^-?\\d+,-?\\d+$",
+                "description": "Riso misregistration in px, e.g. \"4,-3\"; needs halftone or flat inks to read."
+              },
+              "focus": {
+                "type": "string",
+                "pattern": "^0?(\\.\\d+)?(,0?(\\.\\d+)?)$",
+                "description": "Crop anchor in 0-1 coordinates, e.g. \"0.35,0.42\"; stops cover-crop from cutting faces."
+              }
+            },
+            "additionalProperties": false
+          },
+          "lines": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 5,
+            "description": "display page: one string or an object with per-line colour/style.",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "text"
+                  ],
+                  "properties": {
+                    "text": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "color": {
+                      "type": "string"
+                    },
+                    "style": {
+                      "enum": [
+                        "outline",
+                        "solid"
+                      ]
+                    },
+                    "fill": {
+                      "type": "string"
+                    },
+                    "stroke": {
+                      "type": "number",
+                      "minimum": 0.5,
+                      "maximum": 6
+                    },
+                    "weight": {
+                      "enum": [
+                        "regular",
+                        "bold"
+                      ]
+                    },
+                    "italic": {
+                      "type": "boolean"
+                    },
+                    "dx": {
+                      "type": "number"
+                    },
+                    "dy": {
+                      "type": "number"
+                    },
+                    "gap": {
+                      "type": "number",
+                      "minimum": 0.4,
+                      "maximum": 2.5
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              ]
+            }
+          },
+          "size": {
+            "type": "number",
+            "minimum": 28,
+            "maximum": 220
+          },
+          "align": {
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ]
+          },
+          "rotate": {
+            "type": "number",
+            "minimum": -15,
+            "maximum": 15
+          },
+          "lineHeight": {
+            "type": "number",
+            "minimum": 0.7,
+            "maximum": 1.4
+          },
+          "tracking": {
+            "type": "number",
+            "minimum": -6,
+            "maximum": 12
+          },
+          "field": {
+            "type": "object",
+            "properties": {
+              "color": {
+                "type": "string"
+              },
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              },
+              "w": {
+                "type": "number"
+              },
+              "h": {
+                "type": "number"
+              }
+            },
+            "additionalProperties": false
+          },
+          "blocks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "x",
+                "y",
+                "w",
+                "h"
+              ],
+              "properties": {
+                "color": {
+                  "type": "string"
+                },
+                "x": {
+                  "type": "number"
+                },
+                "y": {
+                  "type": "number"
+                },
+                "w": {
+                  "type": "number"
+                },
+                "h": {
+                  "type": "number"
+                },
+                "line": {
+                  "type": "string"
+                },
+                "lineWidth": {
+                  "type": "number"
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "caption": {
+            "type": "string"
+          },
+          "captionPos": {
+            "enum": [
+              "bottom-left",
+              "bottom-right",
+              "top-left",
+              "top-right"
+            ]
+          },
+          "captionColor": {
+            "type": "string"
+          },
+          "captionSize": {
+            "type": "number",
+            "minimum": 8,
+            "maximum": 24
+          },
+          "foot": {
+            "type": "string"
+          },
+          "rule": {
+            "type": "object",
+            "properties": {
+              "y": {
+                "type": "number"
+              },
+              "x": {
+                "type": "number"
+              },
+              "w": {
+                "type": "number"
+              },
+              "color": {
+                "type": "string"
+              },
+              "width": {
+                "type": "number"
+              }
+            },
+            "additionalProperties": false
+          },
+          "titleZone": {
+            "type": "string",
+            "enum": [
+              "top",
+              "upper",
+              "middle"
+            ],
+            "description": "Named vertical zone for the title when no explicit y is given; keeps title drift finite."
+          },
+          "number": {
+            "type": "string"
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "body": {
+            "type": "string"
+          },
+          "bodyY": {
+            "type": "number"
+          },
+          "variant": {
+            "type": "string"
+          },
+          "composition": {
+            "type": "object",
+            "description": "Per-page override of the variation layer (scripts/lib/variation.js). Omit it and the deck seed decides; write it when a page must not take the automatic value.",
+            "additionalProperties": false,
+            "properties": {
+              "ratio": {
+                "enum": ["5:7", "4:8", "3:7", "5:9", "1:1", "2:3", "3:2", "6:5", "5:6", "7:5", "8:4", "9:5", "7:3"],
+                "description": "primary:secondary column split. The automatic set never lands between 0.42 and 0.58 of the content width; 1:1 and the near-equal ratios are explicit-only because audit_layout flags them as EQUAL_COLUMNS."
+              },
+              "align": {
+                "enum": ["left", "right"],
+                "description": "Which side carries the primary (wider) column."
+              },
+              "titleZone": {
+                "enum": ["top", "upper"],
+                "description": "Vertical position of the title block on content pages."
+              },
+              "gutter": {
+                "enum": [0.34, 0.48, 0.66],
+                "description": "Column gutter in inches."
+              },
+              "anchor": {
+                "enum": ["left", "right", "center"],
+                "description": "Horizontal anchor for statement-like pages (section, statement, quote, closing)."
+              }
+            }
+          },
+          "detail": {
+            "type": "object",
+            "description": "House-style details: list numbering, divider construction, ornament.",
+            "additionalProperties": false,
+            "properties": {
+              "numbering": { "enum": ["num", "dash", "dot", "none", "roman"] },
+              "divider": { "enum": ["rule", "gap", "tint", "none"] },
+              "ornament": { "enum": ["none", "corner-tick", "edge-bar", "grid-dots"] }
+            }
+          },
+          "ground": {
+            "enum": ["plain", "tint-band", "field-left", "field-right", "split-band", "dot-field"],
+            "description": "Ground treatment behind a content page. Drawn from the neutral ramp so it never changes the deck's colour budget. Ignored on statement-like pages, which own the whole canvas."
+          },
+          "layout": {
+            "type": "string"
+          },
+          "textSide": {
+            "enum": [
+              "left",
+              "right"
+            ]
+          },
+          "scrim": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.92
+          },
+          "scrimColor": {
+            "type": "string"
+          },
+          "textColor": {
+            "type": "string"
+          },
+          "tone": {
+            "enum": [
+              "light",
+              "dark",
+              "accent"
+            ]
+          },
+          "motif": {
+            "type": "string"
+          },
+          "motifY": {
+            "type": "number"
+          },
+          "contact": {
+            "type": "string"
+          },
+          "points": {
+            "type": "array",
+            "maxItems": 4,
+            "items": {
+              "$ref": "#/$defs/editorialPoint"
+            }
+          },
+          "sections": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 5,
+            "items": {
+              "$ref": "#/$defs/sectionItem"
+            }
+          },
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 5,
+            "items": {
+              "$ref": "#/$defs/timelineItem"
+            }
+          },
+          "left": {
+            "$ref": "#/$defs/side"
+          },
+          "right": {
+            "$ref": "#/$defs/side"
+          },
+          "headers": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 5,
+            "items": {
+              "type": "string"
+            }
+          },
+          "source": {
+            "type": "string"
+          },
+          "images": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "string"
+            }
+          },
+          "captions": {
+            "type": "array",
+            "maxItems": 2,
+            "items": {
+              "type": "string"
+            }
+          },
+          "treatments": {
+            "type": "array",
+            "maxItems": 2,
+            "items": {
+              "type": "object"
+            }
+          },
+          "credit": {
+            "type": "string"
+          },
+          "imageBrief": {
+            "$ref": "#/$defs/imageBrief"
+          },
+          "meta": {
+            "type": "string"
+          },
+          "index": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string"
+          },
+          "attribution": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "columns": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 2
+          },
+          "footnote": {
+            "type": "string"
+          },
+          "captionW": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "altText": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "w": {
+            "type": "number"
+          },
+          "sub": {
+            "type": "string"
+          },
+          "textPosition": {
+            "enum": [
+              "top",
+              "bottom"
+            ]
+          },
+          "object": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4,
+            "description": "stage: the single glyph/number/word that carries the page."
+          },
+          "objectSize": {
+            "type": "number",
+            "minimum": 120,
+            "maximum": 340
+          },
+          "objectLabel": {
+            "type": "string"
+          },
+          "annotations": {
+            "type": "array",
+            "maxItems": 3,
+            "items": {
+              "$ref": "#/$defs/stageAnnotation"
+            }
+          },
+          "annotation": {
+            "type": "string",
+            "description": "zine: margin note."
+          },
+          "axes": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "x",
+              "y"
+            ],
+            "properties": {
+              "x": {
+                "$ref": "#/$defs/axisPair"
+              },
+              "y": {
+                "$ref": "#/$defs/axisPair"
+              }
+            }
+          },
+          "quadrants": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": {
+              "$ref": "#/$defs/quadrant"
+            }
+          },
+          "side": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "description": "panel: which side the field occupies."
+          },
+          "panelKicker": {
+            "type": "string"
+          },
+          "ledgerRows": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 10,
+            "items": {
+              "$ref": "#/$defs/ledgerRow"
+            }
+          },
+          "total": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "value": {
+                "type": "string"
+              }
+            }
+          },
+          "unitLabel": {
+            "type": "string"
+          },
+          "colLabel": {
+            "type": "string"
+          },
+          "valueLabel": {
+            "type": "string"
+          },
+          "captionX": {
+            "type": "number"
+          },
+          "captionY": {
+            "type": "number"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "enum": [
+                    "chart"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "chart"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "linework"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "linework"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "display"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "lines"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "cover"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "cover-type"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "section"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "statement"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "bullets"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title",
+                "bullets"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "two-column"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title",
+                "left",
+                "right"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "memo"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title",
+                "rows"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "metrics"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title",
+                "metrics"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "chart"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title",
+                "chart"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "table"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title",
+                "headers",
+                "rows",
+                "source"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "quote"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "quote"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "closing"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "poster"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "editorial"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "timeline"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title",
+                "items"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "contents"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title",
+                "sections"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "linework"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "title",
+                "linework"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "display"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "lines"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "image"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "required": [
+                "imageBrief"
+              ],
+              "anyOf": [
+                {
+                  "required": [
+                    "image"
+                  ]
+                },
+                {
+                  "required": [
+                    "images"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "cover"
+                },
+                "variant": {
+                  "const": "image"
+                }
+              },
+              "required": [
+                "type",
+                "variant"
+              ]
+            },
+            "then": {
+              "required": [
+                "image",
+                "imageBrief"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "table"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "properties": {
+                "rows": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 6,
+                  "items": {
+                    "type": "array",
+                    "minItems": 1,
+                    "maxItems": 5,
+                    "items": {
+                      "type": [
+                        "string",
+                        "number"
+                      ]
+                    }
+                  }
+                },
+                "headers": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 5,
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "source": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "memo"
+                }
+              },
+              "required": [
+                "type"
+              ]
+            },
+            "then": {
+              "properties": {
+                "rows": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 5,
+                  "items": {
+                    "$ref": "#/$defs/memoRow"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "additionalProperties": false
+      }
+    },
+    "style": {
+      "type": "object",
+      "description": "Rule profile and style family. Omit for the restrained default.",
+      "properties": {
+        "mode": {
+          "enum": [
+            "restrained",
+            "expressive"
+          ],
+          "default": "restrained",
+          "description": "restrained = quiet corporate/editorial; expressive = poster/ad-school (saturation, big type, broken grid allowed)."
+        },
+        "family": {
+          "enum": [
+            "swiss-international",
+            "acid-rave",
+            "y2k-chrome",
+            "riso-zine",
+            "hyper-collage",
+            "electric-brights",
+            "ultraviolet-nocturne",
+            "quiet-luxe",
+            "editorial-mono",
+            "archive-warm"
+          ],
+          "description": "Named style family from references/style-atlas.md. Palette choice should back it up."
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "chart": {
+      "type": "object",
+      "required": [
+        "type",
+        "categories",
+        "series",
+        "unit",
+        "source"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "bar",
+            "column",
+            "histogram",
+            "horizontalBar",
+            "horizontal-bar",
+            "line",
+            "pie",
+            "doughnut",
+            "donut"
+          ]
+        },
+        "variant": {
+          "type": "string"
+        },
+        "layout": {
+          "enum": [
+            "editorial",
+            "full"
+          ]
+        },
+        "categories": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "string"
+          }
+        },
+        "series": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "values"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "values": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          }
+        },
+        "unit": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "showLegend": {
+          "type": "boolean"
+        },
+        "showValue": {
+          "type": "boolean"
+        },
+        "showPercent": {
+          "type": "boolean"
+        },
+        "dataLabelFormatCode": {
+          "type": "string"
+        },
+        "majorUnit": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "minValue": {
+          "type": "number"
+        },
+        "maxValue": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "holeSize": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 90
+        },
+        "lineSmooth": {
+          "type": "boolean"
+        },
+        "lineSize": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "barGapWidthPct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 500
+        },
+        "grid": {
+          "enum": [
+            "none",
+            "hairline"
+          ]
+        },
+        "referenceLine": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "properties": {
+            "value": {
+              "type": "number"
+            },
+            "label": {
+              "type": "string"
+            },
+            "dashType": {
+              "type": "string"
+            },
+            "color": {
+              "type": "string"
+            }
+          }
+        },
+        "annotations": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": [
+              "text"
+            ],
+            "properties": {
+              "series": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "index": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "category": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              },
+              "side": {
+                "enum": [
+                  "above",
+                  "below",
+                  "left",
+                  "right"
+                ]
+              },
+              "dx": {
+                "type": "number"
+              },
+              "dy": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "centerLabel": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string"
+            },
+            "label": {
+              "type": "string"
+            }
+          }
+        },
+        "colors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 6
+        },
+        "altText": {
+          "type": "string"
+        },
+        "sourceUrl": {
+          "type": "string"
+        },
+        "retrieved": {
+          "type": "string"
+        },
+        "sourceType": {
+          "enum": [
+            "open-data",
+            "official-statistics",
+            "academic",
+            "public-domain",
+            "self-measured",
+            "client-provided"
+          ]
+        },
+        "license": {
+          "type": "string"
+        },
+        "dataLabelPosition": {
+          "type": "string"
+        },
+        "dataLabelColor": {
+          "type": "string"
+        },
+        "legendPos": {
+          "enum": [
+            "b",
+            "t",
+            "l",
+            "r",
+            "tr"
+          ]
+        },
+        "lineDataSymbol": {
+          "type": "string"
+        },
+        "headroom": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "enum": [
+                  "pie",
+                  "doughnut",
+                  "donut"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "categories": {
+                "maxItems": 5
+              },
+              "series": {
+                "maxItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "histogram"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "barGapWidthPct": {
+                "const": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "linework": {
+      "type": "object",
+      "required": [
+        "mode"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "route",
+            "contour"
+          ]
+        },
+        "points": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": [
+              "x",
+              "y"
+            ],
+            "properties": {
+              "x": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "y": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "label": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              },
+              "side": {
+                "enum": [
+                  "above",
+                  "below",
+                  "left",
+                  "right"
+                ]
+              },
+              "marker": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "paths": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": [
+              "points"
+            ],
+            "properties": {
+              "points": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 10,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "x",
+                    "y"
+                  ],
+                  "properties": {
+                    "x": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "y": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    }
+                  }
+                }
+              },
+              "tone": {
+                "enum": [
+                  "ink",
+                  "accent",
+                  "muted"
+                ]
+              },
+              "color": {
+                "type": "string"
+              },
+              "width": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "dashType": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "labels": {
+          "type": "array",
+          "maxItems": 6,
+          "items": {
+            "type": "object"
+          }
+        },
+        "annotations": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "object"
+          }
+        },
+        "accentFrom": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "dashedFrom": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "arrow": {
+          "type": "boolean"
+        },
+        "grid": {
+          "type": "boolean"
+        },
+        "legend": {
+          "type": "boolean"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "route"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "points"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "contour"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "paths"
+            ]
+          }
+        }
+      ]
+    },
+    "imageBrief": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "subject",
+        "purpose",
+        "sourceType",
+        "alt"
+      ],
+      "properties": {
+        "subject": {
+          "type": "string",
+          "minLength": 4
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 6
+        },
+        "sourceType": {
+          "enum": [
+            "client-owned",
+            "commissioned",
+            "licensed",
+            "public-domain",
+            "ai-concept",
+            "editorial",
+            "procedural",
+            "placeholder"
+          ]
+        },
+        "license": {
+          "type": "string"
+        },
+        "credit": {
+          "type": "string"
+        },
+        "disclosure": {
+          "type": "string"
+        },
+        "notEvidence": {
+          "type": "boolean"
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 4
+        }
+      }
+    },
+    "memoRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "text"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "bullet": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text"
+          ],
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "detail": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "metric": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "label"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "timelineItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "title"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "body": {
+          "type": "string"
+        }
+      }
+    },
+    "sectionItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title"
+      ],
+      "properties": {
+        "no": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "detail": {
+          "type": "string"
+        },
+        "page": {
+          "type": "string"
+        }
+      }
+    },
+    "side": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "heading"
+      ],
+      "properties": {
+        "heading": {
+          "type": "string",
+          "minLength": 1
+        },
+        "body": {
+          "type": "string"
+        },
+        "bullets": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "editorialPoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "detail": {
+          "type": "string"
+        }
+      }
+    },
+    "ledgerRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "quadrant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string"
+        },
+        "tone": {
+          "enum": [
+            "accent",
+            "light",
+            "dark"
+          ]
+        },
+        "highlight": {
+          "type": "boolean"
+        }
+      }
+    },
+    "stageAnnotation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "k"
+      ],
+      "properties": {
+        "k": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "axisPair": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "low": {
+          "type": "string"
+        },
+        "high": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

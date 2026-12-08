@@ -1,0 +1,213 @@
+{
+  "deck": "demo/line-chart-craft.pptx",
+  "slide_count": 5,
+  "score": 100,
+  "verdict": "PASS",
+  "summary": {
+    "title_zones": 2,
+    "margin_pages": [],
+    "equal_column_pages": [],
+    "small_image_pages": [],
+    "grid_loose_pages": [
+      2
+    ]
+  },
+  "findings": [],
+  "slides": [
+    {
+      "slide": 1,
+      "title": {
+        "text": "先画一条 能走通的线。",
+        "x": 0.75,
+        "y": 1.3,
+        "font": 88.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "PPT AESTHETIC / 2026.12",
+          "x": 8.98,
+          "nearest_col": 8,
+          "off_in": 0.13
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    },
+    {
+      "slide": 2,
+      "title": {
+        "text": "一条线，先让人看见路径。",
+        "x": 0.7,
+        "y": 0.55,
+        "font": 38.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "LINE SYSTEM / 01",
+          "x": 9.43,
+          "nearest_col": 9,
+          "off_in": 0.44
+        },
+        {
+          "text": "出口",
+          "x": 10.63,
+          "nearest_col": 10,
+          "off_in": 0.26
+        },
+        {
+          "text": "河岸 / 新动线",
+          "x": 10.63,
+          "nearest_col": 10,
+          "off_in": 0.26
+        },
+        {
+          "text": "拐一次，视线才转弯。",
+          "x": 3.98,
+          "nearest_col": 3,
+          "off_in": 0.22
+        },
+        {
+          "text": "新开口 / 2026.10",
+          "x": 3.98,
+          "nearest_col": 3,
+          "off_in": 0.22
+        },
+        {
+          "text": "最后一段用虚线。",
+          "x": 8.36,
+          "nearest_col": 8,
+          "off_in": 0.5
+        },
+        {
+          "text": "待验证 / 第二次到访",
+          "x": 8.36,
+          "nearest_col": 8,
+          "off_in": 0.5
+        },
+        {
+          "text": "虚线 / 待验证",
+          "x": 11.6,
+          "nearest_col": 11,
+          "off_in": 0.31
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    },
+    {
+      "slide": 3,
+      "title": {
+        "text": "预算不是平均分，是先保住结构。",
+        "x": 0.7,
+        "y": 0.55,
+        "font": 32.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "100%",
+          "x": 2.9,
+          "nearest_col": 2,
+          "off_in": 0.16
+        },
+        {
+          "text": "一次改造",
+          "x": 3.15,
+          "nearest_col": 2,
+          "off_in": 0.41
+        },
+        {
+          "text": "结构拿走 42%，但它决定了其余 58% 能不能成立",
+          "x": 9.15,
+          "nearest_col": 8,
+          "off_in": 0.29
+        },
+        {
+          "text": "来源：Atelier North 预算表，2026（",
+          "x": 9.15,
+          "nearest_col": 8,
+          "off_in": 0.29
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    },
+    {
+      "slide": 4,
+      "title": {
+        "text": "重开之后，停留不是冲高，是变长。",
+        "x": 0.7,
+        "y": 0.55,
+        "font": 32.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "目标 55 分钟",
+          "x": 1.23,
+          "nearest_col": 1,
+          "off_in": 0.49
+        },
+        {
+          "text": "+23 分钟",
+          "x": 6.44,
+          "nearest_col": 6,
+          "off_in": 0.37
+        },
+        {
+          "text": "第 5 月 / 第二次到访",
+          "x": 6.44,
+          "nearest_col": 6,
+          "off_in": 0.37
+        },
+        {
+          "text": "增长来自第二次到访，不是开业当天的人流。",
+          "x": 9.15,
+          "nearest_col": 8,
+          "off_in": 0.29
+        },
+        {
+          "text": "来源：Atelier North 访客记录，2026",
+          "x": 9.15,
+          "nearest_col": 8,
+          "off_in": 0.29
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    },
+    {
+      "slide": 5,
+      "title": {
+        "text": "两次开门之后，人才开始留下。",
+        "x": 0.7,
+        "y": 0.55,
+        "font": 32.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "不是一条更漂亮的线，是一条更晚才平的线。",
+          "x": 9.15,
+          "nearest_col": 8,
+          "off_in": 0.29
+        },
+        {
+          "text": "来源：Atelier North 访客记录，2026",
+          "x": 9.15,
+          "nearest_col": 8,
+          "off_in": 0.29
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    }
+  ]
+}

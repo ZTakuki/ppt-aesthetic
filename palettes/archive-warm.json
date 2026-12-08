@@ -1,0 +1,68 @@
+{
+  "name": "archive-warm",
+  "description": "Warm paper ground, oxblood material, sage support, brass signal. Built for cultural/editorial decks that need a second material colour without becoming a rainbow.",
+  "light": {
+    "1": "#FBF8F2",
+    "2": "#F7F1E7",
+    "3": "#F0E8DA",
+    "4": "#E5DAC7",
+    "5": "#D6C7AF",
+    "6": "#C4B295",
+    "7": "#AE9978",
+    "8": "#947D5C",
+    "9": "#776348",
+    "10": "#5A4935",
+    "11": "#3E3226",
+    "12": "#251E17"
+  },
+  "dark": {
+    "1": "#12100D",
+    "2": "#17140F",
+    "3": "#1D1914",
+    "4": "#25201A",
+    "5": "#2F2821",
+    "6": "#3A3229",
+    "7": "#473D32",
+    "8": "#584B3D",
+    "9": "#6D5C49",
+    "10": "#867258",
+    "11": "#A99170",
+    "12": "#D8C7AC"
+  },
+  "roles": {
+    "light": {
+      "bg": "#F3EEE4",
+      "surface": "#E9E1D4",
+      "surfaceAlt": "#DCD1BF",
+      "border": "#C9BCA8",
+      "borderStrong": "#7E5F33",
+      "solid": "#7A2E2A",
+      "solidHover": "#63231F",
+      "text": "#1C1A17",
+      "textMuted": "#5E574D",
+      "accent": "#4F6150",
+      "onAccent": "#F3EEE4",
+      "onAccentMuted": "#E3C9C0",
+      "support": "#7E5F33",
+      "supportMuted": "#A98C63",
+      "link": "#63231F"
+    },
+    "dark": {
+      "bg": "#14110E",
+      "surface": "#1A1612",
+      "surfaceAlt": "#211C17",
+      "border": "#3E3226",
+      "borderStrong": "#8F7654",
+      "solid": "#7A2E2A",
+      "solidHover": "#8E3A34",
+      "text": "#F3EEE4",
+      "textMuted": "#C4B39A",
+      "accent": "#A9BFA5",
+      "onAccent": "#F3EEE4",
+      "onAccentMuted": "#E3C9C0",
+      "support": "#D9B48A",
+      "supportMuted": "#8F7654",
+      "link": "#D9B48A"
+    }
+  }
+}

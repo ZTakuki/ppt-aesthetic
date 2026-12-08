@@ -1,0 +1,85 @@
+{
+  "file": "examples/real-photo-cover.example.json",
+  "summary": {
+    "images": 1,
+    "score": 100,
+    "verdict": "PASS",
+    "by_severity": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "findings": 0
+  },
+  "images": [
+    {
+      "page": 1,
+      "kind": "cover",
+      "path": "demo/assets/nasa-south-america-night.jpg",
+      "width": 1600,
+      "height": 900,
+      "aspect": 1.778,
+      "scrim": 0.46,
+      "contrast": [
+        {
+          "label": "kicker",
+          "box_in": [
+            0.8999999999999999,
+            3.52,
+            8.3,
+            0.3
+          ],
+          "image_luminance": 0.008,
+          "final_luminance": 0.0068,
+          "contrast": 16.89,
+          "std": 0.079,
+          "threshold": 4.5
+        },
+        {
+          "label": "title",
+          "box_in": [
+            0.8999999999999999,
+            3.92,
+            8.3,
+            1.82
+          ],
+          "image_luminance": 0.0073,
+          "final_luminance": 0.0064,
+          "contrast": 16.99,
+          "std": 0.077,
+          "threshold": 3.0
+        },
+        {
+          "label": "subtitle",
+          "box_in": [
+            0.8999999999999999,
+            5.78,
+            6.3,
+            0.7
+          ],
+          "image_luminance": 0.0094,
+          "final_luminance": 0.0075,
+          "contrast": 16.67,
+          "std": 0.082,
+          "threshold": 4.5
+        },
+        {
+          "label": "note",
+          "box_in": [
+            0.8999999999999999,
+            6.55,
+            6.0,
+            0.3
+          ],
+          "image_luminance": 0.0099,
+          "final_luminance": 0.0078,
+          "contrast": 16.58,
+          "std": 0.078,
+          "threshold": 4.5
+        }
+      ]
+    }
+  ],
+  "findings": []
+}

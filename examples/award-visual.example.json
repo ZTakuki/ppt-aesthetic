@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "title": "让旧仓库，重新学会呼吸",
+    "subtitle": "ATELIER NORTH / 空间改造提案",
+    "author": "ATELIER NORTH",
+    "date": "2026-12-04",
+    "language": "zh-CN",
+    "canvas": "16:9"
+  },
+  "theme": {
+    "palette": "palettes/archive-warm.json",
+    "headingFont": "Noto Serif CJK SC",
+    "bodyFont": "Noto Sans CJK SC",
+    "monoFont": "Noto Sans Mono"
+  },
+  "direction": {
+    "concept": "把一座被隔墙切碎的旧仓库，改回一座会呼吸的展厅；不是复古，是重新读光。",
+    "material": "旧砖、钢窗、磨砂玻璃、黄铜、暖纸、现场的光。",
+    "signature": "一条从西墙光带延伸到入口的细线；它只在封面、主张、收尾出现三次。",
+    "typeVoice": "标题用宋，正文用黑，数据/编号用等宽；标题大，元信息小。",
+    "paletteLogic": "暖纸 ground 承担阅读，近黑承担停顿，牛血红只做 material/poster，鼠尾草做编号，旧金只做规则线；照片色不参与品牌配色。",
+    "rhythm": "深色封面 → 浅色洞察 → 牛血主张 → 浅色数据 → 浅色时间轴 → 深色收尾；整页彩色只出现一次。",
+    "banned": [
+      "工业风黑白灰",
+      "满屏黄铜",
+      "三栏等宽图标卡",
+      "紫蓝渐变",
+      "发光/玻璃拟态"
+    ]
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "ATELIER NORTH / 2027",
+      "title": "让旧仓库，\n重新学会呼吸。",
+      "subtitle": "一次空间改造提案：先保留，再打开。",
+      "note": "模板演示 / 非真实客户",
+      "notes": "开场只讲一件事：这不是翻新，是重新读光。停两秒，再翻页。",
+      "motif": "horizon",
+      "motifY": 5.98
+    },
+    {
+      "type": "editorial",
+      "kicker": "01 / 读现场",
+      "title": "我们先读光，\n再画墙。",
+      "body": "仓库的问题不是旧，是光和人的动线被后加的隔墙切断了。先找出值得保留的结构，再决定拆什么。",
+      "points": [
+        {
+          "title": "光",
+          "detail": "先保留西墙的光，再谈材料。"
+        },
+        {
+          "title": "动线",
+          "detail": "看得见的路，比指示牌更有效。"
+        },
+        {
+          "title": "材料",
+          "detail": "旧砖不翻新，只重新照亮。"
+        }
+      ],
+      "note": "三条观察，一条主线：先保留，再打开。",
+      "motif": "horizon",
+      "motifY": 5.86,
+      "notes": "这一页只讲方法，不讲风格；三条观察要能直接被现场照片验证。",
+      "highlight": {
+        "text": "先读光",
+        "color": "#7A2E2A"
+      }
+    },
+    {
+      "type": "poster",
+      "tone": "accent",
+      "kicker": "02 / 主张",
+      "title": "先保留，\n再打开。",
+      "body": "不拆掉所有东西。先找出值得留下的结构，再打开光。",
+      "meta": "ATELIER NORTH / 2027",
+      "footnote": "模板演示 / 非真实客户",
+      "motif": "bend",
+      "motifY": 5.95,
+      "notes": "全场唯一的牛血红整页。停两秒，让这句话成立；不要急着讲施工。",
+      "highlight": {
+        "text": "再打开",
+        "color": "#E3C9C0"
+      }
+    },
+    {
+      "type": "metrics",
+      "variant": "asymmetric",
+      "kicker": "03 / 判断",
+      "title": "多数的停留，发生在没有座椅的地方。",
+      "metrics": [
+        {
+          "value": "大多数",
+          "label": "停留发生在没有座椅的地方",
+          "note": "结构示例：观众愿意靠墙、靠窗、靠台阶（定性观察，无百分比）"
+        },
+        {
+          "value": "3 处",
+          "label": "原有结构保留",
+          "note": "砖拱、钢窗、西墙"
+        },
+        {
+          "value": "40 m",
+          "label": "新增可视动线",
+          "note": "从入口到西墙，不设指示牌"
+        }
+      ],
+      "takeaway": "不是让人坐下，是让人愿意停下来。",
+      "notes": "先讲结论，再解释口径；本页只用定性观察，不给百分比。",
+      "highlight": {
+        "text": "没有座椅",
+        "color": "#7A2E2A"
+      }
+    },
+    {
+      "type": "timeline",
+      "title": "改造不是一次施工，是三次开门。",
+      "items": [
+        {
+          "label": "01",
+          "title": "读现场",
+          "body": "两周：测光、记录动线、标记不拆清单。"
+        },
+        {
+          "label": "02",
+          "title": "做样板",
+          "body": "六周：用 1:1 光墙和一段动线做样板。"
+        },
+        {
+          "label": "03",
+          "title": "全展开",
+          "body": "十二周：按样板放大，保留现场调整的余地。"
+        }
+      ],
+      "takeaway": "先做一段能走的路，再决定整座仓库怎么打开。",
+      "notes": "时间轴只放真实阶段；每一阶段都要有一个可验收的动作。",
+      "highlight": {
+        "text": "三次开门",
+        "color": "#7A2E2A"
+      }
+    },
+    {
+      "type": "closing",
+      "variant": "plain",
+      "kicker": "下一步 / NEXT",
+      "title": "下一步：先看一次现场。",
+      "body": "带一张平面图、一支测光表、一份不拆清单。先走一遍，再谈风格。",
+      "contact": "ATELIER NORTH / hello@atelier-north.example",
+      "motif": "horizon",
+      "motifY": 6.3,
+      "notes": "结尾给一个可执行的小步骤，不要用“谢谢聆听”收尾。",
+      "highlight": {
+        "text": "先看一次现场",
+        "color": "#D9B48A"
+      },
+      "bodyY": 3.6
+    }
+  ]
+}

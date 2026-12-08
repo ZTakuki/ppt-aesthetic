@@ -1,0 +1,23 @@
+{
+  "file": "/home/user/Doubao/chats/38458333310385666/ppt-aesthetic/demo/acid-editorial.pptx",
+  "slides": 6,
+  "mode": "expressive",
+  "ai_flavor_score": 2,
+  "verdict": "低：没有明显 AI 默认值",
+  "findings": 1,
+  "by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 1
+  },
+  "details": [
+    {
+      "slide": 2,
+      "severity": "low",
+      "code": "ACID_GREEN",
+      "message": "近黑底 + 荧光绿点缀：表现型模式下属合法方向，但要确认是整体气候，而不是一个孤立的绿。",
+      "fix": "若走 Acid 路线，让荧光色承担满版色块/大字/图像处理；只点缀一处会退回“AI 高级感”默认。"
+    }
+  ]
+}

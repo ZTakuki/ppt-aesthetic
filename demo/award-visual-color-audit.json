@@ -1,0 +1,212 @@
+{
+  "deck": "demo/award-visual.pptx",
+  "slide_count": 6,
+  "score": 100,
+  "verdict": "PASS",
+  "summary": {
+    "avg_neutral_share": 83.0,
+    "avg_chromatic_share": 17.0,
+    "max_hue_families": 2,
+    "unique_chromatic_colours": 4,
+    "colour_field_pages": 1
+  },
+  "findings": [],
+  "slides": [
+    {
+      "slide": 1,
+      "ground": "#14110E",
+      "neutral_share": 98.4,
+      "chromatic_share": 1.6,
+      "families": {
+        "orange": 1.6
+      },
+      "chromatic": [
+        {
+          "hex": "#14110E",
+          "share": 90.9,
+          "family": "neutral"
+        },
+        {
+          "hex": "#F3EEE4",
+          "share": 7.5,
+          "family": "neutral"
+        },
+        {
+          "hex": "#C4B39A",
+          "share": 1.6,
+          "family": "orange"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": false,
+      "notes": []
+    },
+    {
+      "slide": 2,
+      "ground": "#F3EEE4",
+      "neutral_share": 99.2,
+      "chromatic_share": 0.8,
+      "families": {},
+      "chromatic": [
+        {
+          "hex": "#F3EEE4",
+          "share": 94.2,
+          "family": "neutral"
+        },
+        {
+          "hex": "#5E574D",
+          "share": 3.0,
+          "family": "neutral"
+        },
+        {
+          "hex": "#1C1A17",
+          "share": 2.0,
+          "family": "neutral"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": false,
+      "notes": []
+    },
+    {
+      "slide": 3,
+      "ground": "#7A2E2A",
+      "neutral_share": 7.7,
+      "chromatic_share": 92.3,
+      "families": {
+        "red": 88.0,
+        "orange": 4.3
+      },
+      "chromatic": [
+        {
+          "hex": "#7A2E2A",
+          "share": 88.0,
+          "family": "red"
+        },
+        {
+          "hex": "#F3EEE4",
+          "share": 7.7,
+          "family": "neutral"
+        },
+        {
+          "hex": "#E3C9C0",
+          "share": 4.3,
+          "family": "orange"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": true,
+      "notes": []
+    },
+    {
+      "slide": 4,
+      "ground": "#F3EEE4",
+      "neutral_share": 99.1,
+      "chromatic_share": 0.9,
+      "families": {},
+      "chromatic": [
+        {
+          "hex": "#F3EEE4",
+          "share": 85.1,
+          "family": "neutral"
+        },
+        {
+          "hex": "#4F6150",
+          "share": 8.5,
+          "family": "neutral"
+        },
+        {
+          "hex": "#1C1A17",
+          "share": 4.1,
+          "family": "neutral"
+        },
+        {
+          "hex": "#5E574D",
+          "share": 1.4,
+          "family": "neutral"
+        },
+        {
+          "hex": "#7A2E2A",
+          "share": 0.9,
+          "family": "red"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": false,
+      "notes": []
+    },
+    {
+      "slide": 5,
+      "ground": "#F3EEE4",
+      "neutral_share": 98.9,
+      "chromatic_share": 1.1,
+      "families": {
+        "red": 1.1
+      },
+      "chromatic": [
+        {
+          "hex": "#F3EEE4",
+          "share": 91.4,
+          "family": "neutral"
+        },
+        {
+          "hex": "#1C1A17",
+          "share": 4.4,
+          "family": "neutral"
+        },
+        {
+          "hex": "#5E574D",
+          "share": 2.0,
+          "family": "neutral"
+        },
+        {
+          "hex": "#4F6150",
+          "share": 1.1,
+          "family": "neutral"
+        },
+        {
+          "hex": "#7A2E2A",
+          "share": 1.1,
+          "family": "red"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": false,
+      "notes": []
+    },
+    {
+      "slide": 6,
+      "ground": "#14110E",
+      "neutral_share": 94.6,
+      "chromatic_share": 5.4,
+      "families": {
+        "orange": 5.4
+      },
+      "chromatic": [
+        {
+          "hex": "#14110E",
+          "share": 92.2,
+          "family": "neutral"
+        },
+        {
+          "hex": "#D9B48A",
+          "share": 2.9,
+          "family": "orange"
+        },
+        {
+          "hex": "#C4B39A",
+          "share": 2.5,
+          "family": "orange"
+        },
+        {
+          "hex": "#F3EEE4",
+          "share": 2.4,
+          "family": "neutral"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": false,
+      "notes": []
+    }
+  ]
+}

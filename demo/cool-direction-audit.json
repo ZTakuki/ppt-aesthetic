@@ -1,0 +1,57 @@
+{
+  "file": "demo/cool-direction.pptx",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 4,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "score": 100
+  },
+  "deck_issues": [],
+  "slides": [
+    {
+      "index": 1,
+      "kind": "content",
+      "title": "同一套规则，\n换一种气候。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 2,
+      "kind": "content",
+      "title": "四次迭代里，只有一次真正改变了结果。",
+      "has_chart": true,
+      "has_table": false,
+      "has_source": true,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 3,
+      "kind": "content",
+      "title": "三个方案的成本与代价，放在一张表里。",
+      "has_chart": false,
+      "has_table": true,
+      "has_source": true,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 4,
+      "kind": "content",
+      "title": "规则可以复用，语气必须重选。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "name": "night-pace",
+  "brand": "#FF4D1F",
+  "license": "Original palette generated for ppt-aesthetic; MIT",
+  "concept": "Asphalt, reflective tape, safety orange. Derived from night-running gear, not from a generic 'premium dark' default.",
+  "light": {
+    "1": "#FFF7F3",
+    "2": "#FCEBE3",
+    "3": "#F7D9CD",
+    "4": "#EFC2B1",
+    "5": "#E5A48D",
+    "6": "#D98266",
+    "7": "#C96042",
+    "8": "#B84627",
+    "9": "#E8430F",
+    "10": "#C73508",
+    "11": "#A52C08",
+    "12": "#6B1A04"
+  },
+  "dark": {
+    "1": "#0C1116",
+    "2": "#111920",
+    "3": "#16222B",
+    "4": "#1D2C36",
+    "5": "#263A46",
+    "6": "#324A58",
+    "7": "#46616F",
+    "8": "#637D8A",
+    "9": "#8FA5B0",
+    "10": "#B7C7CE",
+    "11": "#D8E2E6",
+    "12": "#F2F5F7"
+  },
+  "neutral": {
+    "light": {
+      "1": "#F7F7F4",
+      "2": "#F1F2ED",
+      "3": "#E7E9E4",
+      "4": "#DDE1DB",
+      "5": "#C9CEC7",
+      "6": "#AEB5AD",
+      "7": "#929B93",
+      "8": "#767F78",
+      "9": "#5E6862",
+      "10": "#4F5B61",
+      "11": "#343E43",
+      "12": "#191F23"
+    },
+    "dark": {
+      "1": "#0A0E11",
+      "2": "#0F1519",
+      "3": "#151D22",
+      "4": "#1C262C",
+      "5": "#253139",
+      "6": "#314049",
+      "7": "#43545F",
+      "8": "#5B6E79",
+      "9": "#7B8D97",
+      "10": "#9DAEB7",
+      "11": "#C4D0D5",
+      "12": "#ECEFEF"
+    }
+  },
+  "roles": {
+    "light": {
+      "bg": "#F1F2ED",
+      "surface": "#E7E9E4",
+      "surfaceAlt": "#DDE1DB",
+      "border": "#C9CEC7",
+      "borderStrong": "#929B93",
+      "solid": "#FF4D1F",
+      "solidHover": "#E8430F",
+      "textMuted": "#4F5B61",
+      "text": "#12181C",
+      "accent": "#C73508",
+      "onAccent": "#12181C",
+      "link": "#A52C08"
+    },
+    "dark": {
+      "bg": "#0C1116",
+      "surface": "#111920",
+      "surfaceAlt": "#16222B",
+      "border": "#2A3943",
+      "borderStrong": "#46616F",
+      "solid": "#FF4D1F",
+      "solidHover": "#FF6A3D",
+      "textMuted": "#A8B6BF",
+      "text": "#F2F5F7",
+      "accent": "#FF6A3D",
+      "onAccent": "#0C1116",
+      "link": "#FF6A3D"
+    }
+  },
+  "contrast": {
+    "light_text_on_bg": 15.91,
+    "light_muted_on_bg": 6.22,
+    "light_accent_on_bg": 4.74,
+    "light_onAccent_on_accent": 5.4,
+    "dark_text_on_bg": 17.32,
+    "dark_muted_on_bg": 9.13,
+    "dark_accent_on_bg": 6.67,
+    "dark_onAccent_on_accent": 5.72
+  }
+}

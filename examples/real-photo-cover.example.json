@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "城市在夜里，是一张发光的网",
+    "subtitle": "NASA 真实卫星图 / 封面测试",
+    "author": "STUDIO 27",
+    "date": "2026-12-04",
+    "language": "zh-CN",
+    "canvas": "16:9"
+  },
+  "theme": {
+    "palette": "palettes/night-pace.json",
+    "headingFont": "Noto Serif CJK SC",
+    "bodyFont": "Noto Sans CJK SC",
+    "monoFont": "Noto Sans Mono"
+  },
+  "direction": {
+    "concept": "用一张真实的轨道视角城市灯光图，证明城市夜间的路线本来就是一张网。",
+    "material": "黑白卫星图、城市光点、海岸线、深空负空间。",
+    "signature": "标题压在图像最暗的下半部，让光点承担上半部；不添加任何发光特效。",
+    "typeVoice": "标题用宋体，正文用黑体，来源用等宽；只让图说话一次。",
+    "paletteLogic": "黑、白、少量冷灰；橙色完全不出现，避免把真实卫星图做成霓虹海报。",
+    "rhythm": "单页封面：光点在上，标题在下，来源在角落。",
+    "banned": [
+      "发光描边",
+      "霓虹渐变",
+      "把卫星图调成紫色",
+      "假星轨"
+    ]
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "variant": "image",
+      "layout": "full",
+      "textPosition": "bottom",
+      "image": "demo/assets/nasa-south-america-night.jpg",
+      "imageBrief": {
+        "subject": "南美洲大西洋沿岸的城市灯光，由 Suomi NPP 卫星 VIIRS 日夜间波段拍摄",
+        "purpose": "证明城市夜间灯光本身就是一张网络，而不是装饰背景",
+        "sourceType": "public-domain",
+        "license": "NASA Media Usage Guidelines / public domain",
+        "credit": "NASA Earth Observatory / Suomi NPP VIIRS",
+        "sourceUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001637",
+        "alt": "黑白卫星图，南美洲大西洋沿岸的城市灯光连成一张网络"
+      },
+      "kicker": "Orbital View / 2012",
+      "title": "城市在夜里，\n是一张发光的网。",
+      "subtitle": "从 800 公里的高度，看见夜跑的路线。",
+      "note": "NASA Earth Observatory / Suomi NPP",
+      "credit": "NASA / Suomi NPP VIIRS · 公共领域",
+      "scrim": 0.46,
+      "notes": "这张封面不靠 AI 概念图：图是 NASA 公共领域的真实卫星图，标题和版式是原创。商用前仍要复核 NASA 媒体使用指南，不能使用 NASA 标识暗示背书。"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "deck": "demo/cool-direction.pptx",
+  "preview": "demo/cool-direction-preview",
+  "slide_count": 4,
+  "text_shapes": 21,
+  "score": 100,
+  "verdict": "PASS",
+  "summary": {
+    "text_shapes": 21,
+    "overflow": 0,
+    "tight": 6,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "info": 6
+  },
+  "findings": [
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 1,
+      "message": "text ink touches the box edge: “2026-12-04”"
+    },
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 1,
+      "message": "text ink touches the box edge: “01 / 04”"
+    },
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 2,
+      "message": "text ink touches the box edge: “前三轮是打磨，第四轮是改流程；差别不在视觉，在步”"
+    },
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 2,
+      "message": "text ink touches the box edge: “02”"
+    },
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 3,
+      "message": "text ink touches the box edge: “03”"
+    },
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 4,
+      "message": "text ink touches the box edge: “04”"
+    }
+  ],
+  "slides": [
+    {
+      "slide": 1,
+      "shapes": 4,
+      "overflow": [],
+      "tight": [
+        "2026-12-04",
+        "01 / 04"
+      ],
+      "near_edge": []
+    },
+    {
+      "slide": 2,
+      "shapes": 8,
+      "overflow": [],
+      "tight": [
+        "前三轮是打磨，第四轮是改流程；差别不在视觉，在步骤数。",
+        "02"
+      ],
+      "near_edge": []
+    },
+    {
+      "slide": 3,
+      "shapes": 5,
+      "overflow": [],
+      "tight": [
+        "03"
+      ],
+      "near_edge": []
+    },
+    {
+      "slide": 4,
+      "shapes": 4,
+      "overflow": [],
+      "tight": [
+        "04"
+      ],
+      "near_edge": []
+    }
+  ]
+}

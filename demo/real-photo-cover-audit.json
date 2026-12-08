@@ -1,0 +1,27 @@
+{
+  "file": "demo/real-photo-cover.pptx",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 1,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "score": 100
+  },
+  "deck_issues": [],
+  "slides": [
+    {
+      "index": 1,
+      "kind": "content",
+      "title": "城市在夜里，\n是一张发光的网。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    }
+  ]
+}

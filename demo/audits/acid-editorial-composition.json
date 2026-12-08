@@ -1,0 +1,235 @@
+{
+  "file": "demo/acid-editorial.pptx",
+  "mode": "expressive",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 6,
+    "score": 100,
+    "average_slide_score": 100,
+    "warnings": 0,
+    "unique_fingerprints": 6,
+    "diversity": 1.0
+  },
+  "deck_warnings": [],
+  "slides": [
+    {
+      "index": 1,
+      "title": "NOISE",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        12.0,
+        130.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.0,
+      "max_size": 130.0,
+      "scale_ratio": 13.0,
+      "text_density": 0.312,
+      "coverage": 0.51,
+      "left_edges": [
+        0.62,
+        1.24
+      ],
+      "focal_blocks": [
+        "NOISE (130 pt)",
+        "IS A (130 pt)",
+        "MATERIAL (130 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:1256789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 2,
+      "title": "QUIET",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        12.0,
+        132.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.0,
+      "max_size": 132.0,
+      "scale_ratio": 13.2,
+      "text_density": 0.316,
+      "coverage": 0.309,
+      "left_edges": [
+        0.7
+      ],
+      "focal_blocks": [
+        "QUIET (132 pt)",
+        "IS NOT (132 pt)",
+        "A RULE (132 pt)"
+      ],
+      "balance": "LC",
+      "grid_cells": [
+        1,
+        2,
+        5,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "LC:125789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 3,
+      "title": "PRINT, NOT PIXELS.",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        58.0
+      ],
+      "role_levels": 2,
+      "body_size": 9.5,
+      "max_size": 58.0,
+      "scale_ratio": 6.11,
+      "text_density": 0.095,
+      "coverage": 1.0,
+      "left_edges": [
+        0.9
+      ],
+      "focal_blocks": [
+        "PRINT, NOT PIXELS. (58 pt)"
+      ],
+      "balance": "CL",
+      "grid_cells": [
+        2,
+        8,
+        9
+      ],
+      "fingerprint": "CL:289",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 4,
+      "title": "酸性不是乱来： 三个可复用的结构。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        11.0,
+        14.5,
+        15.0,
+        17.0,
+        33.0,
+        54.0
+      ],
+      "role_levels": 4,
+      "body_size": 12.8,
+      "max_size": 54.0,
+      "scale_ratio": 4.24,
+      "text_density": 0.208,
+      "coverage": 0.211,
+      "left_edges": [
+        0.67,
+        7.42,
+        8.55
+      ],
+      "focal_blocks": [
+        "酸性不是乱来： 三个可复用的结构。 (54 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "fingerprint": "CC:12345679",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 5,
+      "title": "同一套内容，换气候后记忆度翻了一倍。",
+      "unique_sizes": [
+        8.5,
+        9.0,
+        12.0,
+        19.0,
+        32.0
+      ],
+      "role_levels": 4,
+      "body_size": 12.0,
+      "max_size": 32.0,
+      "scale_ratio": 2.67,
+      "text_density": 0.079,
+      "coverage": 0.448,
+      "left_edges": [
+        0.7,
+        5.64,
+        9.15
+      ],
+      "focal_blocks": [],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:256789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 6,
+      "title": "MAKE",
+      "unique_sizes": [
+        9.0,
+        12.0,
+        132.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.5,
+      "max_size": 132.0,
+      "scale_ratio": 12.57,
+      "text_density": 0.212,
+      "coverage": 0.207,
+      "left_edges": [
+        0.72,
+        1.22,
+        7.23
+      ],
+      "focal_blocks": [
+        "MAKE (132 pt)",
+        "IT (132 pt)",
+        "LOUD. (132 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        5,
+        8,
+        9
+      ],
+      "fingerprint": "CC:2589",
+      "warnings": [],
+      "score": 100
+    }
+  ]
+}

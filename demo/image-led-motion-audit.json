@@ -1,0 +1,52 @@
+{
+  "file": "examples/image-led.example.json",
+  "summary": {
+    "slides": 8,
+    "build_pages": 4,
+    "mode": "storyboard",
+    "score": 100,
+    "verdict": "PASS",
+    "findings": 0,
+    "by_severity": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    }
+  },
+  "slides": [
+    {
+      "page": 2,
+      "transition": "fade",
+      "duration": 500,
+      "builds": 2,
+      "totalBuildMs": 850,
+      "hold": 1500
+    },
+    {
+      "page": 4,
+      "transition": "fade",
+      "duration": 600,
+      "builds": 2,
+      "totalBuildMs": 1000,
+      "hold": 2200
+    },
+    {
+      "page": 6,
+      "transition": "fade",
+      "duration": 600,
+      "builds": 2,
+      "totalBuildMs": 950,
+      "hold": 2000
+    },
+    {
+      "page": 7,
+      "transition": "fade",
+      "duration": 600,
+      "builds": 2,
+      "totalBuildMs": 850,
+      "hold": 1800
+    }
+  ],
+  "findings": []
+}

@@ -1,0 +1,22 @@
+{
+  "brand": "#A63A2B",
+  "name": "editorial-ink",
+  "industry": "咨询 / 文化 / 年度复盘",
+  "tone": ["克制", "温暖", "直接", "编辑感"],
+  "audience": "客户管理层 + 内部团队",
+  "occasion": "30 分钟年度复盘",
+  "fonts": {
+    "heading": "Noto Sans CJK SC",
+    "body": "Noto Sans CJK SC",
+    "mono": "JetBrains Mono"
+  },
+  "constraints": {
+    "slides": 12,
+    "language": "zh-CN",
+    "canvas": "16:9",
+    "brandLogo": false,
+    "mustInclude": ["年度数据", "三个问题", "下一步"]
+  },
+  "avoid": ["紫蓝渐变", "三栏图标卡", "标题下划线", "通用握手图"],
+  "references": ["editorial layout", "annual report", "Swiss grid"]
+}

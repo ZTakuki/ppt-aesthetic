@@ -1,0 +1,441 @@
+{
+  "file": "demo/award-case.pptx",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 12,
+    "score": 100,
+    "average_slide_score": 100,
+    "warnings": 0,
+    "unique_fingerprints": 10,
+    "diversity": 0.833
+  },
+  "deck_warnings": [],
+  "slides": [
+    {
+      "index": 1,
+      "title": "Night Pace / Case Study 2027",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        11.0,
+        16.0,
+        62.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.5,
+      "max_size": 62.0,
+      "scale_ratio": 5.9,
+      "text_density": 0.124,
+      "coverage": 0.128,
+      "left_edges": [
+        0.9
+      ],
+      "focal_blocks": [
+        "把城市跑成一条线。 (62 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        5,
+        7,
+        9
+      ],
+      "fingerprint": "CC:2579",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 2,
+      "title": "先看结论， 再看路径。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        10.5,
+        15.0,
+        18.0,
+        40.0
+      ],
+      "role_levels": 4,
+      "body_size": 10.5,
+      "max_size": 40.0,
+      "scale_ratio": 3.81,
+      "text_density": 0.106,
+      "coverage": 0.102,
+      "left_edges": [
+        0.7,
+        6.72
+      ],
+      "focal_blocks": [
+        "先看结论， 再看路径。 (40 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:123456789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 3,
+      "title": "夜跑不缺一双鞋，缺一个出门的理由。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        15.0,
+        48.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.0,
+      "max_size": 48.0,
+      "scale_ratio": 4.8,
+      "text_density": 0.136,
+      "coverage": 0.135,
+      "left_edges": [
+        0.7,
+        8.55
+      ],
+      "focal_blocks": [
+        "夜跑不缺一双鞋，缺一个出门的理由。 (48 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        5,
+        6,
+        7,
+        9
+      ],
+      "fingerprint": "CC:15679",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 4,
+      "title": "城市在夜里，换了一套语法。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        10.5,
+        14.0,
+        15.0,
+        39.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.5,
+      "max_size": 39.0,
+      "scale_ratio": 3.71,
+      "text_density": 0.104,
+      "coverage": 0.092,
+      "left_edges": [
+        0.7,
+        8.4,
+        8.82
+      ],
+      "focal_blocks": [
+        "城市在夜里，换了一套语法。 (39 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:13456789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 5,
+      "title": "今晚，跑亮一条街。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        20.0,
+        88.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.0,
+      "max_size": 88.0,
+      "scale_ratio": 8.8,
+      "text_density": 0.226,
+      "coverage": 0.223,
+      "left_edges": [
+        0.7
+      ],
+      "focal_blocks": [
+        "今晚，跑亮一条街。 (88 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:135789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 6,
+      "title": "夜里九点，城市才刚开始。",
+      "unique_sizes": [
+        9.0,
+        14.0,
+        16.0,
+        18.0,
+        34.0,
+        40.0
+      ],
+      "role_levels": 4,
+      "body_size": 15.0,
+      "max_size": 40.0,
+      "scale_ratio": 2.67,
+      "text_density": 0.149,
+      "coverage": 0.14,
+      "left_edges": [
+        0.7,
+        4.8,
+        8.91
+      ],
+      "focal_blocks": [
+        "夜里九点，城市才刚开始。 (40 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "fingerprint": "CC:245689",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 7,
+      "title": "一场夜跑，拆成30天的内容。",
+      "unique_sizes": [
+        9.0,
+        22.0,
+        32.0
+      ],
+      "role_levels": 3,
+      "body_size": 15.5,
+      "max_size": 32.0,
+      "scale_ratio": 2.06,
+      "text_density": 0.055,
+      "coverage": 0.179,
+      "left_edges": [
+        0.7
+      ],
+      "focal_blocks": [],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        8,
+        9
+      ],
+      "fingerprint": "CC:289",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 8,
+      "title": "不只跑过，还要留下痕迹。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        10.5,
+        14.0,
+        15.0,
+        39.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.5,
+      "max_size": 39.0,
+      "scale_ratio": 3.71,
+      "text_density": 0.099,
+      "coverage": 0.088,
+      "left_edges": [
+        0.7,
+        8.4,
+        8.82
+      ],
+      "focal_blocks": [
+        "不只跑过，还要留下痕迹。 (39 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:13456789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 9,
+      "title": "判断标准不是曝光，是出门率。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        11.0,
+        14.0,
+        15.0,
+        16.0,
+        38.0,
+        44.0,
+        118.0
+      ],
+      "role_levels": 4,
+      "body_size": 12.5,
+      "max_size": 118.0,
+      "scale_ratio": 9.44,
+      "text_density": 0.167,
+      "coverage": 0.159,
+      "left_edges": [
+        0.7,
+        6.75
+      ],
+      "focal_blocks": [
+        "1 条 (118 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "fingerprint": "CC:245689",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 10,
+      "title": "真正留下来的，是第二次出门。",
+      "unique_sizes": [
+        9.0,
+        19.0,
+        32.0
+      ],
+      "role_levels": 3,
+      "body_size": 14.0,
+      "max_size": 32.0,
+      "scale_ratio": 2.29,
+      "text_density": 0.059,
+      "coverage": 0.418,
+      "left_edges": [
+        0.7,
+        9.15
+      ],
+      "focal_blocks": [],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:256789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 11,
+      "title": "城市不会记住一场广告，但会记住一群人跑过它。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        14.0,
+        44.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.0,
+      "max_size": 44.0,
+      "scale_ratio": 4.4,
+      "text_density": 0.12,
+      "coverage": 0.122,
+      "left_edges": [
+        0.8
+      ],
+      "focal_blocks": [
+        "城市不会记住一场广告，但会记住一群人跑过它。 (44 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        5,
+        8,
+        9
+      ],
+      "fingerprint": "CC:589",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 12,
+      "title": "下一步：先跑一条线。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        18.0,
+        54.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.0,
+      "max_size": 54.0,
+      "scale_ratio": 5.4,
+      "text_density": 0.117,
+      "coverage": 0.116,
+      "left_edges": [
+        0.7
+      ],
+      "focal_blocks": [
+        "下一步：先跑一条线。 (54 pt)"
+      ],
+      "balance": "LC",
+      "grid_cells": [
+        1,
+        2,
+        5,
+        8,
+        9
+      ],
+      "fingerprint": "LC:12589",
+      "warnings": [],
+      "score": 100
+    }
+  ]
+}

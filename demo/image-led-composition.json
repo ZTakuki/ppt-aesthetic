@@ -1,0 +1,295 @@
+{
+  "file": "demo/image-led.pptx",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 8,
+    "score": 100,
+    "average_slide_score": 100,
+    "warnings": 0,
+    "unique_fingerprints": 8,
+    "diversity": 1.0
+  },
+  "deck_warnings": [],
+  "slides": [
+    {
+      "index": 1,
+      "title": "把城市跑成 一条线。",
+      "unique_sizes": [
+        8.0,
+        10.0,
+        11.0,
+        16.0,
+        52.0
+      ],
+      "role_levels": 3,
+      "body_size": 11.0,
+      "max_size": 52.0,
+      "scale_ratio": 4.73,
+      "text_density": 0.084,
+      "coverage": 1.0,
+      "left_edges": [
+        0.9
+      ],
+      "focal_blocks": [
+        "把城市跑成 一条线。 (52 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "fingerprint": "CC:1467",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 2,
+      "title": "先看结论， 再看路径。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        10.5,
+        15.0,
+        18.0,
+        40.0
+      ],
+      "role_levels": 4,
+      "body_size": 10.5,
+      "max_size": 40.0,
+      "scale_ratio": 3.81,
+      "text_density": 0.105,
+      "coverage": 0.1,
+      "left_edges": [
+        0.7,
+        6.72
+      ],
+      "focal_blocks": [
+        "先看结论， 再看路径。 (40 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:123456789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 3,
+      "title": "夜跑不缺一双鞋，缺一个出门的理由。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        15.0,
+        48.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.0,
+      "max_size": 48.0,
+      "scale_ratio": 4.8,
+      "text_density": 0.131,
+      "coverage": 0.13,
+      "left_edges": [
+        0.7,
+        8.55
+      ],
+      "focal_blocks": [
+        "夜跑不缺一双鞋，缺一个出门的理由。 (48 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        5,
+        6,
+        7,
+        9
+      ],
+      "fingerprint": "CC:15679",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 4,
+      "title": "夜里九点，街道才开始属于跑者。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        38.0
+      ],
+      "role_levels": 2,
+      "body_size": 9.5,
+      "max_size": 38.0,
+      "scale_ratio": 4.0,
+      "text_density": 0.064,
+      "coverage": 1.0,
+      "left_edges": [
+        0.9
+      ],
+      "focal_blocks": [
+        "夜里九点，街道才开始属于跑者。 (38 pt)"
+      ],
+      "balance": "CL",
+      "grid_cells": [
+        2,
+        8,
+        9
+      ],
+      "fingerprint": "CL:289",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 5,
+      "title": "今晚， 跑亮一条街。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        20.0,
+        88.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.0,
+      "max_size": 88.0,
+      "scale_ratio": 8.8,
+      "text_density": 0.212,
+      "coverage": 0.204,
+      "left_edges": [
+        0.7
+      ],
+      "focal_blocks": [
+        "今晚， 跑亮一条街。 (88 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:135789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 6,
+      "title": "判断标准不是曝光，是出门率。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        11.0,
+        14.0,
+        15.0,
+        16.0,
+        38.0,
+        44.0,
+        118.0
+      ],
+      "role_levels": 4,
+      "body_size": 12.5,
+      "max_size": 118.0,
+      "scale_ratio": 9.44,
+      "text_density": 0.156,
+      "coverage": 0.147,
+      "left_edges": [
+        0.7,
+        6.75
+      ],
+      "focal_blocks": [
+        "1 条 (118 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "fingerprint": "CC:245689",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 7,
+      "title": "一双鞋，一条街，一次出门。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        38.0
+      ],
+      "role_levels": 2,
+      "body_size": 9.5,
+      "max_size": 38.0,
+      "scale_ratio": 4.0,
+      "text_density": 0.057,
+      "coverage": 0.56,
+      "left_edges": [
+        0.7
+      ],
+      "focal_blocks": [
+        "一双鞋，一条街，一次出门。 (38 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:246789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 8,
+      "title": "下一步：先跑一条线。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        18.0,
+        54.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.0,
+      "max_size": 54.0,
+      "scale_ratio": 5.4,
+      "text_density": 0.109,
+      "coverage": 0.11,
+      "left_edges": [
+        0.7
+      ],
+      "focal_blocks": [
+        "下一步：先跑一条线。 (54 pt)"
+      ],
+      "balance": "LC",
+      "grid_cells": [
+        1,
+        2,
+        5,
+        8,
+        9
+      ],
+      "fingerprint": "LC:12589",
+      "warnings": [],
+      "score": 100
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "file": "demo/award-visual.pptx",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 6,
+    "score": 99,
+    "average_slide_score": 99,
+    "warnings": 0,
+    "unique_fingerprints": 5,
+    "diversity": 0.833
+  },
+  "deck_warnings": [],
+  "slides": [
+    {
+      "index": 1,
+      "title": "ATELIER NORTH / 2027",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        11.0,
+        16.0,
+        62.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.5,
+      "max_size": 62.0,
+      "scale_ratio": 5.9,
+      "text_density": 0.14,
+      "coverage": 0.142,
+      "left_edges": [
+        0.9
+      ],
+      "focal_blocks": [
+        "让旧仓库， 重新学会呼吸。 (62 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        5,
+        7,
+        9
+      ],
+      "fingerprint": "CC:2579",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 2,
+      "title": "我们先读光， 再画墙。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        11.0,
+        14.0,
+        15.0,
+        39.0
+      ],
+      "role_levels": 3,
+      "body_size": 11.0,
+      "max_size": 39.0,
+      "scale_ratio": 3.55,
+      "text_density": 0.089,
+      "coverage": 0.074,
+      "left_edges": [
+        0.7,
+        8.4,
+        8.82
+      ],
+      "focal_blocks": [
+        "我们先读光， 再画墙。 (39 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:13456789",
+      "warnings": [],
+      "score": 94
+    },
+    {
+      "index": 3,
+      "title": "先保留， 再打开。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        20.0,
+        88.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.0,
+      "max_size": 88.0,
+      "scale_ratio": 8.8,
+      "text_density": 0.199,
+      "coverage": 0.202,
+      "left_edges": [
+        0.7
+      ],
+      "focal_blocks": [
+        "先保留， 再打开。 (88 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:135789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 4,
+      "title": "68% 的停留，发生在没有座椅的地方。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        11.0,
+        14.0,
+        15.0,
+        16.0,
+        38.0,
+        44.0,
+        118.0
+      ],
+      "role_levels": 4,
+      "body_size": 12.5,
+      "max_size": 118.0,
+      "scale_ratio": 9.44,
+      "text_density": 0.167,
+      "coverage": 0.157,
+      "left_edges": [
+        0.7,
+        6.75
+      ],
+      "focal_blocks": [
+        "68% (118 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "fingerprint": "CC:245689",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 5,
+      "title": "改造不是一次施工，是三次开门。",
+      "unique_sizes": [
+        9.0,
+        14.0,
+        16.0,
+        18.0,
+        34.0,
+        40.0
+      ],
+      "role_levels": 4,
+      "body_size": 15.0,
+      "max_size": 40.0,
+      "scale_ratio": 2.67,
+      "text_density": 0.126,
+      "coverage": 0.114,
+      "left_edges": [
+        0.7,
+        4.8,
+        8.91
+      ],
+      "focal_blocks": [
+        "改造不是一次施工，是三次开门。 (40 pt)"
+      ],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "fingerprint": "CC:245689",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 6,
+      "title": "下一步：先看一次现场。",
+      "unique_sizes": [
+        9.0,
+        10.0,
+        18.0,
+        54.0
+      ],
+      "role_levels": 3,
+      "body_size": 10.0,
+      "max_size": 54.0,
+      "scale_ratio": 5.4,
+      "text_density": 0.117,
+      "coverage": 0.119,
+      "left_edges": [
+        0.7
+      ],
+      "focal_blocks": [
+        "下一步：先看一次现场。 (54 pt)"
+      ],
+      "balance": "LC",
+      "grid_cells": [
+        1,
+        2,
+        5,
+        8,
+        9
+      ],
+      "fingerprint": "LC:12589",
+      "warnings": [],
+      "score": 100
+    }
+  ]
+}

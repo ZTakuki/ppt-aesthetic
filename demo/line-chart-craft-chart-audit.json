@@ -1,0 +1,183 @@
+{
+  "deck": "demo/line-chart-craft.pptx",
+  "slide_count": 5,
+  "chart_count": 3,
+  "score": 100,
+  "verdict": "PASS",
+  "summary": {
+    "native_charts": 3,
+    "pie_doughnut_charts": 1,
+    "bar_column_charts": 1,
+    "line_charts": 1,
+    "charts_with_source": 3,
+    "charts_with_unit": 3,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "findings": [],
+  "slides": [
+    {
+      "slide": 3,
+      "has_source": true,
+      "has_unit": true,
+      "charts": [
+        {
+          "slide": 3,
+          "type": "DOUGHNUT",
+          "hue_families": [],
+          "is_pie": true,
+          "is_bar": false,
+          "is_line": false,
+          "is_3d": false,
+          "series_count": 1,
+          "category_count": 4,
+          "categories": [
+            "结构加固",
+            "光环境",
+            "公共动线",
+            "家具设备"
+          ],
+          "series": [
+            {
+              "name": "预算占比",
+              "values": [
+                42.0,
+                27.0,
+                19.0,
+                12.0
+              ],
+              "count": 4
+            }
+          ],
+          "has_legend": true,
+          "value_axis_min": null,
+          "data_labels": {
+            "has": true,
+            "value": false,
+            "percent": true,
+            "category": true,
+            "series": false
+          },
+          "has_source": true,
+          "has_unit": true,
+          "area_sqin": 33.7
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "has_source": true,
+      "has_unit": true,
+      "charts": [
+        {
+          "slide": 4,
+          "type": "COLUMN_CLUSTERED",
+          "hue_families": [],
+          "is_pie": false,
+          "is_bar": true,
+          "is_line": false,
+          "is_3d": false,
+          "series_count": 1,
+          "category_count": 5,
+          "categories": [
+            "第 1 月",
+            "第 2 月",
+            "第 3 月",
+            "第 4 月",
+            "第 5 月"
+          ],
+          "series": [
+            {
+              "name": "平均停留（分钟）",
+              "values": [
+                38.0,
+                44.0,
+                49.0,
+                55.0,
+                61.0
+              ],
+              "count": 5
+            }
+          ],
+          "has_legend": false,
+          "value_axis_min": 0.0,
+          "data_labels": {
+            "has": true,
+            "value": true,
+            "percent": false,
+            "category": false,
+            "series": false
+          },
+          "has_source": true,
+          "has_unit": true,
+          "area_sqin": 36.6
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "has_source": true,
+      "has_unit": true,
+      "charts": [
+        {
+          "slide": 5,
+          "type": "LINE_MARKERS",
+          "hue_families": [],
+          "is_pie": false,
+          "is_bar": false,
+          "is_line": true,
+          "is_3d": false,
+          "series_count": 2,
+          "category_count": 6,
+          "categories": [
+            "第 1 周",
+            "第 2 周",
+            "第 3 周",
+            "第 4 周",
+            "第 5 周",
+            "第 6 周"
+          ],
+          "series": [
+            {
+              "name": "改造前",
+              "values": [
+                32.0,
+                34.0,
+                33.0,
+                35.0,
+                34.0,
+                36.0
+              ],
+              "count": 6
+            },
+            {
+              "name": "改造后",
+              "values": [
+                38.0,
+                42.0,
+                47.0,
+                51.0,
+                56.0,
+                61.0
+              ],
+              "count": 6
+            }
+          ],
+          "has_legend": true,
+          "value_axis_min": 20.0,
+          "data_labels": {
+            "has": true,
+            "value": false,
+            "percent": false,
+            "category": false,
+            "series": false
+          },
+          "has_source": true,
+          "has_unit": true,
+          "area_sqin": 36.6
+        }
+      ]
+    }
+  ]
+}

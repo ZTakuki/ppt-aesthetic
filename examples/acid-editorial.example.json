@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "title": "噪声是一种材料",
+    "subtitle": "ACID EDITORIAL / 风格图谱 01",
+    "author": "ATELIER NORTH",
+    "date": "2026-12-04",
+    "language": "zh-CN",
+    "canvas": "16:9"
+  },
+  "theme": {
+    "palette": "palettes/acid-lime.json",
+    "monoFont": "Noto Sans Mono"
+  },
+  "style": {
+    "mode": "expressive",
+    "family": "acid-rave"
+  },
+  "direction": {
+    "concept": "把饱和度当材料用：一页只有一句主张，字号大到没有余地，颜色浓到不能忽视。",
+    "material": "荧光柠檬纸、紫外蓝、印刷洋红；像刚下机的丝网印，不像屏幕渐层。",
+    "signature": "满版荧光底 + 三行超大无衬线 + 一处被裁切的实色块；图片全部转成双色印。",
+    "typeVoice": "全无衬线，字重最粗；行距压到 0.88，字距收紧 2pt；允许一词镂空。",
+    "paletteLogic": "柠檬打底承受全部阅读；紫外蓝做正文与结构；洋红只做一块满高色块与一个收尾满版。",
+    "rhythm": "荧光封面 → 深色反白 → 双色图 → 纸白编辑页 → 图表 → 洋红收尾；每两页换一次明度。",
+    "banned": [
+      "圆角卡片",
+      "渐变按钮",
+      "三栏等宽",
+      "柔和投影",
+      "低饱和莫兰迪"
+    ]
+  },
+  "slides": [
+    {
+      "type": "display",
+      "tone": "light",
+      "kicker": "ACID EDITORIAL / 01",
+      "lines": [
+        {
+          "text": "NOISE"
+        },
+        {
+          "text": "IS A",
+          "color": "accent",
+          "dx": 0.62
+        },
+        {
+          "text": "MATERIAL",
+          "color": "blockAlt"
+        }
+      ],
+      "size": 138,
+      "x": 0.62,
+      "y": 1.46,
+      "w": 9.55,
+      "lineHeight": 0.88,
+      "tracking": -2,
+      "blocks": [
+        {
+          "color": "blockAlt",
+          "x": 10.62,
+          "y": 0,
+          "w": 2.72,
+          "h": 7.5
+        }
+      ],
+      "caption": "荧光柠檬不是“年轻化”滤镜，它是一张纸的重量。整页只允许一句主张。",
+      "captionPos": "bottom-left",
+      "captionW": 6.6,
+      "notes": "开场只讲一句：这一版不怕吵，但吵得有结构。"
+    },
+    {
+      "type": "display",
+      "tone": "dark",
+      "kicker": "02 / 反白",
+      "lines": [
+        {
+          "text": "QUIET"
+        },
+        {
+          "text": "IS NOT",
+          "color": "text"
+        },
+        {
+          "text": "A RULE",
+          "color": "accent"
+        }
+      ],
+      "size": 132,
+      "x": 0.7,
+      "y": 1.5,
+      "w": 9.2,
+      "lineHeight": 0.9,
+      "tracking": -2,
+      "caption": "克制是一种选择，不是标准答案。上一版的问题不在灰蓝，在于只有灰蓝。",
+      "captionPos": "bottom-left",
+      "captionW": 7.2,
+      "notes": "把上一版的批评正面接住：单一气候才是问题。"
+    },
+    {
+      "type": "image",
+      "variant": "full",
+      "image": "assets/demo-texture.jpg",
+      "treatment": {
+        "type": "duotone",
+        "shadows": "#1A0FBF",
+        "highlights": "#FF9EBA",
+        "gamma": 1.4,
+        "contrast": 1.05,
+        "paper": "#F2EDE4",
+        "ink": 0.96,
+        "grain": 0.04
+      },
+      "scrim": 0.52,
+      "scrimColor": "#1A0533",
+      "title": "PRINT, NOT PIXELS.",
+      "caption": "双色印把任意素材压成两个油墨；它不假装真实，所以不像素材库",
+      "notes": "说明 treatment 是声明式的：两个油墨值写进 spec，可复现。",
+      "imageBrief": {
+        "subject": "浇筑混凝土的模板拼缝与骨料颗粒",
+        "purpose": "证明双色印可以把任何材质压成两个油墨",
+        "sourceType": "procedural",
+        "alt": "浅灰混凝土表面，横向模板拼缝与细密骨料颗粒",
+        "license": "程序生成（scripts/make_texture.py concrete），无第三方权利",
+        "credit": "程序生成 / 本包自带"
+      }
+    },
+    {
+      "type": "editorial",
+      "tone": "light",
+      "kicker": "03 / 结构",
+      "title": "酸性不是乱来：\n三个可复用的结构。",
+      "body": "高饱和只负责吸引第一眼。留住人的仍然是：一条明确的阅读顺序、一个被放大的数字、一处刻意的失衡。",
+      "points": [
+        {
+          "title": "一句话占一页",
+          "detail": "标题即正文；解释全部进备注，页面上不出现第二段话。"
+        },
+        {
+          "title": "一块色压住版面",
+          "detail": "满版实色块约占五分之一版面，其余留白，让荧光有地方呼吸。"
+        },
+        {
+          "title": "图片必须被处理",
+          "detail": "双色、半调或套印偏移；原图直出会立刻暴露素材库气质。"
+        }
+      ],
+      "note": "三条都写在 SKILL.md 的 expressive 规则里，可审计。",
+      "notes": "这一页是“可教”的部分：结构可以复用，颜色可以换。"
+    },
+    {
+      "type": "chart",
+      "title": "一页 593 字，读者最多读得完 28%。",
+      "titleWidth": 10.6,
+      "chart": {
+        "type": "bar",
+        "variant": "column",
+        "categories": [
+          "111 字",
+          "300 字",
+          "593 字",
+          "900 字"
+        ],
+        "series": [
+          {
+            "name": "理论上可读完的比例（%）",
+            "values": [
+              50,
+              35,
+              28,
+              24
+            ]
+          }
+        ],
+        "unit": "%",
+        "source": "NN/g《How Little Do Users Read?》2008；按原文曲线换算",
+        "sourceUrl": "https://www.nngroup.com/articles/how-little-do-users-read/",
+        "retrieved": "2026-12-04",
+        "sourceType": "academic",
+        "license": "引用公开研究结论与公式，仅使用数值",
+        "showLegend": false,
+        "showValue": true,
+        "dataLabelPosition": "outEnd",
+        "grid": "none",
+        "annotations": []
+      },
+      "takeaway": "111 字读得完一半，593 字只剩两成八；网页眼动数据，幻灯片只会更苛刻。",
+      "notes": "先讲 111 字那一栏接近一半，再讲 593 字只剩两成八；不做因果承诺。"
+    },
+    {
+      "type": "display",
+      "tone": "light",
+      "field": {
+        "color": "blockAlt",
+        "x": 0,
+        "y": 0,
+        "w": 13.333,
+        "h": 7.5
+      },
+      "lines": [
+        {
+          "text": "MAKE",
+          "color": "onBlock"
+        },
+        {
+          "text": "IT",
+          "color": "onBlock",
+          "dx": 0.5
+        },
+        {
+          "text": "LOUD.",
+          "color": "paper"
+        }
+      ],
+      "size": 132,
+      "x": 0.72,
+      "y": 1.35,
+      "w": 9.4,
+      "lineHeight": 0.9,
+      "tracking": -2,
+      "caption": "吵，是可以被设计的。前提是每一页都知道自己为什么吵。",
+      "captionPos": "bottom-right",
+      "captionW": 5.4,
+      "captionColor": "#12001F",
+      "notes": "收尾回到主张：表现力是设计决策，不是滤镜。"
+    }
+  ]
+}

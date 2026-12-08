@@ -1,0 +1,48 @@
+{
+  "name": "ppt-aesthetic-skill",
+  "version": "2.6.1",
+  "private": true,
+  "description": "A design-system-driven PPT skill: 12 layout frameworks, 20 advertising style archetypes across 24 industries, 14 layouts, 24 page types, a layout-programme planner, a seed-driven variation layer (composition/detail/ground) with six narrative arcs, an asset-recipe audit and cross-deck homogeneity audit with rigid-template detection, 12 line systems, 10 executable style families, anti-AI-flavor, composition/colour/layout/image/motion/chart audits, direction resolver, and a one-command build pipeline",
+  "license": "MIT",
+  "scripts": {
+    "build:demo": "node scripts/build_deck.js examples/deck-spec.example.json demo/ppt-aesthetic-demo.pptx",
+    "build:agency": "node scripts/build_deck.js examples/agency-deck.example.json demo/agency-deck.pptx",
+    "build:award": "node scripts/build_deck.js examples/award-case.example.json demo/award-case.pptx",
+    "build:all": "node scripts/build_deck.js examples/all-pages.example.json demo/all-pages.pptx",
+    "preview:demo": "node bin/runpy.js scripts/render_preview.py demo/ppt-aesthetic-demo.pptx demo/preview",
+    "preview:agency": "node bin/runpy.js scripts/render_preview.py demo/agency-deck.pptx demo/agency-preview --cols 3",
+    "preview:award": "node bin/runpy.js scripts/render_preview.py demo/award-case.pptx demo/award-preview --cols 4",
+    "audit:demo": "node bin/runpy.js scripts/audit.py demo/ppt-aesthetic-demo.pptx --json demo/audit.json --md demo/audit.md",
+    "audit:agency": "node bin/runpy.js scripts/audit.py demo/agency-deck.pptx --json demo/agency-deck-audit.json --md demo/agency-deck-audit.md",
+    "style:demo": "node bin/runpy.js scripts/audit_style.py demo/ppt-aesthetic-demo.pptx --json demo/ai-flavor-before.json --md demo/ai-flavor-before.md",
+    "style:agency": "node bin/runpy.js scripts/audit_style.py demo/agency-deck.pptx --json demo/agency-deck-style-audit.json --md demo/agency-deck-style-audit.md",
+    "audit:award": "node bin/runpy.js scripts/audit.py demo/award-case.pptx --json demo/award-audit.json --md demo/award-audit.md",
+    "style:award": "node bin/runpy.js scripts/audit_style.py demo/award-case.pptx --json demo/award-style-audit.json --md demo/award-style-audit.md",
+    "composition:award": "node bin/runpy.js scripts/audit_composition.py demo/award-case.pptx --json demo/award-composition.json --md demo/award-composition.md",
+    "composition:agency": "node bin/runpy.js scripts/audit_composition.py demo/agency-deck.pptx --json demo/agency-composition.json --md demo/agency-composition.md",
+    "audit:selftest": "node bin/runpy.js scripts/audit.py demo/audit-selftest.pptx --json demo/audit-selftest.json --md demo/audit-selftest.md",
+    "build:image-led": "node scripts/build_deck.js examples/image-led.example.json demo/image-led.pptx",
+    "preview:image-led": "node bin/runpy.js scripts/render_preview.py demo/image-led.pptx demo/image-led-preview --cols 4",
+    "audit:image-led": "node bin/runpy.js scripts/audit.py demo/image-led.pptx --json demo/image-led-audit.json --md demo/image-led-audit.md",
+    "style:image-led": "node bin/runpy.js scripts/audit_style.py demo/image-led.pptx --json demo/image-led-style-audit.json --md demo/image-led-style-audit.md",
+    "composition:image-led": "node bin/runpy.js scripts/audit_composition.py demo/image-led.pptx --json demo/image-led-composition.json --md demo/image-led-composition.md",
+    "image:image-led": "node bin/runpy.js scripts/audit_image.py examples/image-led.example.json --root . --json demo/image-led-image-audit.json --md demo/image-led-image-audit.md --strict",
+    "motion:image-led": "node bin/runpy.js scripts/audit_motion.py examples/image-led.example.json --json demo/image-led-motion-audit.json --md demo/image-led-motion-audit.md",
+    "transitions:image-led": "node bin/runpy.js scripts/add_transitions.py demo/image-led.pptx examples/image-led.example.json --out demo/image-led-motion.pptx",
+    "build:real-cover": "node scripts/build_deck.js examples/real-photo-cover.example.json demo/real-photo-cover.pptx",
+    "preview:real-cover": "node bin/runpy.js scripts/render_preview.py demo/real-photo-cover.pptx demo/real-photo-cover-preview --cols 1",
+    "audit:real-cover": "node bin/runpy.js scripts/audit.py demo/real-photo-cover.pptx --json demo/real-photo-cover-audit.json --md demo/real-photo-cover-audit.md",
+    "image:real-cover": "node bin/runpy.js scripts/audit_image.py examples/real-photo-cover.example.json --root . --json demo/real-photo-cover-image-audit.json --md demo/real-photo-cover-image-audit.md --strict",
+    "validate": "node bin/pptx-aesthetic.js validate",
+    "all": "node bin/pptx-aesthetic.js all",
+    "test": "python3 tests/run_tests.py",
+    "direction": "node bin/pptx-aesthetic.js direction"
+  },
+  "dependencies": {
+    "jszip": "3.10.2",
+    "pptxgenjs": "4.0.1"
+  },
+  "bin": {
+    "pptx-aesthetic": "bin/pptx-aesthetic.js"
+  }
+}

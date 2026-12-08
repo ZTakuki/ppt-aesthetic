@@ -1,0 +1,84 @@
+{
+  "file": "demo/chart-types-proof.pptx",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 2,
+    "score": 100,
+    "average_slide_score": 100,
+    "warnings": 0,
+    "unique_fingerprints": 2,
+    "diversity": 1.0
+  },
+  "deck_warnings": [],
+  "slides": [
+    {
+      "index": 1,
+      "title": "预算里，最贵的是被忽略的那一块。",
+      "unique_sizes": [
+        8.5,
+        9.0,
+        19.0,
+        32.0
+      ],
+      "role_levels": 3,
+      "body_size": 14.0,
+      "max_size": 32.0,
+      "scale_ratio": 2.29,
+      "text_density": 0.07,
+      "coverage": 0.414,
+      "left_edges": [
+        0.7,
+        9.15
+      ],
+      "focal_blocks": [],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:246789",
+      "warnings": [],
+      "score": 100
+    },
+    {
+      "index": 2,
+      "title": "大多数人的停留，落在 30 到 45 分钟。",
+      "unique_sizes": [
+        8.5,
+        9.0,
+        19.0,
+        32.0
+      ],
+      "role_levels": 3,
+      "body_size": 14.0,
+      "max_size": 32.0,
+      "scale_ratio": 2.29,
+      "text_density": 0.077,
+      "coverage": 0.449,
+      "left_edges": [
+        0.7,
+        9.15
+      ],
+      "focal_blocks": [],
+      "balance": "CC",
+      "grid_cells": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fingerprint": "CC:256789",
+      "warnings": [],
+      "score": 100
+    }
+  ]
+}

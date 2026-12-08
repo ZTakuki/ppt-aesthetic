@@ -1,0 +1,67 @@
+{
+  "file": "demo/all-pages.pptx",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 5,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "score": 100
+  },
+  "deck_issues": [],
+  "slides": [
+    {
+      "index": 1,
+      "kind": "content",
+      "title": "TEST",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 2,
+      "kind": "content",
+      "title": "表格页：三条产品线",
+      "has_chart": false,
+      "has_table": true,
+      "has_source": true,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 3,
+      "kind": "content",
+      "title": "图片页：等比裁切",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 4,
+      "kind": "content",
+      "title": "要点页",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 5,
+      "kind": "content",
+      "title": "测试结束",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    }
+  ]
+}

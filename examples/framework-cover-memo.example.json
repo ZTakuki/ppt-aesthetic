@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "现金流断点，要在报表前看见",
+    "subtitle": "投资备忘录 / 3 页样张",
+    "author": "ppt-aesthetic",
+    "date": "2026-12-04",
+    "language": "zh-CN",
+    "canvas": "16:9",
+    "subject": "finance",
+    "colorPolicy": "balanced",
+    "framework": "investment-memo"
+  },
+  "theme": {
+    "palette": "palettes/signal-cobalt.json",
+    "headingFont": "Noto Serif CJK SC",
+    "bodyFont": "Noto Sans CJK SC",
+    "monoFont": "Noto Sans Mono"
+  },
+  "style": { "mode": "restrained", "family": "swiss-international" },
+  "direction": {
+    "concept": "现金流风险不是利润问题，是时间差。",
+    "material": "冷灰纸、石墨墨、钴蓝结构线、琥珀信号。",
+    "signature": "标题成为封面图像；正文用横向备忘录行。",
+    "typeVoice": "标题宋体，正文黑体；标签短，行文像备忘录。",
+    "paletteLogic": "石墨灰 ground，钴蓝 material，琥珀 signal。",
+    "rhythm": "字体封面 → 横向备忘录 → 单点行动。",
+    "banned": ["三栏图标卡", "四等分时间轴", "金币/股票K线"]
+  },
+  "slides": [
+    {
+      "type": "cover-type",
+      "kicker": "小微企业现金流 / 3 页样张",
+      "title": "现金流\n断点。",
+      "subtitle": "利润表看不见的时间差。",
+      "meta": "投资备忘录 / 2026.12",
+      "index": "01",
+      "note": "示例：封面标题 96–132pt"
+    },
+    {
+      "type": "memo",
+      "kicker": "投资备忘录 / 02",
+      "title": "同一家公司，两张表。",
+      "rows": [
+        { "label": "账面", "text": "收入在增长，毛利也稳定；利润表看起来没有问题。" },
+        { "label": "时间", "text": "回款、工资、续贷不在同一张表里，断点被利润遮住。" },
+        { "label": "判断", "text": "不是利润变差，是现金在发薪日前断掉。" },
+        { "label": "动作", "text": "把应收、应付、工资、续贷放进一张周表。" }
+      ],
+      "takeaway": "不是利润问题，是时间差。"
+    },
+    {
+      "type": "poster",
+      "tone": "light",
+      "kicker": "动作",
+      "title": "先保发薪日，\n再谈增长。",
+      "body": "现金流预警不是把报表做厚，是把发薪日前 7 天变成一条可执行的检查线。",
+      "meta": "03 / 03",
+      "footnote": "示例 / 2026"
+    }
+  ]
+}

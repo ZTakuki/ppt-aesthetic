@@ -1,0 +1,283 @@
+{
+  "meta": {
+    "title": "把城市跑成一条线",
+    "subtitle": "NIGHT PACE / 图片型提案",
+    "author": "STUDIO 27",
+    "date": "2026-12-04",
+    "language": "zh-CN",
+    "canvas": "16:9"
+  },
+  "theme": {
+    "palette": "palettes/night-pace.json",
+    "headingFont": "Noto Serif CJK SC",
+    "bodyFont": "Noto Sans CJK SC",
+    "monoFont": "Noto Sans Mono"
+  },
+  "direction": {
+    "concept": "用一夜真实的街道，证明夜跑不是运动场景，而是一次城市漫游。",
+    "material": "湿沥青、路灯、跑鞋、反光条、夜间时间戳。",
+    "signature": "每张图只承担一个证据：街、鞋、人的选择；文字只负责把证据翻译成主张。",
+    "typeVoice": "标题用宋，正文用黑，时间/数据用等宽；图片页标题降到 42 pt，让图先说话。",
+    "paletteLogic": "沥青黑承担舞台，纸白承担阅读，安全橙只标记行动；橙色全 deck 只出现两次。",
+    "rhythm": "图片封面 → 浅色目录/问题 → 全幅夜景 → 橙色主张 → 浅色结果 → 双联图 → 深色收尾。",
+    "banned": [
+      "图库感握手/笑脸",
+      "把图片当背景墙",
+      "每页都加大光圈虚化",
+      "没有来源的纪实图"
+    ]
+  },
+  "motion": {
+    "principle": "只在解释顺序、变化、焦点时使用动效；封面不表演，数据页不堆动画。",
+    "transition": {
+      "type": "fade",
+      "duration": 600
+    },
+    "slides": [
+      {
+        "page": 2,
+        "transition": "fade",
+        "duration": 500,
+        "builds": [
+          {
+            "order": 1,
+            "element": "左侧标题",
+            "effect": "fade",
+            "duration": 350,
+            "delay": 0
+          },
+          {
+            "order": 2,
+            "element": "右侧五段索引",
+            "effect": "fade",
+            "duration": 350,
+            "delay": 150
+          }
+        ],
+        "hold": 1500
+      },
+      {
+        "page": 4,
+        "builds": [
+          {
+            "order": 1,
+            "element": "图片",
+            "effect": "fade",
+            "duration": 400,
+            "delay": 0
+          },
+          {
+            "order": 2,
+            "element": "标题与来源",
+            "effect": "fade",
+            "duration": 350,
+            "delay": 250
+          }
+        ],
+        "hold": 2200
+      },
+      {
+        "page": 6,
+        "builds": [
+          {
+            "order": 1,
+            "element": "主数字 1 条",
+            "effect": "fade",
+            "duration": 400,
+            "delay": 0
+          },
+          {
+            "order": 2,
+            "element": "右侧 300 人 / 30 天",
+            "effect": "fade",
+            "duration": 350,
+            "delay": 200
+          }
+        ],
+        "hold": 2000
+      },
+      {
+        "page": 7,
+        "builds": [
+          {
+            "order": 1,
+            "element": "左图 街",
+            "effect": "fade",
+            "duration": 350,
+            "delay": 0
+          },
+          {
+            "order": 2,
+            "element": "右图 鞋",
+            "effect": "fade",
+            "duration": 350,
+            "delay": 150
+          }
+        ],
+        "hold": 1800
+      }
+    ]
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "variant": "image",
+      "layout": "split",
+      "textSide": "left",
+      "image": "demo/assets/night-run-cover.jpg",
+      "imageBrief": {
+        "subject": "夜雨后空街与两名跑者，路灯把湿沥青照成橙色",
+        "purpose": "证明城市在夜里被重新使用，而不是展示一双鞋",
+        "sourceType": "ai-concept",
+        "disclosure": "AI 生成概念图，不是真实拍摄，不作为活动证据",
+        "notEvidence": true,
+        "credit": "概念图：AI 生成 / 非真实拍摄",
+        "alt": "夜雨后湿漉漉的城市街道，两名跑者经过橙色路灯"
+      },
+      "kicker": "Night Pace / 2027",
+      "title": "把城市跑成\n一条线。",
+      "subtitle": "一场把夜跑变成城市内容的实验 / 提案",
+      "note": "溯野 SUYE × 夜行计划",
+      "credit": "概念图：AI 生成 / 非真实拍摄",
+      "notes": "封面先让街道成立，再让标题补上主张。不要解释执行细节。"
+    },
+    {
+      "type": "contents",
+      "kicker": "目录 / Contents",
+      "title": "先看结论，\n再看路径。",
+      "body": "图片型 deck 不是把文字换成图。先决定每张图证明什么，再决定文字放在哪里。",
+      "sections": [
+        {
+          "no": "01",
+          "title": "问题",
+          "detail": "夜跑不缺人，缺一个出门的理由。",
+          "page": "03"
+        },
+        {
+          "no": "02",
+          "title": "证据",
+          "detail": "街道、鞋、时间，三张图三件事。",
+          "page": "04–07"
+        },
+        {
+          "no": "03",
+          "title": "主张",
+          "detail": "把 12 个街区连成一条发光的路线。",
+          "page": "05"
+        },
+        {
+          "no": "04",
+          "title": "结果",
+          "detail": "判断标准不是曝光，是第二次出门。",
+          "page": "06"
+        },
+        {
+          "no": "05",
+          "title": "下一步",
+          "detail": "先跑一条线，再谈规模。",
+          "page": "08"
+        }
+      ],
+      "note": "页码与正文一致；目录不是装饰，是阅读路径。"
+    },
+    {
+      "type": "statement",
+      "variant": "plain",
+      "kicker": "01 / 问题",
+      "title": "夜跑不缺一双鞋，缺一个出门的理由。",
+      "body": "参数表能解释回弹，解释不了为什么有人在 23:30 换鞋出门。先拍城市，再谈产品。",
+      "note": "先把问题说得足够具体，后面的图才不需要解释。",
+      "bodyY": 2.55
+    },
+    {
+      "type": "image",
+      "variant": "full",
+      "image": "demo/assets/night-run-crosswalk.jpg",
+      "imageBrief": {
+        "subject": "夜间空斑马线，湿路面反射橙色与青色灯光",
+        "purpose": "把“街道在夜里变成跑道”变成可见证据，而不是再放一张跑者背影",
+        "sourceType": "ai-concept",
+        "disclosure": "AI 生成概念图，不是真实拍摄，不作为活动证据",
+        "notEvidence": true,
+        "credit": "概念图：AI 生成 / 非真实拍摄",
+        "alt": "夜间雨后空斑马线，湿路面反射橙色和青色灯光"
+      },
+      "title": "夜里九点，街道才开始属于跑者。",
+      "caption": "街不是背景，是路线本身。",
+      "credit": "概念图：AI 生成 / 非真实拍摄",
+      "scrim": 0.58,
+      "notes": "全幅图只承担一个证据：街道在夜里可以被重新使用。不要把执行方案塞进这一页。"
+    },
+    {
+      "type": "poster",
+      "tone": "accent",
+      "kicker": "02 / 主张",
+      "title": "今晚，\n跑亮一条街。",
+      "body": "300 名跑者，从 12 个街角出发；\n沿着同一条路线，把城市跑成一张发光的地图。",
+      "meta": "NIGHT PACE / 2027",
+      "footnote": "虚构案例 / 数据为口径示例",
+      "motif": "bend",
+      "motifY": 5.95,
+      "notes": "全场唯一的高饱和页。停两秒，让这句话成立。"
+    },
+    {
+      "type": "metrics",
+      "variant": "asymmetric",
+      "title": "判断标准不是曝光，是出门率。",
+      "metrics": [
+        {
+          "value": "1 条",
+          "label": "可持续路线",
+          "note": "12 个街角串成 8.4 km"
+        },
+        {
+          "value": "300",
+          "label": "首批跑者",
+          "note": "公开招募 / 虚构示例"
+        },
+        {
+          "value": "30 天",
+          "label": "连续内容",
+          "note": "每天一个街角"
+        }
+      ],
+      "takeaway": "先证明有人愿意第二次出门，再谈覆盖。",
+      "notes": "数字是口径示例，不是真实结果。先讲判断标准，再讲数字。"
+    },
+    {
+      "type": "image",
+      "variant": "diptych",
+      "images": [
+        "demo/assets/night-run-route.jpg",
+        "demo/assets/night-run-shoes.jpg"
+      ],
+      "imageBrief": {
+        "subject": "夜间街角的路线线、街道与跑鞋细节，两个不同尺度的证据",
+        "purpose": "左图证明路线如何穿过城市，右图证明个人准备；不是同一张图换角度",
+        "sourceType": "ai-concept",
+        "disclosure": "AI 生成概念图，不是真实拍摄，不作为活动证据",
+        "notEvidence": true,
+        "credit": "概念图：AI 生成 / 非真实拍摄",
+        "alt": "左侧夜间街角弯曲的路线线，右侧湿沥青上的旧跑鞋"
+      },
+      "title": "一双鞋，一条街，一次出门。",
+      "captions": [
+        "路线穿过街角",
+        "鞋决定今晚"
+      ],
+      "credit": "概念图：AI 生成 / 非真实拍摄",
+      "notes": "双联图不是图库拼贴：左边给城市尺度，右边给个人准备，两张图承担不同证据。"
+    },
+    {
+      "type": "closing",
+      "variant": "plain",
+      "kicker": "下一步",
+      "title": "下一步：先跑一条线。",
+      "body": "选 12 个街角，做一次 300 人的夜间测试；\n用第二次出门率决定是否扩城。",
+      "contact": "STUDIO 27 / night-pace.example",
+      "motif": "horizon",
+      "motifY": 5.72,
+      "notes": "结尾给一个可执行的下一步，不要只说谢谢。"
+    }
+  ]
+}

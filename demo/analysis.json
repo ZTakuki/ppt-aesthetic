@@ -1,0 +1,2158 @@
+{
+  "file": "demo/ppt-aesthetic-demo.pptx",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "masters": [
+    {
+      "name": "",
+      "layouts": [
+        {
+          "name": "DEFAULT",
+          "placeholders": []
+        },
+        {
+          "name": "MASTER_LIGHT",
+          "placeholders": []
+        },
+        {
+          "name": "MASTER_DARK",
+          "placeholders": []
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "part": "ppt/theme/theme1.xml",
+      "name": "ppt-aesthetic-editorial-ink",
+      "colors": {
+        "dk1": "#5A241B",
+        "lt1": "#FFF6F4",
+        "dk2": "#FFDFD6",
+        "lt2": "#1E130F",
+        "accent1": "#A63A2B",
+        "accent2": "#934032",
+        "accent3": "#D59789",
+        "accent4": "#A63A2B",
+        "accent5": "#C67666",
+        "accent6": "#B75847",
+        "hlink": "#8C281C",
+        "folHlink": "#8C281C"
+      },
+      "majorFont": {
+        "latin": "Noto Sans CJK SC",
+        "ea": "Noto Sans CJK SC",
+        "cs": ""
+      },
+      "minorFont": {
+        "latin": "Noto Sans CJK SC",
+        "ea": "Noto Sans CJK SC",
+        "cs": ""
+      }
+    }
+  ],
+  "slides": [
+    {
+      "index": 1,
+      "layout": "MASTER_DARK",
+      "shapes": [
+        {
+          "name": "Text 0",
+          "type": "TEXT_BOX (17)",
+          "x": 0.9,
+          "y": 1.25,
+          "w": 8.0,
+          "h": 0.3,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "PPT AESTHETIC / V1.0",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "PPT AESTHETIC / V1.0",
+                  "font_size_pt": 11.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#F9AF9F",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "PPT AESTHETIC / V1.0"
+        },
+        {
+          "name": "Text 1",
+          "type": "TEXT_BOX (17)",
+          "x": 0.9,
+          "y": 1.72,
+          "w": 10.9,
+          "h": 2.25,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "把复杂的事，讲清楚",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "把复杂的事，讲清楚",
+                  "font_size_pt": 62.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#FFDFD6",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "把复杂的事，讲清楚"
+        },
+        {
+          "name": "Text 2",
+          "type": "TEXT_BOX (17)",
+          "x": 0.9,
+          "y": 4.28,
+          "w": 8.4,
+          "h": 0.6,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "一套可复用的演示设计系统",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "一套可复用的演示设计系统",
+                  "font_size_pt": 16.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#F9AF9F"
+                }
+              ]
+            }
+          ],
+          "text": "一套可复用的演示设计系统"
+        },
+        {
+          "name": "Text 3",
+          "type": "TEXT_BOX (17)",
+          "x": 0.9,
+          "y": 6.55,
+          "w": 6.0,
+          "h": 0.3,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "演示数据均为虚构，仅用于展示版式",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "演示数据均为虚构，仅用于展示版式",
+                  "font_size_pt": 10.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#F9AF9F"
+                }
+              ]
+            }
+          ],
+          "text": "演示数据均为虚构，仅用于展示版式"
+        },
+        {
+          "name": "Text 4",
+          "type": "TEXT_BOX (17)",
+          "x": 10.133,
+          "y": 6.55,
+          "w": 2.5,
+          "h": 0.3,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "PPT AESTHETIC",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "PPT AESTHETIC",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#F9AF9F"
+                }
+              ]
+            }
+          ],
+          "text": "PPT AESTHETIC"
+        }
+      ],
+      "notes": "开场只做一件事：告诉听众这场分享能帮他们解决什么问题。"
+    },
+    {
+      "index": 2,
+      "layout": "MASTER_LIGHT",
+      "shapes": [
+        {
+          "name": "Text 0",
+          "type": "TEXT_BOX (17)",
+          "x": 9.0,
+          "y": 1.55,
+          "w": 3.6,
+          "h": 3.2,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "01",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "01",
+                  "font_size_pt": 200.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#F6E2DE",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "01"
+        },
+        {
+          "name": "Text 1",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 1.55,
+          "w": 8.0,
+          "h": 1.9,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "问题不在模板，而在决策",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "问题不在模板，而在决策",
+                  "font_size_pt": 42.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#5A241B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "问题不在模板，而在决策"
+        },
+        {
+          "name": "Text 2",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 3.8,
+          "w": 7.2,
+          "h": 1.5,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "大多数 AI PPT 把 80% 的精力花在生成，只有 20% 花在判断。真正决定好不好看的，是判断。",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "大多数 AI PPT 把 80% 的精力花在生成，只有 20% 花在判断。真正决定好不好看的，是判断。",
+                  "font_size_pt": 20.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "大多数 AI PPT 把 80% 的精力花在生成，只有 20% 花在判断。真正决定好不好看的，是判断。"
+        },
+        {
+          "name": "Text 3",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 0.62,
+          "w": 5.0,
+          "h": 0.25,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "THE POINT",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "THE POINT",
+                  "font_size_pt": 10.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "THE POINT"
+        },
+        {
+          "name": "Shape 4",
+          "type": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 6.88,
+          "w": 11.933,
+          "h": 0.0,
+          "is_placeholder": false,
+          "line": "#934032",
+          "line_width_pt": 0.4,
+          "paragraphs": [
+            {
+              "text": "",
+              "level": 0,
+              "runs": []
+            }
+          ],
+          "text": ""
+        },
+        {
+          "name": "Text 5",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 7.0,
+          "w": 8.5,
+          "h": 0.22,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "把复杂的事，讲清楚",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "把复杂的事，讲清楚",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "把复杂的事，讲清楚"
+        },
+        {
+          "name": "Text 6",
+          "type": "TEXT_BOX (17)",
+          "x": 12.183,
+          "y": 7.08,
+          "w": 0.55,
+          "h": 0.22,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "02",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "02",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "02"
+        }
+      ],
+      "notes": "这一页只讲一个判断：审美不是素材堆叠，而是一连串取舍。"
+    },
+    {
+      "index": 3,
+      "layout": "MASTER_DARK",
+      "shapes": [
+        {
+          "name": "Text 0",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 0.75,
+          "w": 4.2,
+          "h": 2.3,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "01",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "01",
+                  "font_size_pt": 132.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#A63A2B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "01"
+        },
+        {
+          "name": "Text 1",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 3.25,
+          "w": 9.2,
+          "h": 0.95,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "先决定讲什么",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "先决定讲什么",
+                  "font_size_pt": 46.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#FFDFD6",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "先决定讲什么"
+        },
+        {
+          "name": "Text 2",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 4.25,
+          "w": 8.4,
+          "h": 0.7,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "内容结构决定版式，而不是反过来",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "内容结构决定版式，而不是反过来",
+                  "font_size_pt": 17.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#F9AF9F"
+                }
+              ]
+            }
+          ],
+          "text": "内容结构决定版式，而不是反过来"
+        },
+        {
+          "name": "Text 3",
+          "type": "TEXT_BOX (17)",
+          "x": 11.733,
+          "y": 7.0,
+          "w": 0.9,
+          "h": 0.22,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "SECTION",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "SECTION",
+                  "font_size_pt": 8.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#F9AF9F"
+                }
+              ]
+            }
+          ],
+          "text": "SECTION"
+        }
+      ],
+      "notes": "进入第一部分：叙事与结构。"
+    },
+    {
+      "index": 4,
+      "layout": "MASTER_LIGHT",
+      "shapes": [
+        {
+          "name": "Text 0",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 0.55,
+          "w": 11.5,
+          "h": 1.0,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "三个结构性变化",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "三个结构性变化",
+                  "font_size_pt": 34.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#5A241B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "三个结构性变化"
+        },
+        {
+          "name": "Text 1",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 2.0,
+          "w": 0.6,
+          "h": 0.4,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "01",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "01",
+                  "font_size_pt": 13.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#A63A2B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "01"
+        },
+        {
+          "name": "Text 2",
+          "type": "TEXT_BOX (17)",
+          "x": 1.55,
+          "y": 1.95,
+          "w": 4.9,
+          "h": 1.3,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "信息从稀缺变成过载",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "信息从稀缺变成过载",
+                  "font_size_pt": 24.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#5A241B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "信息从稀缺变成过载"
+        },
+        {
+          "name": "Text 3",
+          "type": "TEXT_BOX (17)",
+          "x": 6.15,
+          "y": 2.03,
+          "w": 6.0,
+          "h": 1.25,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "每页塞进更多内容，反而让记忆率下降。",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "每页塞进更多内容，反而让记忆率下降。",
+                  "font_size_pt": 15.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "每页塞进更多内容，反而让记忆率下降。"
+        },
+        {
+          "name": "Shape 4",
+          "type": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 3.25,
+          "w": 11.933,
+          "h": 0.0,
+          "is_placeholder": false,
+          "line": "#ECCEC7",
+          "line_width_pt": 0.4,
+          "paragraphs": [
+            {
+              "text": "",
+              "level": 0,
+              "runs": []
+            }
+          ],
+          "text": ""
+        },
+        {
+          "name": "Text 5",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 3.45,
+          "w": 0.6,
+          "h": 0.4,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "02",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "02",
+                  "font_size_pt": 13.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#A63A2B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "02"
+        },
+        {
+          "name": "Text 6",
+          "type": "TEXT_BOX (17)",
+          "x": 1.55,
+          "y": 3.4,
+          "w": 4.9,
+          "h": 1.3,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "注意力从阅读变成扫描",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "注意力从阅读变成扫描",
+                  "font_size_pt": 24.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#5A241B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "注意力从阅读变成扫描"
+        },
+        {
+          "name": "Text 7",
+          "type": "TEXT_BOX (17)",
+          "x": 6.15,
+          "y": 3.48,
+          "w": 6.0,
+          "h": 1.25,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "观众先看轮廓，再看标题，最后才读正文。",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "观众先看轮廓，再看标题，最后才读正文。",
+                  "font_size_pt": 15.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "观众先看轮廓，再看标题，最后才读正文。"
+        },
+        {
+          "name": "Shape 8",
+          "type": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 4.7,
+          "w": 11.933,
+          "h": 0.0,
+          "is_placeholder": false,
+          "line": "#ECCEC7",
+          "line_width_pt": 0.4,
+          "paragraphs": [
+            {
+              "text": "",
+              "level": 0,
+              "runs": []
+            }
+          ],
+          "text": ""
+        },
+        {
+          "name": "Text 9",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 4.9,
+          "w": 0.6,
+          "h": 0.4,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "03",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "03",
+                  "font_size_pt": 13.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#A63A2B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "03"
+        },
+        {
+          "name": "Text 10",
+          "type": "TEXT_BOX (17)",
+          "x": 1.55,
+          "y": 4.85,
+          "w": 4.9,
+          "h": 1.3,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "审美从装饰变成信任",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "审美从装饰变成信任",
+                  "font_size_pt": 24.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#5A241B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "审美从装饰变成信任"
+        },
+        {
+          "name": "Text 11",
+          "type": "TEXT_BOX (17)",
+          "x": 6.15,
+          "y": 4.93,
+          "w": 6.0,
+          "h": 1.25,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "粗糙的版式会让人怀疑内容本身的可信度。",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "粗糙的版式会让人怀疑内容本身的可信度。",
+                  "font_size_pt": 15.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "粗糙的版式会让人怀疑内容本身的可信度。"
+        },
+        {
+          "name": "Shape 12",
+          "type": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 6.88,
+          "w": 11.933,
+          "h": 0.0,
+          "is_placeholder": false,
+          "line": "#934032",
+          "line_width_pt": 0.4,
+          "paragraphs": [
+            {
+              "text": "",
+              "level": 0,
+              "runs": []
+            }
+          ],
+          "text": ""
+        },
+        {
+          "name": "Text 13",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 7.0,
+          "w": 8.5,
+          "h": 0.22,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "把复杂的事，讲清楚",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "把复杂的事，讲清楚",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "把复杂的事，讲清楚"
+        },
+        {
+          "name": "Text 14",
+          "type": "TEXT_BOX (17)",
+          "x": 12.183,
+          "y": 7.08,
+          "w": 0.55,
+          "h": 0.22,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "04",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "04",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "04"
+        }
+      ],
+      "notes": "三条变化对应三个设计动作：删减、层级、可信度。"
+    },
+    {
+      "index": 5,
+      "layout": "MASTER_LIGHT",
+      "shapes": [
+        {
+          "name": "Text 0",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 0.55,
+          "w": 11.5,
+          "h": 1.0,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "信息密度越高，记忆率越低",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "信息密度越高，记忆率越低",
+                  "font_size_pt": 32.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#5A241B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "信息密度越高，记忆率越低"
+        },
+        {
+          "name": "Chart 0",
+          "type": "CHART (3)",
+          "x": 0.7,
+          "y": 1.75,
+          "w": 8.0,
+          "h": 4.55,
+          "is_placeholder": false,
+          "has_chart": true,
+          "chart_type": "COLUMN_CLUSTERED (51)"
+        },
+        {
+          "name": "Text 1",
+          "type": "TEXT_BOX (17)",
+          "x": 9.15,
+          "y": 2.0,
+          "w": 3.5,
+          "h": 1.9,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "每页超过 6 个信息块，记忆率下降约 41%。",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "每页超过 6 个信息块，记忆率下降约 41%。",
+                  "font_size_pt": 19.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#A63A2B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "每页超过 6 个信息块，记忆率下降约 41%。"
+        },
+        {
+          "name": "Text 2",
+          "type": "TEXT_BOX (17)",
+          "x": 9.15,
+          "y": 6.0,
+          "w": 3.5,
+          "h": 0.45,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "来源：示例数据（虚构），仅用于版式演示",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "来源：示例数据（虚构），仅用于版式演示",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "来源：示例数据（虚构），仅用于版式演示"
+        },
+        {
+          "name": "Text 3",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 6.45,
+          "w": 6.0,
+          "h": 0.25,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "单位：%",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "单位：%",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "单位：%"
+        },
+        {
+          "name": "Shape 4",
+          "type": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 6.88,
+          "w": 11.933,
+          "h": 0.0,
+          "is_placeholder": false,
+          "line": "#934032",
+          "line_width_pt": 0.4,
+          "paragraphs": [
+            {
+              "text": "",
+              "level": 0,
+              "runs": []
+            }
+          ],
+          "text": ""
+        },
+        {
+          "name": "Text 5",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 7.0,
+          "w": 8.5,
+          "h": 0.22,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "把复杂的事，讲清楚",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "把复杂的事，讲清楚",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "把复杂的事，讲清楚"
+        },
+        {
+          "name": "Text 6",
+          "type": "TEXT_BOX (17)",
+          "x": 12.183,
+          "y": 7.08,
+          "w": 0.55,
+          "h": 0.22,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "05",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "05",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "05"
+        }
+      ],
+      "notes": "先指最右侧两根柱子，再讲“少即是多”的认知依据。数据为虚构示例。"
+    },
+    {
+      "index": 6,
+      "layout": "MASTER_LIGHT",
+      "shapes": [
+        {
+          "name": "Text 0",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 0.55,
+          "w": 11.5,
+          "h": 1.0,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "模板思维 vs 设计系统",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "模板思维 vs 设计系统",
+                  "font_size_pt": 34.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#5A241B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "模板思维 vs 设计系统"
+        },
+        {
+          "name": "Text 1",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 1.95,
+          "w": 5.35,
+          "h": 0.55,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "模板思维",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "模板思维",
+                  "font_size_pt": 24.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#A63A2B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "模板思维"
+        },
+        {
+          "name": "Text 2",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 2.65,
+          "w": 5.35,
+          "h": 1.55,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "先找一个好看的模板，再把内容塞进去。结果是内容迁就版式。",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "先找一个好看的模板，再把内容塞进去。结果是内容迁就版式。",
+                  "font_size_pt": 16.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#5A241B"
+                }
+              ]
+            }
+          ],
+          "text": "先找一个好看的模板，再把内容塞进去。结果是内容迁就版式。"
+        },
+        {
+          "name": "Text 3",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 4.22,
+          "w": 5.35,
+          "h": 0.4,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "— 换一个主题就失效",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "— 换一个主题就失效",
+                  "font_size_pt": 14.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "— 换一个主题就失效"
+        },
+        {
+          "name": "Text 4",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 4.72,
+          "w": 5.35,
+          "h": 0.4,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "— 每页长得一样",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "— 每页长得一样",
+                  "font_size_pt": 14.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "— 每页长得一样"
+        },
+        {
+          "name": "Text 5",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 5.22,
+          "w": 5.35,
+          "h": 0.4,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "— 修改成本高",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "— 修改成本高",
+                  "font_size_pt": 14.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "— 修改成本高"
+        },
+        {
+          "name": "Text 6",
+          "type": "TEXT_BOX (17)",
+          "x": 7.283,
+          "y": 1.95,
+          "w": 5.35,
+          "h": 0.55,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "设计系统",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "设计系统",
+                  "font_size_pt": 24.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#A63A2B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "设计系统"
+        },
+        {
+          "name": "Text 7",
+          "type": "TEXT_BOX (17)",
+          "x": 7.283,
+          "y": 2.65,
+          "w": 5.35,
+          "h": 1.55,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "先定主张、层级和节奏，再用 token 与版式规则组合页面。",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "先定主张、层级和节奏，再用 token 与版式规则组合页面。",
+                  "font_size_pt": 16.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#5A241B"
+                }
+              ]
+            }
+          ],
+          "text": "先定主张、层级和节奏，再用 token 与版式规则组合页面。"
+        },
+        {
+          "name": "Text 8",
+          "type": "TEXT_BOX (17)",
+          "x": 7.283,
+          "y": 4.22,
+          "w": 5.35,
+          "h": 0.4,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "— 换主题仍然成立",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "— 换主题仍然成立",
+                  "font_size_pt": 14.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "— 换主题仍然成立"
+        },
+        {
+          "name": "Text 9",
+          "type": "TEXT_BOX (17)",
+          "x": 7.283,
+          "y": 4.72,
+          "w": 5.35,
+          "h": 0.4,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "— 版式随内容变化",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "— 版式随内容变化",
+                  "font_size_pt": 14.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "— 版式随内容变化"
+        },
+        {
+          "name": "Text 10",
+          "type": "TEXT_BOX (17)",
+          "x": 7.283,
+          "y": 5.22,
+          "w": 5.35,
+          "h": 0.4,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "— 改一处全局生效",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "— 改一处全局生效",
+                  "font_size_pt": 14.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "— 改一处全局生效"
+        },
+        {
+          "name": "Shape 11",
+          "type": "AUTO_SHAPE (1)",
+          "x": 6.667,
+          "y": 2.0,
+          "w": 0.001,
+          "h": 0.0,
+          "is_placeholder": false,
+          "line": "#ECCEC7",
+          "line_width_pt": 0.6,
+          "paragraphs": [
+            {
+              "text": "",
+              "level": 0,
+              "runs": []
+            }
+          ],
+          "text": ""
+        },
+        {
+          "name": "Shape 12",
+          "type": "AUTO_SHAPE (1)",
+          "x": 6.667,
+          "y": 2.0,
+          "w": 0.0,
+          "h": 4.1,
+          "is_placeholder": false,
+          "line": "#ECCEC7",
+          "line_width_pt": 0.6,
+          "paragraphs": [
+            {
+              "text": "",
+              "level": 0,
+              "runs": []
+            }
+          ],
+          "text": ""
+        },
+        {
+          "name": "Shape 13",
+          "type": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 6.88,
+          "w": 11.933,
+          "h": 0.0,
+          "is_placeholder": false,
+          "line": "#934032",
+          "line_width_pt": 0.4,
+          "paragraphs": [
+            {
+              "text": "",
+              "level": 0,
+              "runs": []
+            }
+          ],
+          "text": ""
+        },
+        {
+          "name": "Text 14",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 7.0,
+          "w": 8.5,
+          "h": 0.22,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "把复杂的事，讲清楚",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "把复杂的事，讲清楚",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "把复杂的事，讲清楚"
+        },
+        {
+          "name": "Text 15",
+          "type": "TEXT_BOX (17)",
+          "x": 12.183,
+          "y": 7.08,
+          "w": 0.55,
+          "h": 0.22,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "06",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "06",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "06"
+        }
+      ],
+      "notes": "左右不是“好/坏”，而是两种工作顺序：内容服务版式，还是版式服务内容。"
+    },
+    {
+      "index": 7,
+      "layout": "MASTER_LIGHT",
+      "shapes": [
+        {
+          "name": "Text 0",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 0.55,
+          "w": 11.5,
+          "h": 1.0,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "三个数字，三种约束",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "三个数字，三种约束",
+                  "font_size_pt": 34.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#5A241B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "三个数字，三种约束"
+        },
+        {
+          "name": "Text 1",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 2.15,
+          "w": 3.611,
+          "h": 1.25,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "3 秒",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "3 秒",
+                  "font_size_pt": 64.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#A63A2B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "3 秒"
+        },
+        {
+          "name": "Text 2",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 3.55,
+          "w": 3.611,
+          "h": 0.55,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "决定是否继续看",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "决定是否继续看",
+                  "font_size_pt": 16.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#5A241B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "决定是否继续看"
+        },
+        {
+          "name": "Text 3",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 4.15,
+          "w": 3.611,
+          "h": 0.45,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "标题必须在这个时间内被理解",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "标题必须在这个时间内被理解",
+                  "font_size_pt": 11.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "标题必须在这个时间内被理解"
+        },
+        {
+          "name": "Text 4",
+          "type": "TEXT_BOX (17)",
+          "x": 4.861,
+          "y": 2.15,
+          "w": 3.611,
+          "h": 1.25,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "60%",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "60%",
+                  "font_size_pt": 64.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#A63A2B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "60%"
+        },
+        {
+          "name": "Text 5",
+          "type": "TEXT_BOX (17)",
+          "x": 4.861,
+          "y": 3.55,
+          "w": 3.611,
+          "h": 0.55,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "视觉重量给主导色",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "视觉重量给主导色",
+                  "font_size_pt": 16.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#5A241B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "视觉重量给主导色"
+        },
+        {
+          "name": "Text 6",
+          "type": "TEXT_BOX (17)",
+          "x": 4.861,
+          "y": 4.15,
+          "w": 3.611,
+          "h": 0.45,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "剩下 30% 辅助、10% 强调",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "剩下 30% 辅助、10% 强调",
+                  "font_size_pt": 11.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "剩下 30% 辅助、10% 强调"
+        },
+        {
+          "name": "Text 7",
+          "type": "TEXT_BOX (17)",
+          "x": 9.022,
+          "y": 2.15,
+          "w": 3.611,
+          "h": 1.25,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "1 个",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "1 个",
+                  "font_size_pt": 64.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#A63A2B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "1 个"
+        },
+        {
+          "name": "Text 8",
+          "type": "TEXT_BOX (17)",
+          "x": 9.022,
+          "y": 3.55,
+          "w": 3.611,
+          "h": 0.55,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "每页只讲一个观点",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "每页只讲一个观点",
+                  "font_size_pt": 16.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#5A241B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "每页只讲一个观点"
+        },
+        {
+          "name": "Text 9",
+          "type": "TEXT_BOX (17)",
+          "x": 9.022,
+          "y": 4.15,
+          "w": 3.611,
+          "h": 0.45,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "第二个观点，下一页再说",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "第二个观点，下一页再说",
+                  "font_size_pt": 11.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "第二个观点，下一页再说"
+        },
+        {
+          "name": "Text 10",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 5.55,
+          "w": 10.8,
+          "h": 0.55,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "三个约束同时成立，才有稳定的视觉节奏。",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "三个约束同时成立，才有稳定的视觉节奏。",
+                  "font_size_pt": 15.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "三个约束同时成立，才有稳定的视觉节奏。"
+        },
+        {
+          "name": "Shape 11",
+          "type": "AUTO_SHAPE (1)",
+          "x": 0.7,
+          "y": 6.88,
+          "w": 11.933,
+          "h": 0.0,
+          "is_placeholder": false,
+          "line": "#934032",
+          "line_width_pt": 0.4,
+          "paragraphs": [
+            {
+              "text": "",
+              "level": 0,
+              "runs": []
+            }
+          ],
+          "text": ""
+        },
+        {
+          "name": "Text 12",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 7.0,
+          "w": 8.5,
+          "h": 0.22,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "把复杂的事，讲清楚",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "把复杂的事，讲清楚",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "把复杂的事，讲清楚"
+        },
+        {
+          "name": "Text 13",
+          "type": "TEXT_BOX (17)",
+          "x": 12.183,
+          "y": 7.08,
+          "w": 0.55,
+          "h": 0.22,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "07",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "07",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#934032"
+                }
+              ]
+            }
+          ],
+          "text": "07"
+        }
+      ],
+      "notes": "三个数字分别对应标题、配色、结构。不要展开成三页。"
+    },
+    {
+      "index": 8,
+      "layout": "MASTER_DARK",
+      "shapes": [
+        {
+          "name": "Text 0",
+          "type": "TEXT_BOX (17)",
+          "x": 0.55,
+          "y": 0.55,
+          "w": 1.4,
+          "h": 1.4,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "“",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "“",
+                  "font_size_pt": 150.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#321F1B",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "“"
+        },
+        {
+          "name": "Text 1",
+          "type": "TEXT_BOX (17)",
+          "x": 1.05,
+          "y": 2.05,
+          "w": 10.9,
+          "h": 2.55,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "设计不是装饰，是信息的顺序。",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "设计不是装饰，是信息的顺序。",
+                  "font_size_pt": 40.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#FFDFD6"
+                }
+              ]
+            }
+          ],
+          "text": "设计不是装饰，是信息的顺序。"
+        },
+        {
+          "name": "Text 2",
+          "type": "TEXT_BOX (17)",
+          "x": 1.05,
+          "y": 4.95,
+          "w": 7.5,
+          "h": 0.4,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "PPT Aesthetic",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "PPT Aesthetic",
+                  "font_size_pt": 15.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#F9AF9F",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "PPT Aesthetic"
+        },
+        {
+          "name": "Text 3",
+          "type": "TEXT_BOX (17)",
+          "x": 1.05,
+          "y": 5.35,
+          "w": 7.5,
+          "h": 0.35,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "设计原则 01",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "设计原则 01",
+                  "font_size_pt": 11.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#F9AF9F"
+                }
+              ]
+            }
+          ],
+          "text": "设计原则 01"
+        },
+        {
+          "name": "Text 4",
+          "type": "TEXT_BOX (17)",
+          "x": 12.183,
+          "y": 7.08,
+          "w": 0.55,
+          "h": 0.22,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "08",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "08",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#F9AF9F"
+                }
+              ]
+            }
+          ],
+          "text": "08"
+        }
+      ],
+      "notes": "读完停两秒。这句话是整场分享的题眼。"
+    },
+    {
+      "index": 9,
+      "layout": "MASTER_DARK",
+      "shapes": [
+        {
+          "name": "Text 0",
+          "type": "TEXT_BOX (17)",
+          "x": 10.35,
+          "y": 2.35,
+          "w": 2.2,
+          "h": 2.2,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "→",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "→",
+                  "font_size_pt": 170.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#321F1B"
+                }
+              ]
+            }
+          ],
+          "text": "→"
+        },
+        {
+          "name": "Text 1",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 0.85,
+          "w": 4.0,
+          "h": 0.3,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "NEXT",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "NEXT",
+                  "font_size_pt": 10.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#F9AF9F",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "NEXT"
+        },
+        {
+          "name": "Text 2",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 1.55,
+          "w": 10.8,
+          "h": 1.9,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "下一步：用规则替代模板",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "下一步：用规则替代模板",
+                  "font_size_pt": 48.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#FFDFD6",
+                  "bold": true
+                }
+              ]
+            }
+          ],
+          "text": "下一步：用规则替代模板"
+        },
+        {
+          "name": "Text 3",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 3.7,
+          "w": 9.2,
+          "h": 1.2,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "先定主张，再定版式；先渲染，再评价。把审美变成可检查的动作。",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "先定主张，再定版式；先渲染，再评价。把审美变成可检查的动作。",
+                  "font_size_pt": 18.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#F9AF9F"
+                }
+              ]
+            }
+          ],
+          "text": "先定主张，再定版式；先渲染，再评价。把审美变成可检查的动作。"
+        },
+        {
+          "name": "Text 4",
+          "type": "TEXT_BOX (17)",
+          "x": 0.7,
+          "y": 6.55,
+          "w": 7.0,
+          "h": 0.3,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "ppt-aesthetic / v1.0 / MIT + CC BY 4.0",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "ppt-aesthetic / v1.0 / MIT + CC BY 4.0",
+                  "font_size_pt": 11.0,
+                  "font": "JetBrains Mono",
+                  "color": "#F9AF9F"
+                }
+              ]
+            }
+          ],
+          "text": "ppt-aesthetic / v1.0 / MIT + CC BY 4.0"
+        },
+        {
+          "name": "Text 5",
+          "type": "TEXT_BOX (17)",
+          "x": 12.183,
+          "y": 7.08,
+          "w": 0.55,
+          "h": 0.22,
+          "is_placeholder": false,
+          "paragraphs": [
+            {
+              "text": "09",
+              "level": 0,
+              "runs": [
+                {
+                  "text": "09",
+                  "font_size_pt": 9.0,
+                  "font": "Noto Sans CJK SC",
+                  "color": "#F9AF9F"
+                }
+              ]
+            }
+          ],
+          "text": "09"
+        }
+      ],
+      "notes": "结尾给行动项：下一次做 deck，先写 8 页大纲，再打开模板。"
+    }
+  ],
+  "summary": {
+    "slide_count": 9,
+    "fonts": [
+      [
+        "Noto Sans CJK SC",
+        69
+      ],
+      [
+        "JetBrains Mono",
+        1
+      ]
+    ],
+    "font_sizes": [
+      [
+        9.0,
+        15
+      ],
+      [
+        11.0,
+        6
+      ],
+      [
+        16.0,
+        6
+      ],
+      [
+        14.0,
+        6
+      ],
+      [
+        24.0,
+        5
+      ],
+      [
+        15.0,
+        5
+      ],
+      [
+        10.0,
+        3
+      ],
+      [
+        34.0,
+        3
+      ],
+      [
+        13.0,
+        3
+      ],
+      [
+        64.0,
+        3
+      ],
+      [
+        62.0,
+        1
+      ],
+      [
+        200.0,
+        1
+      ],
+      [
+        42.0,
+        1
+      ],
+      [
+        20.0,
+        1
+      ],
+      [
+        132.0,
+        1
+      ],
+      [
+        46.0,
+        1
+      ],
+      [
+        17.0,
+        1
+      ],
+      [
+        8.0,
+        1
+      ],
+      [
+        32.0,
+        1
+      ],
+      [
+        19.0,
+        1
+      ],
+      [
+        150.0,
+        1
+      ],
+      [
+        40.0,
+        1
+      ],
+      [
+        170.0,
+        1
+      ],
+      [
+        48.0,
+        1
+      ],
+      [
+        18.0,
+        1
+      ]
+    ],
+    "text_colors": [
+      [
+        "#934032",
+        27
+      ],
+      [
+        "#F9AF9F",
+        13
+      ],
+      [
+        "#5A241B",
+        13
+      ],
+      [
+        "#A63A2B",
+        10
+      ],
+      [
+        "#FFDFD6",
+        4
+      ],
+      [
+        "#321F1B",
+        2
+      ],
+      [
+        "#F6E2DE",
+        1
+      ]
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "file": "demo/award-case.pptx",
+  "slide_size": {
+    "width": 13.333,
+    "height": 7.5
+  },
+  "summary": {
+    "slides": 12,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "score": 100
+  },
+  "deck_issues": [],
+  "slides": [
+    {
+      "index": 1,
+      "kind": "content",
+      "title": "Night Pace / Case Study 2027",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 2,
+      "kind": "content",
+      "title": "先看结论，\n再看路径。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 3,
+      "kind": "content",
+      "title": "夜跑不缺一双鞋，缺一个出门的理由。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 4,
+      "kind": "content",
+      "title": "城市在夜里，换了一套语法。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 5,
+      "kind": "content",
+      "title": "今晚，跑亮一条街。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 6,
+      "kind": "content",
+      "title": "夜里九点，城市才刚开始。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 7,
+      "kind": "content",
+      "title": "一场夜跑，拆成30天的内容。",
+      "has_chart": false,
+      "has_table": true,
+      "has_source": true,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 8,
+      "kind": "content",
+      "title": "不只跑过，还要留下痕迹。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 9,
+      "kind": "content",
+      "title": "判断标准不是曝光，是出门率。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 10,
+      "kind": "content",
+      "title": "真正留下来的，是第二次出门。",
+      "has_chart": true,
+      "has_table": false,
+      "has_source": true,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 11,
+      "kind": "content",
+      "title": "城市不会记住一场广告，但会记住一群人跑过它。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    },
+    {
+      "index": 12,
+      "kind": "content",
+      "title": "下一步：先跑一条线。",
+      "has_chart": false,
+      "has_table": false,
+      "has_source": false,
+      "has_notes": true,
+      "issues": []
+    }
+  ]
+}

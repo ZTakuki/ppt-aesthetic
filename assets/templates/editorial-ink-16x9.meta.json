@@ -1,0 +1,12 @@
+{
+  "name": "editorial-ink-16x9",
+  "author": "PPT Aesthetic",
+  "license": "CC BY 4.0",
+  "palette": "palettes/editorial-ink.json",
+  "fonts": ["Noto Sans CJK SC", "JetBrains Mono"],
+  "assets": [],
+  "source": "original",
+  "spec": "examples/deck-spec.example.json",
+  "demo": "demo/ppt-aesthetic-demo.pptx",
+  "notes": "9-page editorial-style deck: dark cover, light content, dark section/quote/closing. No third-party templates or images."
+}

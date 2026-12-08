@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "title": "先画一条能走通的线",
+    "subtitle": "ATELIER NORTH / 动线观察 02",
+    "author": "ATELIER NORTH",
+    "date": "2026-12-04",
+    "language": "zh-CN",
+    "canvas": "16:9"
+  },
+  "theme": {
+    "palette": "palettes/archive-warm.json",
+    "headingFont": "Noto Serif CJK SC",
+    "bodyFont": "Noto Sans CJK SC",
+    "monoFont": "Noto Sans Mono"
+  },
+  "direction": {
+    "concept": "线和图表不是装饰，是把空间里看不见的关系画出来：一条线带路，一张图作证。",
+    "material": "暖纸、牛血、鼠尾草、旧金；线条像测量线，图表像现场记录。",
+    "signature": "一条折线从入口走到河岸，只出现一次；图表只留一个标注重点。",
+    "typeVoice": "标题用宋，注释用黑，数字用等宽；标题大，标注小。",
+    "paletteLogic": "暖纸 ground 承担阅读；牛血只做 material/重点；鼠尾草做路径；旧金只做规则线。",
+    "rhythm": "深色封面 → 浅色线条 → 浅色环图 → 浅色柱图 → 浅色折线；整页深色只出现一次。",
+    "banned": [
+      "为装饰画线",
+      "3D 图表",
+      "彩虹色分类",
+      "图例堆叠",
+      "发光线条"
+    ]
+  },
+  "slides": [
+    {
+      "type": "poster",
+      "tone": "dark",
+      "kicker": "ATELIER NORTH / FIELD NOTES 02",
+      "title": "先画一条\n能走通的线。",
+      "body": "线条负责带路，图表负责作证。两者都不该只是装饰。",
+      "meta": "PPT AESTHETIC / 2026.12",
+      "motif": "bend",
+      "motifY": 6.15,
+      "notes": "开场只讲一件事：线条和图表都是证据工具，不是装饰工具。停两秒，再翻页。"
+    },
+    {
+      "type": "linework",
+      "kicker": "LINE SYSTEM / 01",
+      "title": "一条线，先让人看见路径。",
+      "linework": {
+        "mode": "route",
+        "points": [
+          { "x": 0.02, "y": 0.72, "label": "入口", "note": "北门 / 旧仓库" },
+          { "x": 0.22, "y": 0.72 },
+          { "x": 0.37, "y": 0.4 },
+          { "x": 0.62, "y": 0.4 },
+          { "x": 0.74, "y": 0.72 },
+          { "x": 0.98, "y": 0.72, "label": "出口", "note": "河岸 / 新动线", "side": "above" }
+        ],
+        "accentFrom": 2,
+        "dashedFrom": 4,
+        "arrow": true,
+        "annotations": [
+          { "at": 2, "text": "拐一次，视线才转弯。", "note": "新开口 / 2026.10", "side": "above" },
+          { "at": 4, "text": "最后一段用虚线。", "note": "待验证 / 第二次到访", "side": "below" }
+        ]
+      },
+      "takeaway": "线不解释风格，它只回答：从哪进、在哪停、往哪走。",
+      "notes": "线条页只讲功能：入口、转折、停留、出口。不要逐条念标注。"
+    },
+    {
+      "type": "chart",
+      "title": "预算不是平均分，是先保住结构。",
+      "titleWidth": 10.8,
+      "chart": {
+        "type": "doughnut",
+        "categories": ["结构加固", "光环境", "公共动线", "家具设备"],
+        "series": [{ "name": "预算占比", "values": [42, 27, 19, 12] }],
+        "unit": "%",
+        "source": "Atelier North 预算表，2026（虚构示例）",
+        "showLegend": true,
+        "legendPos": "b",
+        "showPercent": true,
+        "holeSize": 58,
+        "colors": ["#7A2E2A", "#4F6150", "#7E5F33", "#C4B39A"],
+        "centerLabel": { "value": "100%", "label": "一次改造" }
+      },
+      "takeaway": "结构拿走 42%，但它决定了其余 58% 能不能成立。",
+      "notes": "先指最大的一块，再讲它不是最多，而是最先。"
+    },
+    {
+      "type": "chart",
+      "title": "重开之后，停留不是冲高，是变长。",
+      "titleWidth": 11.5,
+      "chart": {
+        "type": "bar",
+        "variant": "column",
+        "categories": ["第 1 月", "第 2 月", "第 3 月", "第 4 月", "第 5 月"],
+        "series": [{ "name": "平均停留（分钟）", "values": [38, 44, 49, 55, 61] }],
+        "unit": "分钟",
+        "source": "Atelier North 访客记录，2026（虚构示例）",
+        "showLegend": false,
+        "showValue": true,
+        "dataLabelPosition": "inEnd",
+        "dataLabelColor": "#F3EEE4",
+        "grid": "none",
+        "referenceLine": { "value": 55, "label": "目标 55 分钟" },
+        "annotations": [
+          { "index": 4, "text": "+23 分钟", "note": "第 5 月 / 第二次到访", "side": "above", "dx": 0.35 }
+        ]
+      },
+      "takeaway": "增长来自第二次到访，不是开业当天的人流。",
+      "notes": "先指最后两根柱子，再讲“不是冲高”；标注只留一个。"
+    },
+    {
+      "type": "chart",
+      "title": "两次开门之后，人才开始留下。",
+      "titleWidth": 11.0,
+      "chart": {
+        "type": "line",
+        "categories": ["第 1 周", "第 2 周", "第 3 周", "第 4 周", "第 5 周", "第 6 周"],
+        "series": [
+          { "name": "改造前", "values": [32, 34, 33, 35, 34, 36] },
+          { "name": "改造后", "values": [38, 42, 47, 51, 56, 61] }
+        ],
+        "unit": "分钟",
+        "source": "Atelier North 访客记录，2026（虚构示例）",
+        "showLegend": true,
+        "legendPos": "b",
+        "showValue": false,
+        "grid": "hairline",
+        "majorUnit": 20,
+        "minValue": 20,
+        "maxValue": 70,
+        "lineSmooth": true,
+        "annotations": [
+          { "series": 1, "index": 5, "text": "61 分钟", "note": "改造后第 6 周", "side": "above" }
+        ]
+      },
+      "takeaway": "不是一条更漂亮的线，是一条更晚才平的线。",
+      "notes": "折线页只讲两条线的差距，不要逐周念数字。"
+    }
+  ]
+}

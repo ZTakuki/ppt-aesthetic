@@ -1,0 +1,69 @@
+{
+  "deck": "demo/cool-direction.pptx",
+  "slide_count": 4,
+  "chart_count": 1,
+  "score": 100,
+  "verdict": "PASS",
+  "summary": {
+    "native_charts": 1,
+    "pie_doughnut_charts": 0,
+    "bar_column_charts": 1,
+    "line_charts": 0,
+    "charts_with_source": 1,
+    "charts_with_unit": 1,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "findings": [],
+  "slides": [
+    {
+      "slide": 2,
+      "has_source": true,
+      "has_unit": true,
+      "charts": [
+        {
+          "slide": 2,
+          "type": "COLUMN_CLUSTERED",
+          "hue_families": [],
+          "is_pie": false,
+          "is_bar": true,
+          "is_line": false,
+          "is_3d": false,
+          "series_count": 1,
+          "category_count": 4,
+          "categories": [
+            "V1",
+            "V2",
+            "V3",
+            "V4"
+          ],
+          "series": [
+            {
+              "name": "任务完成率（%）",
+              "values": [
+                42.0,
+                44.0,
+                46.0,
+                71.0
+              ],
+              "count": 4
+            }
+          ],
+          "has_legend": false,
+          "value_axis_min": 0.0,
+          "data_labels": {
+            "has": true,
+            "value": true,
+            "percent": false,
+            "category": false,
+            "series": false
+          },
+          "has_source": true,
+          "has_unit": true,
+          "area_sqin": 36.6
+        }
+      ]
+    }
+  ]
+}

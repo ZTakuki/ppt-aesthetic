@@ -1,0 +1,50 @@
+{
+  "file": "/home/user/Doubao/chats/38458333310385666/ppt-aesthetic/demo/ppt-aesthetic-demo.pptx",
+  "slides": 9,
+  "ai_flavor_score": 50,
+  "verdict": "中高：AI 味明显，建议重做版式节奏",
+  "findings": 5,
+  "by_severity": {
+    "critical": 0,
+    "high": 5,
+    "medium": 0,
+    "low": 0
+  },
+  "details": [
+    {
+      "slide": 2,
+      "severity": "high",
+      "code": "GHOST_NUMBER",
+      "message": "检测到低对比的大号装饰数字。",
+      "fix": "如果数字不承担真实序号/数据，删掉；它是“设计感”模板的高频残留。"
+    },
+    {
+      "slide": 3,
+      "severity": "high",
+      "code": "GHOST_NUMBER",
+      "message": "检测到低对比的大号装饰数字。",
+      "fix": "如果数字不承担真实序号/数据，删掉；它是“设计感”模板的高频残留。"
+    },
+    {
+      "slide": 7,
+      "severity": "high",
+      "code": "THREE_EQUAL_COLUMNS",
+      "message": "检测到三栏等宽、同高的文字块。",
+      "fix": "三栏等宽是最常见的模板骨架；改成主次结构（1 大 + 2 小）或时间轴。"
+    },
+    {
+      "slide": 8,
+      "severity": "high",
+      "code": "GIANT_QUOTE",
+      "message": "检测到超大引号符号。",
+      "fix": "引号不增加语义；把引语本身做大，删掉装饰引号。"
+    },
+    {
+      "slide": 9,
+      "severity": "high",
+      "code": "GIANT_ARROW",
+      "message": "检测到超大箭头符号。",
+      "fix": "箭头不解释任何关系；用版式方向、路线或留白代替。"
+    }
+  ]
+}

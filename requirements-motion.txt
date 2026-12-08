@@ -1,0 +1,4 @@
+# Optional: native slide transitions only.
+# power-pptx is MIT. Its entrance-animation API is still experimental, so
+# v1.3 uses it only for transitions, not for entrance builds.
+power-pptx>=2.14,<3

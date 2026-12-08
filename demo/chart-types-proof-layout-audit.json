@@ -1,0 +1,70 @@
+{
+  "deck": "demo/chart-types-proof.pptx",
+  "slide_count": 2,
+  "score": 100,
+  "verdict": "PASS",
+  "summary": {
+    "title_zones": 1,
+    "margin_pages": [],
+    "equal_column_pages": [],
+    "small_image_pages": [],
+    "grid_loose_pages": []
+  },
+  "findings": [],
+  "slides": [
+    {
+      "slide": 1,
+      "title": {
+        "text": "预算里，最贵的是被忽略的那一块。",
+        "x": 0.7,
+        "y": 0.55,
+        "font": 32.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "结构拿走 42%，但它决定了其余 58% 能不能成立",
+          "x": 9.15,
+          "nearest_col": 8,
+          "off_in": 0.29
+        },
+        {
+          "text": "来源：Atelier North 预算表，2026（",
+          "x": 9.15,
+          "nearest_col": 8,
+          "off_in": 0.29
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    },
+    {
+      "slide": 2,
+      "title": {
+        "text": "大多数人的停留，落在 30 到 45 分钟。",
+        "x": 0.7,
+        "y": 0.55,
+        "font": 32.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "不是所有人都会久留；先把峰值区间做对，再谈延长。",
+          "x": 9.15,
+          "nearest_col": 8,
+          "off_in": 0.29
+        },
+        {
+          "text": "来源：Atelier North 访客记录，2026",
+          "x": 9.15,
+          "nearest_col": 8,
+          "off_in": 0.29
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    }
+  ]
+}

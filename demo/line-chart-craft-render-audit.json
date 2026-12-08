@@ -1,0 +1,117 @@
+{
+  "deck": "demo/line-chart-craft.pptx",
+  "preview": "demo/line-chart-craft-preview",
+  "slide_count": 5,
+  "text_shapes": 44,
+  "score": 100,
+  "verdict": "PASS",
+  "summary": {
+    "text_shapes": 44,
+    "overflow": 0,
+    "tight": 8,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "info": 8
+  },
+  "findings": [
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 1,
+      "message": "text ink touches the box edge: “PPT AESTHETIC / 2026.12”"
+    },
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 1,
+      "message": "text ink touches the box edge: “01 / 05”"
+    },
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 2,
+      "message": "text ink touches the box edge: “LINE SYSTEM / 01”"
+    },
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 2,
+      "message": "text ink touches the box edge: “02 / 05”"
+    },
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 3,
+      "message": "text ink touches the box edge: “100%”"
+    },
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 3,
+      "message": "text ink touches the box edge: “03”"
+    },
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 4,
+      "message": "text ink touches the box edge: “04”"
+    },
+    {
+      "code": "TEXT_TIGHT",
+      "severity": "info",
+      "slide": 5,
+      "message": "text ink touches the box edge: “05”"
+    }
+  ],
+  "slides": [
+    {
+      "slide": 1,
+      "shapes": 5,
+      "overflow": [],
+      "tight": [
+        "PPT AESTHETIC / 2026.12",
+        "01 / 05"
+      ],
+      "near_edge": []
+    },
+    {
+      "slide": 2,
+      "shapes": 14,
+      "overflow": [],
+      "tight": [
+        "LINE SYSTEM / 01",
+        "02 / 05"
+      ],
+      "near_edge": []
+    },
+    {
+      "slide": 3,
+      "shapes": 8,
+      "overflow": [],
+      "tight": [
+        "100%",
+        "03"
+      ],
+      "near_edge": []
+    },
+    {
+      "slide": 4,
+      "shapes": 9,
+      "overflow": [],
+      "tight": [
+        "04"
+      ],
+      "near_edge": []
+    },
+    {
+      "slide": 5,
+      "shapes": 8,
+      "overflow": [],
+      "tight": [
+        "05"
+      ],
+      "near_edge": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Build artifacts and image-treatment cache (regenerate, never commit)
+.pptx-cache/
+**/.pptx-cache/
+demo/*-preview/
+*.log
+__pycache__/
+.DS_Store

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "同一套规则，换一种气候",
+    "subtitle": "SIGNAL COBALT / 数据简报 03",
+    "author": "ATELIER NORTH",
+    "date": "2026-12-04",
+    "language": "zh-CN",
+    "canvas": "16:9"
+  },
+  "theme": {
+    "palette": "palettes/signal-cobalt.json",
+    "headingFont": "Noto Sans CJK SC",
+    "bodyFont": "Noto Sans CJK SC",
+    "monoFont": "Noto Sans Mono"
+  },
+  "direction": {
+    "concept": "规则不等于风格：同样的克制，换成冷灰底和无衬线，读起来是另一种语气。",
+    "material": "石墨、钴蓝、一点琥珀；没有纸感，没有暖色。",
+    "signature": "每页只有一个数字被放大，其余全部退到 10 磅以下。",
+    "typeVoice": "全无衬线；标题用字重拉开层级，不用字号堆叠。",
+    "paletteLogic": "冷灰承担阅读；钴蓝只做数据和结构；琥珀只标一个数字。",
+    "rhythm": "深色封面 → 浅色柱图 → 浅色表格 → 深色结论；中间不出现第二次满版色。",
+    "banned": ["暖纸底色", "宋体标题", "三条等宽卡片", "发光线条", "3D 图表"]
+  },
+  "slides": [
+    {
+      "type": "poster",
+      "tone": "dark",
+      "kicker": "SIGNAL COBALT / 03",
+      "title": "同一套规则，\n换一种气候。",
+      "sub": "冷灰底、无衬线、单一琥珀信号 —— 与暖纸版本共用全部硬约束。",
+      "foot": "2026.12 / 4 页"
+    },
+    {
+      "type": "chart",
+      "title": "四次迭代里，只有一次真正改变了结果。",
+      "titleWidth": 11.0,
+      "chart": {
+        "type": "bar",
+        "variant": "column",
+        "categories": ["V1", "V2", "V3", "V4"],
+        "series": [{"name": "任务完成率（%）", "values": [42, 44, 46, 71]}],
+        "unit": "%",
+        "source": "可用性测试记录，n=120（虚构示例）",
+        "showLegend": false,
+        "showValue": true,
+        "dataLabelPosition": "outEnd",
+        "grid": "none",
+        "annotations": [{"index": 3, "text": "+25 pt", "note": "V4 / 去掉注册步骤", "side": "above", "dx": 0.3}]
+      },
+      "takeaway": "前三轮是打磨，第四轮是改流程；差别不在视觉，在步骤数。",
+      "notes": "先指 V1–V3 的平线，再指 V4；只讲一个跳跃。"
+    },
+    {
+      "type": "table",
+      "title": "三个方案的成本与代价，放在一张表里。",
+      "headers": ["方案", "改动量", "完成率", "代价"],
+      "rows": [
+        ["只改文案", "小", "44%", "无"],
+        ["简化表单", "中", "46%", "需要重写校验"],
+        ["去掉注册", "大", "71%", "需要新的身份方案"]
+      ],
+      "source": "内部估算，2026（虚构示例）",
+      "takeaway": "最贵的方案也是唯一有效的方案；先谈代价，再谈设计。",
+      "notes": "表格只用于比较，不用于解释。"
+    },
+    {
+      "type": "statement",
+      "variant": "plain",
+      "tone": "dark",
+      "title": "规则可以复用，语气必须重选。",
+      "body": "暖纸与冷灰共用同一套硬约束：原生图表、零基线、来源与单位、一处标注。\n换掉的是气候，不是标准。",
+      "notes": "收尾时回到这句话：可交付的是规则，不是某一种皮肤。"
+    }
+  ]
+}

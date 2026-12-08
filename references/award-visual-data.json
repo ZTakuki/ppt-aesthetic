@@ -1,0 +1,127 @@
+{
+  "schema": "ppt-aesthetic/award-visual-distillation@1",
+  "generated": "2026-12-04",
+  "method": {
+    "sources": "public portfolio / contest pages, read for structure and colour relationships only",
+    "images": "downloaded locally to demo/tmp-ref for median-cut colour analysis; not redistributed, not packaged",
+    "measurement": "pixel measurements on the 896x504 (16:9) portfolio render unless noted; ratios are rounded to 0.1%",
+    "caveat": "portfolio renders are not original deck files; use the ratios as evidence, not as a template"
+  },
+  "cases": [
+    {
+      "id": "magnolia",
+      "label": "Magnolia Makeover — Presentation Guild contest winner",
+      "image_size": [502, 283],
+      "palette_observed": [
+        {"role": "ground", "hex": "#2C2E33", "share": 70.0, "note": "dark chalkboard, neutral slate; not pure black"},
+        {"role": "chalk", "hex": "#E4DDBE", "share": 22.3, "note": "warm chalk white for labels and hand lettering"},
+        {"role": "gold", "hex": "#C5A881", "share": 3.3, "note": "script title and thin botanical line"},
+        {"role": "coral", "hex": "#E86A5A", "share": 1.8, "note": "product colour, supplied by the product photo"},
+        {"role": "lime", "hex": "#B7C94A", "share": 0.7, "note": "product colour, supplied by the product photo"}
+      ],
+      "layout": {
+        "kind": "two product islands + central punctuation",
+        "left_group_width_pct": 37.0,
+        "centre_ampersand_pct": 7.0,
+        "right_group_width_pct": 36.0,
+        "title_zone": "top right, x 48–95%, y 4–22%",
+        "label_zone": "bottom edge of each product island",
+        "empty_zone": "top left, roughly 25% of the page",
+        "reading": "the two products are compared, not split 50/50; the ampersand is the hinge; the title sits off-axis so the top left stays quiet"
+      },
+      "motion": ["logo text and petal separate", "simple fly-in + fade divider", "light product shadow / translucent shape"],
+      "lesson": ["one material world: chalkboard + chalk + gold + product colour", "product supplies the second chromatic family", "one signature move repeated, not five effects"]
+    },
+    {
+      "id": "liegeois",
+      "label": "The Special Event Company — capabilities deck",
+      "image_size": [896, 504],
+      "palette_observed": [
+        {"role": "ground", "hex": "#0B1714", "share": 38.0, "note": "near-black green; approximate, dark cells + bottom band"},
+        {"role": "type", "hex": "#F2F2EF", "share": 20.0, "note": "white all-caps service labels"},
+        {"role": "signal", "hex": "#E01B24", "share": 2.0, "note": "section label only: HOW WE DO IT / WHAT WE DO"},
+        {"role": "photo", "hex": "#3B5BFF", "share": 30.0, "note": "event lighting; photo colour, not brand colour"},
+        {"role": "photo", "hex": "#7B3FE4", "share": 8.0, "note": "event lighting; photo colour, not brand colour"}
+      ],
+      "layout": {
+        "kind": "5x2 modular evidence grid inside a full-bleed event photo",
+        "grid_x_pct": [0.0, 100.0],
+        "grid_y_pct": [14.9, 83.3],
+        "cell_width_pct": 20.0,
+        "cell_height_pct": 34.2,
+        "cells": 10,
+        "pattern": "text / photo / text / photo / photo on the top row; text / photo / text / photo / text on the bottom row",
+        "reading": "a modular grid, not a card wall: each cell is a piece of evidence; the section label is the only red element"
+      },
+      "motion": ["custom transitions between sections", "photo panels establish scale before the process slides"],
+      "lesson": ["photo colour must not be counted as palette colour", "a 5x2 grid can carry ten proofs without ten cards", "red only on the section label; the rest is white on dark"]
+    },
+    {
+      "id": "stork",
+      "label": "Stork — The Unspoken Pitch seed deck",
+      "image_size": [896, 504],
+      "palette_exact": [
+        {"role": "paper", "hex": "#F7F1EB", "share": 62.0, "note": "warm paper ground; source gives exact hex"},
+        {"role": "peach", "hex": "#FFD9C2", "share": 18.0, "note": "organic shape behind the product; a tint, not a second brand hue"},
+        {"role": "charcoal", "hex": "#1C1108", "share": 12.0, "note": "headline and body ink"},
+        {"role": "warm_brown", "hex": "#3A2212", "share": 4.0, "note": "secondary text / material shadow"},
+        {"role": "orange", "hex": "#F36325", "share": 3.0, "note": "one phrase in the headline + dotted connector"},
+        {"role": "deep_orange", "hex": "#E0641F", "share": 1.0, "note": "hover / darker edge; do not use both oranges at equal weight"}
+      ],
+      "layout": {
+        "kind": "editorial text / product evidence / air",
+        "text_bbox_pct": [5.1, 18.5, 46.2, 81.0],
+        "visual_bbox_pct": [51.9, 18.0, 100.0, 98.0],
+        "text_width_pct": 41.1,
+        "visual_width_pct": 48.0,
+        "gap_pct": 5.7,
+        "ratio": "5 : 6 (text : visual), not 50/50",
+        "headline": "three lines; only the key phrase 'spontaneous interaction' is orange",
+        "body": "three short paragraphs; no second layer of explanation",
+        "connector": "dotted curve from the text block into the product image",
+        "reading": "one idea + one visual + air; the right edge is allowed to bleed"
+      },
+      "motion": ["restrained build; the dotted connector is a reading path, not decoration"],
+      "lesson": ["warm paper + near-black + one orange + one peach tint is enough", "colour one phrase, not the whole headline", "41/48 split is more editorial than 50/50"]
+    },
+    {
+      "id": "genie-ipa",
+      "label": "Genie IPA — founder talk deck",
+      "image_size": null,
+      "palette_observed": [],
+      "layout": {
+        "kind": "narrative pacing + data breathing room",
+        "reading": "problem → AI divide → Genie's role; bold typography and contrast; data-heavy slides are balanced by breathing room and hierarchy; strategic transitions and layout shifts give the talk pace"
+      },
+      "motion": ["strategic transitions", "layout shifts", "animation supports the speaker, not the slide"],
+      "lesson": ["rhythm is a layout property, not an animation property", "bold type + contrast can carry a deck without a complex palette"]
+    },
+    {
+      "id": "orlagh-morph",
+      "label": "Orlagh Finegan — 3D + Morph workflow",
+      "image_size": [480, 270],
+      "palette_observed": [],
+      "layout": {
+        "kind": "3-slide Morph loop",
+        "reading": "stage mock-up → screen cleaned → 16:9 generative expand → bokeh video → 3D shamrock duplicated/scaled/rotated → Morph across three slides → MP4"
+      },
+      "motion": ["Morph across 3 slides", "3D model duplication / scale / rotation", "slight glitch admitted by the author; must preview on the target PowerPoint"],
+      "lesson": ["Morph is a sequencing tool, not a transition sprinkle", "3D Morph can glitch; never promise it without a real playback test"]
+    }
+  ],
+  "derived_rules": {
+    "colour_roles": {
+      "ground": "55–70% area; warm paper or near-black, never pure white/black",
+      "ink": "15–25% area; body and headline; one step softer than pure black",
+      "material_or_primary": "8–15% area; brand colour or material colour; may come from product/photo",
+      "signal": "2–5% area; one phrase, one number, one section label, one rule",
+      "photo": "separate layer; do not count photo pixels as brand colour"
+    },
+    "chromatic_families": "2 is stable; 3 is possible if one is material/photo-derived; 4+ is drift",
+    "light_dark_rhythm": "30–50% light pages; colour-field pages 1–2 per deck",
+    "text_ratios": ["5:7", "4:8", "7:5", "5:6"],
+    "grid": "12 columns is a ruler; 5x2 is a modular evidence grid; 3 equal cards is the default to avoid",
+    "title_zones": "3–5 intentional zones; one coloured phrase per headline",
+    "whitespace": "35–55% on editorial pages; 25–35% on image-led pages; 60–75% on posters"
+  }
+}

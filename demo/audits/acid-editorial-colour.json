@@ -1,0 +1,293 @@
+{
+  "deck": "demo/acid-editorial.pptx",
+  "slide_count": 6,
+  "score": 95,
+  "verdict": "PASS",
+  "mode": "expressive",
+  "summary": {
+    "avg_neutral_share": 1.3,
+    "avg_chromatic_share": 98.7,
+    "max_hue_families": 4,
+    "unique_chromatic_colours": 7,
+    "colour_field_pages": 6,
+    "data_layer_families": 3,
+    "native_chart_hue_families": 1,
+    "native_chart_pages": 1,
+    "data_layer_colours": 4
+  },
+  "findings": [
+    {
+      "severity": "low",
+      "code": "PURE_BW",
+      "message": "1 slides use pure #000000/#FFFFFF; use off-black/off-white"
+    }
+  ],
+  "slides": [
+    {
+      "slide": 1,
+      "ground": "#C8F31D",
+      "neutral_share": 0.1,
+      "chromatic_share": 99.9,
+      "families": {
+        "green": 57.7,
+        "magenta": 25.8,
+        "purple": 8.8,
+        "blue": 7.0
+      },
+      "chromatic": [
+        {
+          "hex": "#C8F31D",
+          "share": 57.7,
+          "family": "green"
+        },
+        {
+          "hex": "#EE0077",
+          "share": 25.8,
+          "family": "magenta"
+        },
+        {
+          "hex": "#1A0533",
+          "share": 8.8,
+          "family": "purple"
+        },
+        {
+          "hex": "#2B00FF",
+          "share": 7.0,
+          "family": "blue"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": true,
+      "data_families": {
+        "magenta": 100.0
+      },
+      "chart_families": {},
+      "data_colors": [
+        {
+          "hex": "#EE0077",
+          "share": 100.0,
+          "family": "magenta"
+        }
+      ],
+      "notes": [
+        "native chart/line colours reported as data layer, not painted area"
+      ]
+    },
+    {
+      "slide": 2,
+      "ground": "#180A2E",
+      "neutral_share": 0.0,
+      "chromatic_share": 100.0,
+      "families": {
+        "purple": 87.8,
+        "green": 12.2
+      },
+      "chromatic": [
+        {
+          "hex": "#180A2E",
+          "share": 64.8,
+          "family": "purple"
+        },
+        {
+          "hex": "#F0E8FF",
+          "share": 22.3,
+          "family": "purple"
+        },
+        {
+          "hex": "#C8F31D",
+          "share": 12.2,
+          "family": "green"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": true,
+      "data_families": {},
+      "chart_families": {},
+      "data_colors": [],
+      "notes": []
+    },
+    {
+      "slide": 3,
+      "ground": "#180A2E",
+      "neutral_share": 0.0,
+      "chromatic_share": 100.0,
+      "families": {
+        "purple": 100.0
+      },
+      "chromatic": [
+        {
+          "hex": "#180A2E",
+          "share": 47.3,
+          "family": "purple"
+        },
+        {
+          "hex": "#1A0533",
+          "share": 47.3,
+          "family": "purple"
+        },
+        {
+          "hex": "#F0E8FF",
+          "share": 5.2,
+          "family": "purple"
+        }
+      ],
+      "picture_share": 100.0,
+      "color_field": true,
+      "data_families": {
+        "purple": 100.0
+      },
+      "chart_families": {},
+      "data_colors": [
+        {
+          "hex": "#1A0533",
+          "share": 100.0,
+          "family": "purple"
+        }
+      ],
+      "notes": [
+        "native chart/line colours reported as data layer, not painted area",
+        "photo-led page; photo colour excluded from palette shares"
+      ]
+    },
+    {
+      "slide": 4,
+      "ground": "#C8F31D",
+      "neutral_share": 0.0,
+      "chromatic_share": 100.0,
+      "families": {
+        "green": 85.8,
+        "purple": 8.1,
+        "gold": 5.1,
+        "blue": 1.0
+      },
+      "chromatic": [
+        {
+          "hex": "#C8F31D",
+          "share": 85.8,
+          "family": "green"
+        },
+        {
+          "hex": "#1A0533",
+          "share": 8.1,
+          "family": "purple"
+        },
+        {
+          "hex": "#67613E",
+          "share": 5.1,
+          "family": "gold"
+        },
+        {
+          "hex": "#2B00FF",
+          "share": 1.0,
+          "family": "blue"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": true,
+      "data_families": {
+        "blue": 100.0
+      },
+      "chart_families": {},
+      "data_colors": [
+        {
+          "hex": "#2E07C7",
+          "share": 100.0,
+          "family": "blue"
+        }
+      ],
+      "notes": [
+        "native chart/line colours reported as data layer, not painted area",
+        "3 near pure black/white colour uses"
+      ]
+    },
+    {
+      "slide": 5,
+      "ground": "#C8F31D",
+      "neutral_share": 0.0,
+      "chromatic_share": 100.0,
+      "families": {
+        "green": 94.6,
+        "purple": 3.3,
+        "blue": 1.5
+      },
+      "chromatic": [
+        {
+          "hex": "#C8F31D",
+          "share": 94.6,
+          "family": "green"
+        },
+        {
+          "hex": "#1A0533",
+          "share": 3.3,
+          "family": "purple"
+        },
+        {
+          "hex": "#2B00FF",
+          "share": 1.5,
+          "family": "blue"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": true,
+      "data_families": {
+        "blue": 100.0
+      },
+      "chart_families": {
+        "blue": 100.0
+      },
+      "data_colors": [
+        {
+          "hex": "#2B00FF",
+          "share": 100.0,
+          "family": "blue"
+        }
+      ],
+      "notes": [
+        "native chart/line colours reported as data layer, not painted area"
+      ]
+    },
+    {
+      "slide": 6,
+      "ground": "#C8F31D",
+      "neutral_share": 8.0,
+      "chromatic_share": 92.0,
+      "families": {
+        "green": 49.2,
+        "magenta": 42.5
+      },
+      "chromatic": [
+        {
+          "hex": "#C8F31D",
+          "share": 49.2,
+          "family": "green"
+        },
+        {
+          "hex": "#EE0077",
+          "share": 42.5,
+          "family": "magenta"
+        },
+        {
+          "hex": "#FFFFFF",
+          "share": 8.0,
+          "family": "neutral"
+        }
+      ],
+      "picture_share": 0.0,
+      "color_field": true,
+      "data_families": {
+        "magenta": 100.0
+      },
+      "chart_families": {},
+      "data_colors": [
+        {
+          "hex": "#EE0077",
+          "share": 100.0,
+          "family": "magenta"
+        }
+      ],
+      "notes": [
+        "native chart/line colours reported as data layer, not painted area"
+      ]
+    }
+  ]
+}

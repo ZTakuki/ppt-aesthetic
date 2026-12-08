@@ -1,0 +1,12 @@
+{
+  "name": "night-pace-16x9",
+  "author": "PPT Aesthetic",
+  "license": "CC BY 4.0",
+  "palette": "palettes/night-pace.json",
+  "fonts": ["Noto Serif CJK SC", "Noto Sans CJK SC", "Noto Sans Mono"],
+  "assets": [],
+  "source": "original",
+  "spec": "examples/agency-deck.example.json",
+  "demo": "demo/agency-deck.pptx",
+  "notes": "9-page advertising/creative proposal. Palette derived from night-running gear: asphalt, reflective tape, safety orange. Pure type and geometry; no third-party templates, images, or brand assets. Fictional client 溯野 SUYE."
+}

@@ -1,0 +1,192 @@
+{
+  "deck": "demo/swiss-red.pptx",
+  "slide_count": 5,
+  "score": 100,
+  "verdict": "PASS",
+  "summary": {
+    "title_zones": 3,
+    "margin_pages": [],
+    "equal_column_pages": [],
+    "small_image_pages": [],
+    "grid_loose_pages": []
+  },
+  "findings": [],
+  "slides": [
+    {
+      "slide": 1,
+      "title": {
+        "text": "FORM",
+        "x": 0.72,
+        "y": 1.42,
+        "font": 112.0
+      },
+      "margin_violations": [],
+      "grid_off": [],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    },
+    {
+      "slide": 2,
+      "title": {
+        "text": "网格不是限制， 是让例外变得可见。",
+        "x": 0.7,
+        "y": 1.28,
+        "font": 39.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "瑞士国际主义的核心不是“性冷淡”，是把版面变成一套可",
+          "x": 8.4,
+          "nearest_col": 8,
+          "off_in": 0.46
+        },
+        {
+          "text": "01",
+          "x": 8.4,
+          "nearest_col": 8,
+          "off_in": 0.46
+        },
+        {
+          "text": "02",
+          "x": 8.4,
+          "nearest_col": 8,
+          "off_in": 0.46
+        },
+        {
+          "text": "03",
+          "x": 8.4,
+          "nearest_col": 8,
+          "off_in": 0.46
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    },
+    {
+      "slide": 3,
+      "title": {
+        "text": "四条能立刻用的规则。",
+        "x": 0.7,
+        "y": 0.55,
+        "font": 34.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "先定栏，再放字",
+          "x": 1.55,
+          "nearest_col": 1,
+          "off_in": 0.17
+        },
+        {
+          "text": "任何元素都对齐到 12 栏中的一条线；不对齐就必须有",
+          "x": 6.15,
+          "nearest_col": 5,
+          "off_in": 0.35
+        },
+        {
+          "text": "字号拉开 4 倍",
+          "x": 1.55,
+          "nearest_col": 1,
+          "off_in": 0.17
+        },
+        {
+          "text": "内容页标题至少是正文的 3 倍；封面拉到 8–12 ",
+          "x": 6.15,
+          "nearest_col": 5,
+          "off_in": 0.35
+        },
+        {
+          "text": "红线只出现一次",
+          "x": 1.55,
+          "nearest_col": 1,
+          "off_in": 0.17
+        },
+        {
+          "text": "红色是结构信号；第二根红线会让它变成装饰。",
+          "x": 6.15,
+          "nearest_col": 5,
+          "off_in": 0.35
+        },
+        {
+          "text": "图注必须带来源",
+          "x": 1.55,
+          "nearest_col": 1,
+          "off_in": 0.17
+        },
+        {
+          "text": "图片、数据、引语都要有出处；没有出处就不要放。",
+          "x": 6.15,
+          "nearest_col": 5,
+          "off_in": 0.35
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    },
+    {
+      "slide": 4,
+      "title": {
+        "text": "把变量减到一个，趋势才看得见。",
+        "x": 0.7,
+        "y": 0.55,
+        "font": 32.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "−50%",
+          "x": 6.09,
+          "nearest_col": 5,
+          "off_in": 0.3
+        },
+        {
+          "text": "2025 / 一页一个论点",
+          "x": 6.09,
+          "nearest_col": 5,
+          "off_in": 0.3
+        },
+        {
+          "text": "信息点减半，回忆率反而上升；少不是目的，可解释才是。",
+          "x": 9.15,
+          "nearest_col": 8,
+          "off_in": 0.29
+        },
+        {
+          "text": "来源：内部版式复盘，n=180 页（虚构示例）",
+          "x": 9.15,
+          "nearest_col": 8,
+          "off_in": 0.29
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    },
+    {
+      "slide": 5,
+      "title": {
+        "text": "少即是无聊， 除非结构足够强。",
+        "x": 0.7,
+        "y": 1.25,
+        "font": 48.0
+      },
+      "margin_violations": [],
+      "grid_off": [
+        {
+          "text": "纸白不是留白，是一块被计算过的空。红色不是强调，是一",
+          "x": 8.55,
+          "nearest_col": 8,
+          "off_in": 0.31
+        }
+      ],
+      "image_ratio": 0.0,
+      "two_column_ratio": null,
+      "notes": []
+    }
+  ]
+}

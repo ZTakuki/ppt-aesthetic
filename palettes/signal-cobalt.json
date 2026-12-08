@@ -1,0 +1,68 @@
+{
+  "name": "signal-cobalt",
+  "description": "Cool graphite ground with cobalt material and a single amber signal. Built as the counter-direction to the warm-paper house style: same discipline, different climate. Amber signal is tuned per mode: #9A6414 on light (4.6:1), #D9A24A on dark (5.0:1).",
+  "light": {
+    "1": "#F4F6F8",
+    "2": "#EDF0F3",
+    "3": "#E3E8EC",
+    "4": "#D6DDE3",
+    "5": "#C4CDD5",
+    "6": "#AEBAC4",
+    "7": "#94A3AE",
+    "8": "#78899A",
+    "9": "#5D7085",
+    "10": "#46596C",
+    "11": "#303F4E",
+    "12": "#1C2833"
+  },
+  "dark": {
+    "1": "#0E1216",
+    "2": "#12171C",
+    "3": "#171D23",
+    "4": "#1D252C",
+    "5": "#243039",
+    "6": "#2C3A45",
+    "7": "#364753",
+    "8": "#425766",
+    "9": "#516B7C",
+    "10": "#63808F",
+    "11": "#7C99A8",
+    "12": "#A7BEC9"
+  },
+  "roles": {
+    "light": {
+      "bg": "#F4F6F8",
+      "surface": "#EBEFF2",
+      "surfaceAlt": "#DFE5EA",
+      "border": "#CBD4DB",
+      "borderStrong": "#1F3A5F",
+      "solid": "#1F4E8C",
+      "solidHover": "#173D6E",
+      "text": "#16202A",
+      "textMuted": "#5A6B7A",
+      "accent": "#9A6414",
+      "onAccent": "#F4F6F8",
+      "onAccentMuted": "#D8C6A8",
+      "support": "#1F4E8C",
+      "supportMuted": "#7C9CC0",
+      "link": "#173D6E"
+    },
+    "dark": {
+      "bg": "#0E1216",
+      "surface": "#141A1F",
+      "surfaceAlt": "#1A2229",
+      "border": "#2C3A45",
+      "borderStrong": "#7FA8CF",
+      "solid": "#2F6FB5",
+      "solidHover": "#3E82C8",
+      "text": "#EDF2F6",
+      "textMuted": "#9BB0C0",
+      "accent": "#D9A24A",
+      "onAccent": "#0E1216",
+      "onAccentMuted": "#3B2E1B",
+      "support": "#7FA8CF",
+      "supportMuted": "#516B7C",
+      "link": "#9CC3E8"
+    }
+  }
+}
