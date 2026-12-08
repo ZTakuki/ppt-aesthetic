@@ -1,34 +1,15 @@
-# PPT Aesthetic Skill v2.5.2
+# PPT Aesthetic Skill v2.6.1
 
 一个面向“审美可控”的 PPT 创作 skill：不是让模型直接写 HTML，而是把**内容结构、设计方向、构图张力、原生渲染、视觉审计**拆成五层，用规则和脚本把“好看”变成可执行、可检查、可复盘的动作。
 
-v2.5.0 修的是**排版语气与溢出**：v2.4.0 把骨架从 8 个加到 24 个，单页审计全绿，用户仍然说“同质化还是太严重”。量化后发现 residue 不在结构，在语气——7 份 deck 只有 serif / sans 两种标题族、两种页边距，页码全在右下，页脚全是同一条“细线 + 标题 + 页码”；同时用户指出“图表内容溢出”，预览里没有肉眼溢出，但 deck 用 Noto 三族，用户机器没有这些字体，替换后字宽变化、表格涨行高、takeaway 被挤掉。v2.5.0 新增 7 套排版语气（`VOICES`：margin 0.68–1.24 in、heading serif/sans/mono、页码六种位置、页脚六种语法、`titleScale` 与 `leading` 各异），把 `fitFontSize` 重写为字符宽度模型 + 贪心断行 + 6% 字体替换余量，新增 `audit_fit.py`（溢出/字号下限/表格 6–8 行 × 4–5 列/图表 ≤9 类目/标题 ≤2 行/安全区/来源去重）并接入 `bin all`；表格改三线表，行高按真实换行计算，数字列右对齐；图表标签按 density 取 10–14pt、类目隔位显示、不旋转。验收：唯一骨架 40%→**60%**（25/42），最大骨架份额 **7%**，7 种 voice 互不相同，7 份 `bin all` 全过（fit 全 100）。
+当前版本 **v2.6.1**。完整变更历史见 [CHANGELOG.md](CHANGELOG.md)，这里只讲这一版在做什么。
 
-v2.3.1 是跨行业验收后的补丁版：7 个行业 × 4 页实测逼出了 accent 小字对比度、色场方向判定、中英文字体折叠三个缺陷；同时把 14 种版式的 `execution` 状态写进 atlas。v2.3.0 的**全行业广告审美层**仍然成立：20 个风格原型、24 个行业簇、14 种版式、12 种线条语法、7 种媒介，以及一个可查询的方向解析器。它不是新增 20 套模板，而是把“什么时候用哪种风格、为什么、怎么审计”做成机器可读的约束层；20 个原型全部映射到现有 10 个 `style.family`，不膨胀 builder/schema。报告见 `references/advertising-aesthetics.md`，数据见 `references/aesthetic-atlas.json`，来源见 `references/aesthetic-sources-2026.json`。
-
-v2.2.1 是真实 8 页 `investment-memo` 回归后的补丁版：修复 memo 9.5pt 标签对比度、memo 标题基线、editorial table 动态行高、`TITLE_UNDERLINE` 结构横规误判、ragged table 吞列、图片审计路径不一致；`bin all` 现在在任一 FAIL 时以退出码 4 失败。该版回归测试 **64/64**；v2.3.1 为 **98/98**，v2.4.0 为 **111/111**，v2.5.0 为 **117/117**，v2.5.2 为 **121/121**。
-
-v2.2.0 先做**输入契约与审计闭包**：schema 从“能过”收紧为“不能悄悄错”——页面必填字段、`additionalProperties:false`、16:9 单一画布、framework/subject 枚举、图片文件存在性、列表上限全部前移；`cover-type` / `memo` 缺标题、缺失图片、超过 5 行的 memo 不再静默降级或截断。`bin all` 补齐 image / motion / IP 三项审计；`audit_portfolio.py` 修复同目录 spec 重名覆盖，并加入 50% 同位置重叠与未知 framework 的严格判定。该版回归测试 56/56。
-
-v2.1.0 补上**构图框架层**：12 个原生文件框架（咨询议题、投资备忘录、临床路径、学术海报、案例片、编辑专题、摄影随笔、产品发布、数据故事、政策简报、设计评审、工作坊），新增 `cover-type`（96–132pt 字体封面）与 `memo`（横向备忘录）两个反模板页型，并把 `meta.framework` 与 `scripts/audit_portfolio.py` 写成批量页序检查。它解决的是 v2.0 的缺口：题材路由换了颜色，但医疗/金融仍可能共用 `poster → editorial → timeline` 同一套骨架。
-
-v2.0.0 把“行业配色”升级为**题材路由**：7 种色彩气候、20 条题材路由、设施/美食玩法子矩阵、40 个跨行业样本、10 条反单调协议。新增 `references/subject-style-routing.md`、5 套行业起点色板（`clinic-mint` / `campus-ink` / `steel-amber` / `atelier-rose` / `market-pop`），并在 schema、builder、`audit_color.py` 中加入 `meta.subject` / `meta.colorPolicy` 与照片承载颜色的判断，避免把全彩食物 deck 误判成单色。
-
-v1.9.1 修正题材默认值：食物、地方美食、市场、生鲜、花卉、服饰、工艺品等**颜色承载型题材默认全彩**，不得无理由双色/脱色；地方美食 deck 不再默认大面积黑底，封面 split 面板与引语/结尾页可显式用纸色（`cover.panel:"paper"`、`quote.surface:"paper"`、`closing.surface:"paper"`）。新增 `references/food-deck-patterns.md`（16 个样本、A/B/C 证据分级、8 页配方）与 `scripts/color_grade.py`（保色暖调、预裁、Lanczos 放大）。
-
-v1.7 解决"只有一种正确答案"：v1.6 的规则（≤2 个色相家族、accent ≤10%、禁高饱和）会把 Acid、拼贴、新丑风、Y2K 系统性判成缺陷。本版新增 `style.mode`（restrained / expressive）与 10 个 `style.family`，审计按模式切换阈值；新增 `display` 大字页型（54–220pt、满版色块、旋转、逐行错位）与 `treatment` 双色图像处理（`duotone.py`：双墨插值、半调、颗粒、纸上墨量）；新增 8 套经 WCAG 逐对校验的色板，并把"块面色"与"文字墨色"分离（荧光可做满版，文字另有可读墨色）；交付 `references/style-atlas.md`（10 家族 + 58 条样本 + 蒸馏矩阵 + 反模式）与两份校准 demo：`acid-editorial`（表现型 6 页）与 `swiss-red`（克制 5 页），均通过七项审计。
-
-v1.6 解决"能不能交付"：标题改为真正的 title placeholder（大纲视图与读屏器可读，坐标不变）；图表绘图区由 `CHART_PLOT` 常量与 `<c:manualLayout>` 同时约束，覆盖层不再靠估算；审计不再自我豁免（MONOCHROME、来源/单位字符串匹配）；新增渲染级文字审计 `audit_render.py`、标签碰撞避让、直方图自动分箱、JSON Schema 校验、`bin/pptx-aesthetic.js` 一条命令跑完、24 项回归测试；文档重构为决策树 + 规则分级 + 冲突表 + 五套场景 playbook + 证据库；并新增冷灰反方向 demo `cool-direction`，避免"暖纸 + 宋体 + 细线"变成新的默认风格。
-
-v1.1 解决“AI 味太重”：用 `direction` 先定方向，用 `poster / editorial / timeline` 打破默认骨架，用 `audit_style.py` 检测渐变、奶油+陶土、三栏等宽、幽灵数字、全大写小标签等 45 条默认值。
-
-v1.2 继续解决“干净但平庸”：新增 `aesthetic-elevation.md`，把编辑设计里的**层级、张力、工艺**拆成 10 个构图配方、5 种张力和 12 个审美自检；新增 `contents` 页面、深色 `editorial`、表格/时间轴 takeaway；新增 `audit_composition.py`，测量字号角色、尺度跳跃、文本密度、视觉覆盖、对齐噪声和构图多样性。
-
-v1.5 解决“PPT 里能不能自己画线、能不能放真的数据图”：新增 `linework` 页面类型，用原生线段、三次贝塞尔 freeform、虚线/箭头/端点/引线标注做路径页与轮廓页；重写 `chart`，支持原生可编辑的饼图、环图、柱状/直方图、折线图，带单系列配色、直接标签、图例、参考线、数据点标注、环图中心标签、来源/单位可编辑文本。新增 `references/line-and-chart-craft.md`、`scripts/audit_chart.py`，交付 5 页 `demo/line-chart-craft.pptx` 与 2 页 `demo/chart-types-proof.pptx`（饼图/直方图）。仍然不复制第三方模板、代码、图片或文案。
-
-v1.4 解决“配色与排版还差一口气”：不再只生成“单 brand hue + 灰阶”的 12 级色板，而是把获奖 deck 的**颜色角色与面积**、**版式比例**蒸馏成可执行规则。新增 `references/award-visual-distillation.md`（5 个案例、面积/hex/bbox 证据、12 条颜色检查、10 条版式检查）、`references/award-visual-data.json`（原始测量）、`palettes/archive-warm.json`（暖纸 + 牛血 + 鼠尾草 + 旧金）、`scripts/audit_color.py`（面积基配色审计）与 `scripts/audit_layout.py`（边距/标题区/栏宽比/图片尺度/网格拟合），并交付 6 页 `demo/award-visual.pptx`。原则是不复制第三方模板/图片/文案/代码，只学关系。
-
-v1.3 解决“图片型 + 动效”两件事：`cover.variant="image"` 支持全幅/分栏真实图片封面，文字仍可编辑；`image.variant="full"` / `"diptych"` 支持全幅图与双联图；`references/image-led-decks.md` 定义 image brief、六种封面配方、版权阶梯与 12 个失败模式；`references/motion-design.md` 定义 motion 动词、时长、Morph 规则和 storyboard；新增 `audit_image.py` 与 `audit_motion.py`，以及可选的 `add_transitions.py`（只写原生转场，不承诺原生 entrance）。
+- **变化层（`composition` / `detail` / `ground`）**：页型内部几何不再硬编码，拆成三条独立轴，优先级为「页面显式 > deck 默认 > seed 确定性循环」——同一 spec 永远同结果，相邻页不重复。13 份 deck 实测，刚性页面组从 16% 降到 0%。
+- **叙事弧规划器**（`plan_sequence.py`）：六条弧（problem-solution / chronicle / thesis-evidence / contrast / zoom-in / catalogue），各带 beats / prefer / must / forbid；能校验「声明的弧在页序里读得出来」，批量出稿时拦住「过半 deck 同弧」。
+- **素材与授权审计**（`audit_assets.py`）：查素材单调、配方撞车、缺授权、AI 图未披露、占位图出厂、缺 alt。
+- **渲染溢出归属**（`audit_render.py`）：新增装饰线遮罩、连通域归属、邻居框归属三条规则，修掉「把相邻块墨迹算成本块溢出」的误报。
+- **Windows 构建修复**：`build_deck.js` 不再写死 `python3`，改用按平台解析的 `PY`，避免主题补丁静默失败——配色退回默认、界面却仍显示「成功」。
+- 回归 **135/135**，`bin doctor` 10/10。
 
 > 默认商用友好：原创代码 MIT、原创文档 CC BY 4.0。**安装包内只有两类二进制资产**：一套 OFL 授权的 Archivo Black 字体（`fonts/`，许可文本随包）与两张程序生成的纹理（`assets/paper-tooth.jpg`、`assets/demo-texture.jpg`，无第三方权利）。**不包含** demo 成片、预览图、AI 图、NASA 图、肖像或任何图库素材——demo 只作为独立参考链接交付（见 `demo/README.md`）。
 >
@@ -59,7 +40,7 @@ v1.3 解决“图片型 + 动效”两件事：`cover.variant="image"` 支持全
 ppt-aesthetic/
 ├── SKILL.md                     # skill 入口：何时用、流程、硬规则、质量门
 ├── README.md                    # 本文件
-├── CHANGELOG.md                 # v1.0 → v1.4 变更
+├── CHANGELOG.md                 # 完整版本历史
 ├── LICENSES.md                  # 商用许可与素材边界
 ├── references/
 │   ├── design-principles.md     # 带数值阈值的设计原则
@@ -67,33 +48,33 @@ ppt-aesthetic/
 │   ├── anti-ai-flavor.md        # 45 条 AI 默认值 + 7 步去 AI 味流程
 │   ├── aesthetic-elevation.md   # 10 个构图配方 + 5 种张力 + 3 遍法 + 12 个自检
 │   ├── agency-deck-patterns.md  # 广告/创意 deck 的 10 个语法 + 获奖案例结构
-│   ├── award-visual-distillation.md # v1.4：获奖 deck 配色/排版量化蒸馏
-│   ├── line-and-chart-craft.md  # v1.5：线条功能、图表语法、标注、PptxGenJS 映射
-│   ├── award-visual-data.json   # v1.4：hex、面积、bbox、比例原始测量
+│   ├── award-visual-distillation.md # 获奖 deck 配色/排版量化蒸馏
+│   ├── line-and-chart-craft.md  # 线条功能、图表语法、标注、PptxGenJS 映射
+│   ├── award-visual-data.json   # hex、面积、bbox、比例原始测量
 │   ├── research-notes.md        # 2026-12-03/04 调研：反 AI 味 + 广告 deck + 图片/动效
 │   ├── deck-schemas.md          # 24 种页面类型（含 cover-type / memo / matrix / ledger / stage / panel / zine）、linework/chart 字段、图片变体与 JSON schema
-│   ├── skill-audit-v2.2.md      # v2.2 全面审计：P0/P1 修复、剩余边界、复现命令
-│   ├── skill-audit-v2.2.1.md    # v2.2.1 真实 deck 回归：6 个修复与验收
+│   ├── skill-audit-v2.2.md      # 全面审计：P0/P1 修复、剩余边界、复现命令
+│   ├── skill-audit-v2.2.1.md    # 真实 deck 回归：6 个修复与验收
 │   ├── font-portability.md      # 字体嵌入/回退矩阵：预览机与客户机不一致时怎么验
 │   ├── image-led-decks.md       # 图片型：brief、6 种封面、版权、文字压图、12 失败模式
 │   ├── motion-design.md         # 动效：动词、时长、Morph、storyboard、原生边界
 │   ├── typography.md            # 字体栈、字阶、中文排版
 │   ├── evaluation-rubric.md     # 10 主维 + 4 附加（图片/动效/色彩/版式）+ 缺陷分类法
 │   ├── asset-sources.md         # 可商用字体/图标/图片/模板
-│   ├── playbooks.md             # v1.6：五套场景结构（汇报/提案/答辩/路演/简历）
-│   ├── evidence-base.md         # v1.6：每条规则的证据、效应量与置信分级
-│   ├── house-style.md           # v1.6：检测并打破自己的默认风格
-│   ├── style-atlas.md           # v1.7：10 个风格家族 + 58 条样本 + 蒸馏矩阵 + 模式阈值
-│   ├── subject-style-routing.md # v2.0：7 种气候 + 20 条题材路由 + 40 个跨行业样本
-│   ├── advertising-aesthetics.md # v2.3：24 行业 / 20 风格 / 14 版式 / 12 线条 / 7 媒介
-│   ├── aesthetic-atlas.json      # v2.3：机器可读图谱与 12 套配色配方
-│   ├── aesthetic-sources-2026.json # v2.3 建库、v2.5 扩到 83 条 A/B/C 来源
-│   ├── slide-layout-research.md  # v2.5：网格/字号下限/溢出/三线表/图表标签/density
-│   ├── palette-atlas-v2.jpg      # v2.0：5 套行业起点色板的视觉索引
-│   └── food-deck-patterns.md    # v1.9.1：美食 deck 的 16 个样本 + 8 页配方
-├── reports/advertising-aesthetics/ # v2.3：25 页调研报告 HTML/PDF + CSS
-│   └── validation/              # v2.5.0：7 行业 × 6 页验收报告 + 7 份 spec + 7 份 deck + 7×6 总览
-├── palettes/                    # 20 套原创 palette（v2.0 新增 5 套行业起点；v1.7 新增 acid-lime / y2k-chrome / swiss-red /
+│   ├── playbooks.md             # 五套场景结构（汇报/提案/答辩/路演/简历）
+│   ├── evidence-base.md         # 每条规则的证据、效应量与置信分级
+│   ├── house-style.md           # 检测并打破自己的默认风格
+│   ├── style-atlas.md           # 10 个风格家族 + 58 条样本 + 蒸馏矩阵 + 模式阈值
+│   ├── subject-style-routing.md # 7 种气候 + 20 条题材路由 + 40 个跨行业样本
+│   ├── advertising-aesthetics.md # 24 行业 / 20 风格 / 14 版式 / 12 线条 / 7 媒介
+│   ├── aesthetic-atlas.json      # 机器可读图谱与 12 套配色配方
+│   ├── aesthetic-sources-2026.json # 83 条 A/B/C 来源
+│   ├── slide-layout-research.md  # 网格/字号下限/溢出/三线表/图表标签/density
+│   ├── palette-atlas-v2.jpg      # 5 套行业起点色板的视觉索引
+│   └── food-deck-patterns.md    # 美食 deck 的 16 个样本 + 8 页配方
+├── reports/advertising-aesthetics/ # 25 页调研报告 HTML/PDF + CSS
+│   └── validation/              # 7 行业 × 6 页验收报告 + 7 份 spec + 7 份 deck + 7×6 总览
+├── palettes/                    # 20 套原创 palette（含 acid-lime / y2k-chrome / swiss-red /
 │                                #   riso-pink-blue / electric-brights / hyper-collage /
 │                                #   ultraviolet-ember / quiet-luxe，全部经 WCAG 逐对校验）
 ├── scripts/
@@ -103,63 +84,63 @@ ppt-aesthetic/
 │   ├── audit.py                 # 几何/对比/字号审计
 │   ├── audit_style.py           # AI 味审计
 │   ├── audit_composition.py     # 构图/字号层级/密度/多样性审计
-│   ├── audit_color.py           # v1.4：面积基配色审计
-│   ├── audit_layout.py          # v1.4：边距/标题区/栏宽/图片/网格审计
-│   ├── audit_chart.py           # v1.5/v1.6：图表类型/系列/零基线/分箱间隙/claim 与数据一致性
-│   ├── audit_render.py          # v1.6：渲染级文字溢出/贴边/超宽审计
-│   ├── audit_house_style.py     # v1.6：跨 deck 检测 ground/字体趋同
+│   ├── audit_color.py           # 面积基配色审计
+│   ├── audit_layout.py          # 边距/标题区/栏宽/图片/网格审计
+│   ├── audit_chart.py           # 图表类型/系列/零基线/分箱间隙/claim 与数据一致性
+│   ├── audit_render.py          # 渲染级文字溢出/贴边/超宽审计
+│   ├── audit_house_style.py     # 跨 deck 检测 ground/字体趋同
 │   ├── audit_image.py           # 图片 brief/授权/分辨率/压字对比/复用预检
 │   ├── audit_motion.py          # 动效 storyboard 时长/效果/hold/Morph 审计
-│   ├── audit_portfolio.py       # v2.1：跨 deck 页序/框架重复检查
-│   ├── aesthetic_router.py      # v2.3：行业+媒介+语气 → family/palette/layout/line
-│   ├── page_signature.py        # v2.4：结构签名（标题区位/栏数/阅读方向/装置），不看颜色与文案
-│   ├── audit_diversity.py       # v2.4：跨 deck 骨架份额 / 逐位主导率 / 两两重合 / voice 重复（v2.5）
-│   ├── audit_fit.py             # v2.5：溢出、字号下限、表格/图表上限、标题换行、来源重复
-│   ├── plan_sequence.py         # v2.4：页序节目单 plan / check / batch
+│   ├── audit_portfolio.py       # 跨 deck 页序/框架重复检查
+│   ├── aesthetic_router.py      # 行业+媒介+语气 → family/palette/layout/line
+│   ├── page_signature.py        # 结构签名（标题区位/栏数/阅读方向/装置），不看颜色与文案
+│   ├── audit_diversity.py       # 跨 deck 骨架份额 / 逐位主导率 / 两两重合 / voice 重复
+│   ├── audit_fit.py             # 溢出、字号下限、表格/图表上限、标题换行、来源重复
+│   ├── plan_sequence.py         # 页序节目单 plan / check / batch
 │   ├── add_transitions.py       # 可选：用 power-pptx 写原生转场
 │   ├── render_preview.py        # PPTX → PDF → PNG + 缩略图
-│   ├── histogram_bins.py        # v1.6：自动分箱（FD/Sturges/square-root/固定宽）
-│   ├── validate_spec.py         # v1.6：用 JSON Schema 校验 spec
-│   ├── make_palette.py          # v1.7：Lab 插值 12 级 + 角色派生 + WCAG 校验与自动微调
-│   ├── duotone.py               # v1.7：双色映射 / 半调 / posterize / 颗粒 / 纸上墨量
-│   ├── color_grade.py           # v1.9.1：食物/鲜艳题材保色暖调、预裁、Lanczos 放大
-│   └── lib/label-place.js       # v1.6：标签碰撞避让
+│   ├── histogram_bins.py        # 自动分箱（FD/Sturges/square-root/固定宽）
+│   ├── validate_spec.py         # 用 JSON Schema 校验 spec
+│   ├── make_palette.py          # Lab 插值 12 级 + 角色派生 + WCAG 校验与自动微调
+│   ├── duotone.py               # 双色映射 / 半调 / posterize / 颗粒 / 纸上墨量
+│   ├── color_grade.py           # 食物/鲜艳题材保色暖调、预裁、Lanczos 放大
+│   └── lib/label-place.js       # 标签碰撞避让
 │   └── generate_palette.py      # 品牌 hex → 12 级色阶
 ├── bin/pptx-aesthetic.js        # validate / build / render / audit / all / direction / plan / diversity
-├── schemas/deck-spec.schema.json # v1.6：spec 的机器可读契约
-├── tests/run_tests.py            # v2.5.2：121/121（含 5 页型构建、矩阵轴契约、同骨架拦截、跨 deck 同质化、规划器约束、overflow/voice、stage 边距、CRASH→退出 4、doctor）
+├── schemas/deck-spec.schema.json # spec 的机器可读契约
+├── tests/run_tests.py            # 135/135（含 5 页型构建、矩阵轴契约、同骨架拦截、跨 deck 同质化、规划器约束、overflow/voice、stage 边距、CRASH→退出 4、doctor）
 ├── tests/fixtures/examples/      # 自包含 schema fixtures（不依赖 demo/）
 ├── examples/
 │   ├── all-pages.example.json   # 5 页通用管线示例
 │   ├── agency-deck.example.json # 9 页广告提案示例
 │   ├── framework-cover-memo.example.json # 3 页框架配方示例
-│   ├── acid-editorial.example.json # v1.7：6 页表现型示例（Acid / 大字 / 双色图）
-│   ├── swiss-red.example.json   # v1.7：5 页克制示例（纸白 / 瑞士红 / 12 栏）
-│   ├── award-visual.example.json # 6 页配色/版式研究示例（v1.4）
+│   ├── acid-editorial.example.json # 6 页表现型示例（Acid / 大字 / 双色图）
+│   ├── swiss-red.example.json   # 5 页克制示例（纸白 / 瑞士红 / 12 栏）
+│   ├── award-visual.example.json # 6 页配色/版式研究示例
 │   └── brand-spec.example.json  # 品牌输入示例
 │   # deck-spec / award-case / image-led / real-photo-cover 在 tests/fixtures/examples/
 ├── assets/templates/            # 原创模板说明（不放第三方模板）
 ├── requirements-motion.txt      # 可选：power-pptx（仅原生转场）
 └── demo/
-    ├── acid-editorial.pptx      # v1.7 6 页表现型校准示例（七项审计全 PASS）
+    ├── acid-editorial.pptx      # 6 页表现型校准示例（七项审计全 PASS）
     ├── acid-preview/            # 6 页 PNG + contact sheet
-    ├── swiss-red.pptx           # v1.7 5 页克制校准示例（七项审计全 PASS）
+    ├── swiss-red.pptx           # 5 页克制校准示例（七项审计全 PASS）
     ├── swiss-preview/           # 5 页 PNG + contact sheet
-    ├── line-chart-craft.pptx    # v1.5 5 页线条/图表研究示例
+    ├── line-chart-craft.pptx    # 5 页线条/图表研究示例
     ├── line-chart-craft-preview/ # 5 页 PNG + contact sheet
-    ├── line-chart-craft-*.md/.json # v1.5 五重审计 + 原生图表审计
-    ├── chart-types-proof.pptx   # v1.5 2 页饼图/直方图验证
+    ├── line-chart-craft-*.md/.json # 五重审计 + 原生图表审计
+    ├── chart-types-proof.pptx   # 2 页饼图/直方图验证
     ├── chart-types-proof-preview/ # 2 页 PNG + contact sheet
-    ├── chart-types-proof-*.md/.json # v1.5 五重审计 + 原生图表审计
-    ├── compare-v14-v15.jpg      # v1.4 vs v1.5 缩略图对照
-    ├── award-visual.pptx        # v1.4 6 页配色/版式研究示例
+    ├── chart-types-proof-*.md/.json # 五重审计 + 原生图表审计
+    ├── compare-v14-v15.jpg      # 缩略图对照
+    ├── award-visual.pptx        # 6 页配色/版式研究示例
     ├── award-visual-preview/    # 6 页 PNG + contact sheet
     ├── award-visual-audit.md    # 几何审计（100/100）
     ├── award-visual-style-audit.md # AI 味审计（0/100）
     ├── award-visual-composition.md # 构图审计（99/100，0 警告）
     ├── award-visual-color-audit.md # 配色架构审计（100/100）
     ├── award-visual-layout-audit.md # 版式几何审计（100/100）
-    ├── image-led.pptx           # v1.3 8 页图片型示例
+    ├── image-led.pptx           # 8 页图片型示例
     ├── image-led-preview/       # 8 页 PNG + contact sheet
     ├── image-led-image-audit.md # 图片 brief/授权/对比度审计
     ├── image-led-motion-audit.md# 动效 storyboard 审计
@@ -170,18 +151,18 @@ ppt-aesthetic/
     ├── real-photo-cover.pptx    # 1 页 NASA 真实卫星图封面（public-domain）
     ├── real-photo-cover-preview/ # 真实照片封面预览
     ├── assets/                  # 4 张 AI 概念图 + 1 张 NASA 真实图；provenance 见内
-    ├── award-case.pptx          # v1.2 12 页案例示例
+    ├── award-case.pptx          # 12 页案例示例
     ├── award-preview/           # 逐页 PNG + contact sheet
     ├── award-audit.md           # 几何审计（100/100）
     ├── award-style-audit.md     # AI 味审计（0/100）
     ├── award-composition.md     # 构图审计（100/100）
-    ├── agency-deck.pptx         # v1.1 9 页广告提案（对照）
-    ├── agency-preview/          # v1.1 预览
-    ├── compare-ai-flavor.jpg    # v1.0 vs v1.1 对照
-    ├── compare-v12.jpg          # v1.1 vs v1.2 对照
-    ├── compare-v13.jpg          # v1.2 vs v1.3 对照
-    ├── compare-v13-v14.jpg      # v1.3 vs v1.4 色彩架构对照
-    ├── v1.4-validation.md       # v1.4 五重审计 + 旧示例回归记录
+    ├── agency-deck.pptx         # 9 页广告提案（对照）
+    ├── agency-preview/          # 预览
+    ├── compare-ai-flavor.jpg    # 对照
+    ├── compare-v12.jpg          # 对照
+    ├── compare-v13.jpg          # 对照
+    ├── compare-v13-v14.jpg      # 色彩架构对照
+    ├── v1.4-validation.md       # 五重审计 + 旧示例回归记录
     └── audit-selftest.pptx      # 故意做坏的反例（阳性对照）
 ```
 
@@ -199,7 +180,7 @@ pip install -r requirements-motion.txt
 # 渲染需要 LibreOffice + poppler-utils
 ```
 
-### 2. 一条命令跑完（v2.3）
+### 2. 一条命令跑完
 
 ```bash
 # 校验 spec → 构建 → 渲染 → 全部审计 + 汇总表
@@ -220,7 +201,7 @@ python3 scripts/plan_sequence.py check specs/*.json
 python3 scripts/plan_sequence.py batch specs/*.json
 node bin/pptx-aesthetic.js diversity decks/*.pptx
 
-# 121/121 回归检查
+# 135/135 回归检查
 python3 tests/run_tests.py
 ```
 
@@ -252,7 +233,7 @@ python3 scripts/audit_style.py out/deck.pptx --json out/style.json --md out/styl
 python3 scripts/audit_composition.py out/deck.pptx --json out/composition.json --md out/composition.md
 ```
 
-### 3. 生成并验证 v1.3 图片型示例
+### 3. 生成并验证图片型示例
 
 ```bash
 node scripts/build_deck.js demo/archive/examples/image-led.example.json demo/image-led.pptx
@@ -268,7 +249,7 @@ python3 scripts/audit_composition.py demo/image-led.pptx --json demo/image-led-c
 python3 scripts/add_transitions.py demo/image-led.pptx demo/archive/examples/image-led.example.json --out demo/image-led-motion.pptx
 ```
 
-### 4. 生成并验证 v1.4 配色/版式示例
+### 4. 生成并验证配色/版式示例
 
 > 以下 `demo/...` 命令用于源码仓库；**安装包不包含 `demo/`**。安装包内请从 `examples/all-pages.example.json` 开始，不要把 demo 路径当成交付依赖。
 
@@ -282,7 +263,7 @@ python3 scripts/audit_color.py demo/award-visual.pptx --json demo/award-visual-c
 python3 scripts/audit_layout.py demo/award-visual.pptx --json demo/award-visual-layout-audit.json --md demo/award-visual-layout-audit.md
 ```
 
-### 5. 生成并验证 v1.5 线条/图表示例
+### 5. 生成并验证线条/图表示例
 
 ```bash
 node scripts/build_deck.js demo/archive/examples/line-chart-craft.example.json demo/line-chart-craft.pptx
@@ -369,9 +350,11 @@ python3 scripts/analyze_reference.py source.pptx --out analysis.json
 
 ---
 
-## v1.5 示例的审计结果
+## 示例与审计结果
 
-### 5 页线条/图表研究（`demo/line-chart-craft.pptx`）
+以下成片均随包提供，用当前代码重跑审计。分数只说明没有命中当前规则集，不是「人类评审满分」；叙事、品牌真实性与图片内容仍要人工看。
+
+### 线条与图表（`demo/line-chart-craft.pptx`、`demo/chart-types-proof.pptx`）
 
 - 结构：深色封面 → route 路径页 → 环图 → 柱图（目标线 + 单柱标注）→ 折线（双系列 + 端点标注）。
 - 几何：**100/100**，0 high / 0 medium / 0 low。
@@ -381,16 +364,14 @@ python3 scripts/analyze_reference.py source.pptx --out analysis.json
 - 版式几何：**100/100**。
 - 原生图表审计：**100/100**；3 个原生图表；饼/环单系列 4 类；柱图 5 类、数据标签；折线 2 系列、图例；来源/单位齐全。
 
-### 2 页图表类型验证（`demo/chart-types-proof.pptx`）
+### 图表类型验证（`demo/chart-types-proof.pptx`）
 
 - 饼图：4 类、单系列、百分比标签、底部图例。
 - 直方图：5 个等宽分箱、柱间无 gap、直接计数标签、样本量口径在标题/来源中说明。
 - 几何 100、AI 味 0、构图 100、配色 100、版式 100、原生图表审计 100。
 - 这两页证明：饼图和直方图不是截图；在 PowerPoint 里可以选中图表并“编辑数据”。
 
-## v1.4 示例的审计结果
-
-### v1.4 6 页配色/版式研究（`demo/award-visual.pptx`）
+### 配色与版式（`demo/award-visual.pptx`）
 
 - 几何：**100/100**，0 high / 0 medium / 0 low。
 - AI 味：**0/100**，0 findings。
@@ -399,9 +380,7 @@ python3 scripts/analyze_reference.py source.pptx --out analysis.json
 - 版式几何：**100/100**；4 个 title zone，0 margin violation，0 小图页，0 松散网格页。
 - 说明：构图 99 不是满分，原因是第 2 页文本密度/视觉覆盖偏低；保留它是为了编辑式留白，不为了刷分。
 
-## v1.3 示例的审计结果
-
-### 旗舰：8 页图片型提案（`demo/image-led.pptx`）
+### 图片型提案（`demo/image-led.pptx`）
 
 - 8 页，16:9；虚构客户“溯野 SUYE”；4 张图是 AI 生成概念图，已在 brief、画面 credit 和 demo README 中标注“非真实拍摄、不构成活动证据”。
 - 结构：图片分栏封面 → 目录 → 问题 → 全幅夜景 → 橙色主张 → 非对称指标 → 双联图 → 收尾。
@@ -417,11 +396,7 @@ python3 scripts/analyze_reference.py source.pptx --out analysis.json
 - 这条路径证明：真实照片不需要 AI 生成；来源、授权、credit、alt 齐全即可通过 `audit_image.py --strict`。
 - NASA 不背书本 skill；不得使用 NASA logo/标识；商用前复核 NASA Media Usage Guidelines。
 
----
-
-## v1.2 示例的审计结果
-
-### 旗舰：12 页获奖案例（`demo/award-case.pptx`）
+### 获奖案例（`demo/award-case.pptx`）
 
 - 12 页，16:9；虚构客户“溯野 SUYE”；纯文字/几何，不使用第三方图片、图标、logo 或模板。
 - 结构：封面 → 目录 → 问题 → 洞察 → 主张 → 时间轴 → 排期表 → 深色执行 → 非对称指标 → 图表证据 → 引语 → 收尾。
@@ -430,20 +405,20 @@ python3 scripts/analyze_reference.py source.pptx --out analysis.json
 - 构图审计：**100/100**，10 种构图指纹 / 12 页，0 条 warning。
 - 这些分数只说明没有命中当前规则集，不是“人类评审满分”；叙事、品牌真实性和图片内容仍要人工看。
 
-### 对照：9 页广告提案（`demo/agency-deck.pptx`，v1.1）
+#### 对照：广告提案（`demo/agency-deck.pptx`）
 
 - 几何审计：0 高 / 0 中 / 0 低，100/100。
 - AI 味审计：**0/100**。
-- 构图审计：**100/100**，8 种指纹 / 9 页（用当前代码重跑）。v1.1 的收益是“去掉 AI 味”，不是构图分；v1.2 的收益是叙事结构、证据链与构图种类。
-- v1.2 的增益不在分数，而在叙事完整度、目录 wayfinding、深色编辑页、证据链和构图种类。
+- 构图审计：**100/100**，8 种指纹 / 9 页（用当前代码重跑）。
+- 它的价值不在分数，而在叙事完整度、目录 wayfinding、深色编辑页、证据链和构图种类。
 
-### 旧版对照（`demo/ppt-aesthetic-demo.pptx`，v1.0）
+#### 对照：早期示例（`demo/ppt-aesthetic-demo.pptx`）
 
 - 几何审计：100/100；
 - AI 味审计：**50/100**，5 条 high：2 个幽灵数字、1 个三栏等宽指标、1 个超大装饰引号、1 个超大箭头。
 - 这说明“几何干净”不等于“没有 AI 味”；两套审计要同时跑。
 
-### 阳性对照
+#### 阳性对照
 
 `demo/audit-selftest.pptx` 是故意做坏的反例（溢出、重叠、低对比、无来源）。几何审计结果应为：
 
@@ -502,8 +477,8 @@ python3 scripts/analyze_reference.py source.pptx --out analysis.json
 
 图片型与动效部分参考了 `ningzimu/codex-ppt-skill`（MIT）、`dakjdakd/PPT-Design-DNA`（Apache-2.0）、`sebyx07/power-point-factory`（MIT）、`CodeHalwell/power-pptx`（MIT）、`pipipi-pikachu/PPTist`（AGPL，仅读思路）以及 Presented、Liégeois、Jennifer Anderson、The Unspoken Pitch、Presentation Guild、Microsoft Morph 文档等公开页面；只提炼工作流、版式语法和动效原则，不复制代码、模板、图片或文案。
 
-线条/图表部分（v1.5）参考 PptxGenJS charts/shapes 官方文档、PptxGenJS custom geometry 说明、python-pptx charts 文档、Presenti / Poesius / Graphtelling / vocab.design 的图表标注方法、arXiv 的 annotation/connector 研究；只提炼“直接标注优先、引线短而不交叉、一图一个 callout、参考线标签放端部、饼图单系列≤5类”等方法，不复制文案、图表或模板。
+线条/图表部分参考 PptxGenJS charts/shapes 官方文档、PptxGenJS custom geometry 说明、python-pptx charts 文档、Presenti / Poesius / Graphtelling / vocab.design 的图表标注方法、arXiv 的 annotation/connector 研究；只提炼“直接标注优先、引线短而不交叉、一图一个 callout、参考线标签放端部、饼图单系列≤5类”等方法，不复制文案、图表或模板。
 
-配色/版式量化部分（v1.4）额外读取了 Magnolia（Presentation Guild 比赛）、Liégeois / The Special Event Company、Stork（The Unspoken Pitch）、Genie IPA（Jennifer Anderson）、Orlagh Finegan（Presentation Guild）的公开作品页与 5 张渲染图；只在本机临时目录做颜色/bbox 测量（该目录不打包、不上传、不作为交付素材）。`palettes/archive-warm.json` 是原创关系蒸馏，不是从这些作品提取的品牌色。
+配色/版式量化部分额外读取了 Magnolia（Presentation Guild 比赛）、Liégeois / The Special Event Company、Stork（The Unspoken Pitch）、Genie IPA（Jennifer Anderson）、Orlagh Finegan（Presentation Guild）的公开作品页与 5 张渲染图；只在本机临时目录做颜色/bbox 测量（该目录不打包、不上传、不作为交付素材）。`palettes/archive-warm.json` 是原创关系蒸馏，不是从这些作品提取的品牌色。
 
 **规则文本、脚本、色板与模板均为原创**；没有复制第三方代码、模板、图片或文案。具体许可与引用边界见 `LICENSES.md` 与 `THIRD_PARTY_NOTICES.md`。
